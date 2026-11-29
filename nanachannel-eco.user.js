@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Nanachannel ECO+
 // @namespace    nanachannel-eco-plus
-// @version      0.9.368
+// @version      0.9.372
 // @downloadURL  https://github.com/Pompokov/nanachannel-eco-plus/raw/refs/heads/main/nanachannel-eco.user.js
 // @updateURL    https://github.com/Pompokov/nanachannel-eco-plus/raw/refs/heads/main/nanachannel-eco.user.js
 // @description  Nanachannel ECO+ : tous les modules réunis (Actualisation+, Blacklist+, Citations+, Fil+, Images+, Liens+, Messages+, MP+, Navigation+, Notifications+, Pages+, Profil+, Réactions+, Recherche+, Sondage+, Thèmes+, Uploads+, Vocaroo+, Widgets+), activables dans le menu ECO+ sous la bannière.
@@ -61,7 +61,7 @@
 // ==/UserScript==
 (function () {
   'use strict';
-  const ECO_VERSION = "0.9.368";
+  const ECO_VERSION = "0.9.372";
   const ECO_MODULES = [];
 
   function ecoMesuresUsine(W, mods, ecoute) {
@@ -207,7 +207,7 @@
     } catch (e) {  }
   })();
 
-  ECO_MODULES.push({ id: "themes", nom: "Thèmes+", version: "0.19", desc: "Couleurs et noms des thèmes, thèmes perso, partage.", debut: "start", page: true, reglages: true, code: function (window, history) {
+  ECO_MODULES.push({ id: "themes", nom: "Thèmes+", version: "0.20", desc: "Couleurs et noms des thèmes, thèmes perso, partage.", debut: "start", page: true, reglages: true, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("themes");
 (function () {
   'use strict';
@@ -1255,7 +1255,24 @@
       s = s || selectTheme();
       if (!s) return;
       const p = persoActif();
-      const voulu = p ? PREFIXE + p.id : themeSite();
+      let actuel = s.querySelector('option[data-tp="actuel"]');
+      if (p) {
+        const v = themeSite();
+        if (!actuel) {
+          actuel = document.createElement('option');
+          actuel.setAttribute('data-tp', 'actuel');
+          actuel.hidden = true;
+        }
+        if (actuel.value !== v) actuel.value = v;
+        if (actuel.textContent !== p.nom) actuel.textContent = p.nom;
+        const r = s.querySelector('option[data-tp="reglages"]');
+        const apres = r && r.parentNode === s ? r.nextSibling : s.firstChild;
+        if (actuel.previousSibling !== r || actuel.parentNode !== s) s.insertBefore(actuel, apres);
+        if (s.selectedIndex !== actuel.index) s.selectedIndex = actuel.index;
+        return;
+      }
+      if (actuel) actuel.remove();
+      const voulu = themeSite();
       if (s.value !== voulu && Array.from(s.options).some(function (o) { return o.value === voulu; })) s.value = voulu;
     }
     let changementInterne = false;
@@ -2659,7 +2676,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "notifications", nom: "Notifications+", version: "0.72", desc: "Cloche 🔔+, topics suivis, favoris, MP, blogs suivis (Fil+) et non-lus.", debut: "start", page: true, reglages: true, code: function (window, history) {
+  ECO_MODULES.push({ id: "notifications", nom: "Notifications+", version: "0.73", desc: "Cloche 🔔+, topics suivis, favoris, MP, blogs suivis (Fil+) et non-lus.", debut: "start", page: true, reglages: true, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("notifications");
 (function () {
   'use strict';
@@ -2803,6 +2820,8 @@
     notifNavigateur: false,
     compteurOnglet: true,
     ligneNonLus: true,
+    fermetureLigne: 'lu',
+    syncForum: true,
     boutonLigne: true,
     ligneEnLisant: false,
     luQuand: 'affiche',
@@ -3470,6 +3489,9 @@
   styleLigne.textContent =
 
     SEL_LIGNE + '{position:relative;margin-top:24px!important;}' +
+
+    SEL_LIGNE + ' > .' + CLASSE_ETIQUETTE + '{transition:opacity .6s ease;}' +
+    SEL_LIGNE + '[data-np-ligne-ferme] > .' + CLASSE_ETIQUETTE + '{opacity:0;}' +
     '.' + CLASSE_ETIQUETTE + '{display:none;}' +
     SEL_LIGNE + ' > .' + CLASSE_ETIQUETTE + '{display:flex;align-items:flex-end;position:absolute;left:0;right:0;top:-22px;height:22px;padding:0;' +
     'color:var(--np-ligne-texte,#fff);font-size:11px;font-weight:600;letter-spacing:.2px;line-height:20px;z-index:2;user-select:none;white-space:nowrap;pointer-events:none;}' +
@@ -3712,11 +3734,40 @@
       if (tl && (tl.style.display === 'none') === reste) tl.style.display = reste ? '' : 'none';
     }
   }
+
+  const fermeLigne = { a: null, t: null };
+  function suivreFermetureLigne() {
+    if (R().fermetureLigne === 'jamais' || !lu.topic || !lu.ligneA || !R().ligneNonLus) { if (fermeLigne.t) { clearTimeout(fermeLigne.t); fermeLigne.t = null; } fermeLigne.a = null; return; }
+    const cle = lu.topic + ':' + lu.ligneA;
+    if (fermeLigne.a !== cle) { if (fermeLigne.t) clearTimeout(fermeLigne.t); fermeLigne.t = null; fermeLigne.a = cle; }
+    if (fermeLigne.t || document.hidden) return;
+    const ligne = elementLigne();
+    if (!ligne) return;
+    const liste = postsTopic();
+    let dernier = null, max = 0;
+    for (let i = 0; i < liste.length; i++) { const n = numeroPost(liste[i]); if (n > max) { max = n; dernier = liste[i]; } }
+    if (!dernier || max <= lu.ligneA) return;
+    const r = dernier.getBoundingClientRect();
+    if (!r.height || r.top > window.innerHeight - 40) return;
+    fermeLigne.t = setTimeout(function () {
+      const l2 = elementLigne();
+      if (fermeLigne.a !== cle || !l2) { fermeLigne.t = null; return; }
+      l2.setAttribute('data-np-ligne-ferme', '');
+      setTimeout(function () {
+        fermeLigne.t = null;
+        if (fermeLigne.a !== cle) return;
+        lu.ligneA = 0;
+        document.querySelectorAll('[data-np-ligne-ferme]').forEach(function (x) { x.removeAttribute('data-np-ligne-ferme'); });
+        majLigneNonLus();
+      }, 700);
+    }, 2500);
+  }
   function majNonLus() {
     verifierTopicLu();
     detecterNouveauxPosts();
     const change = marquerPostsLus();
     majLigneNonLus();
+    suivreFermetureLigne();
     assurerBoutonLigne();
     if (change) marquerTopicCourantLu(false);
     if (!titreEnCours) majTitreOnglet();
@@ -4543,6 +4594,7 @@
         forum.init = true;
         ecrireForum();
         marquerForumLuesDansPage(true);
+        synchroForumSiToutVu();
         const aAnnoncer = nouvelles.filter(notifNonLue);
         if (aAnnoncer.length) arriveeForum(aAnnoncer);
         if (compteForum() !== avant) majAffichage();
@@ -4563,6 +4615,17 @@
     if (forum.lues.indexOf(id) === -1) forum.lues.push(id);
     ecrireForum();
     majAffichage();
+    synchroForumSiToutVu();
+  }
+
+  let syncForumLe = 0;
+  function synchroForumSiToutVu() {
+    if (R().syncForum === false || !forumConnu() || etatToutLireForum === 'en cours') return;
+    const nonLues = (forum.histo || []).filter(function (n) { return n.is_unred; });
+    if (!nonLues.length || nonLues.some(function (n) { return forum.lues.indexOf(n.id) === -1; })) return;
+    if (Date.now() - syncForumLe < 30000) return;
+    syncForumLe = Date.now();
+    toutLireForum();
   }
 
   function marquerForumLuesDansPage(sansMaj) {
@@ -4578,6 +4641,7 @@
     if (!change) return;
     ecrireForum();
     if (!sansMaj) majAffichage();
+    synchroForumSiToutVu();
   }
   function texteNotifForum(n) {
     return (n.sender && n.sender.username ? n.sender.username : 'Quelqu\'un') + (n.is_reply ? ' t\'a répondu' : ' t\'a mentionné');
@@ -6908,6 +6972,9 @@
       'Dans l\'onglet du navigateur, ex. « (12) Jeudi dans les nuages – Nanachannel ». Dans un topic : ses messages pas encore lus plus bas ; ailleurs : le total de tes pastilles.');
     ligneReglage(corps, 'Historique du forum', liste('histoForum', [[50, '50'], [100, '100'], [200, '200'], [500, '500']], function () { verifierForum(true); }),
       'Notifications du forum gardées dans l\'onglet Forum (le forum n\'en montre que 10). Gardées dans ce navigateur.');
+
+    ligneReglage(corps, 'Lues aussi sur le forum', caseACocher('syncForum', function (oui) { if (oui) synchroForumSiToutVu(); }),
+      'Quand tu as vu toutes tes réponses / mentions non lues (leur post affiché dans le topic, ou ouvertes ici), elles sont marquées lues sur le forum aussi, comme avec sa cloche : lues sur tes autres appareils. Rien n\'est envoyé tant qu\'il en reste une pas vue.');
     ligneReglage(corps, 'Vérifier toutes les', liste('intervalle', [[30, '30 s'], [60, '1 min'], [120, '2 min'], [300, '5 min'], [600, '10 min'], [900, '15 min']], planifier),
       'Topics suivis et favoris' + (filPresent() ? ', et nouveaux posts des blogs suivis (Fil+)' : '') + '.');
 
@@ -7065,6 +7132,8 @@
     }
     choix('styleLigne', 'Apparence', [['bandeau', 'Bandeau'], ['trait', 'Trait discret']], function () { majLigneNonLus(); });
 
+    choix('fermetureLigne', 'Se ferme', [['lu', 'Quand tout est lu'], ['jamais', 'Jamais']], function () { fermeLigne.a = null; majNonLus(); });
+
     const lc = choix('couleurLigneMode', 'Couleur', [['type', 'Selon le topic'], ['fixe', 'Couleur fixe']], function () { majLigneNonLus(); dessinerPanneau(); });
     if (R().couleurLigneMode === 'fixe') {
       const c = document.createElement('input');
@@ -7209,7 +7278,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "pages", nom: "Pages+", version: "0.80", desc: "Par pages, saisie du n° de page ; topics sans pages.", debut: "start", page: true, reglages: true, code: function (window, history) {
+  ECO_MODULES.push({ id: "pages", nom: "Pages+", version: "0.81", desc: "Par pages, saisie du n° de page ; topics sans pages.", debut: "start", page: true, reglages: true, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("pages");
 
   function cheminIci() { return location.pathname.replace(/^(\/topics\/\d+\/[^/]+)\/\d+\/?$/, '$1'); }
@@ -10326,7 +10395,7 @@
         if (!v) return;
         let p = v.querySelector('.patience');
         if (!s) { if (p) p.remove(); v.removeAttribute('data-patience'); return; }
-        if (!p) { p = document.createElement('span'); p.className = 'patience'; p.title = 'Le forum limite la lecture des pages (20 par minute) : la miniature arrive dès que possible.'; v.appendChild(p); }
+        if (!p) { p = document.createElement('span'); p.className = 'patience'; p.title = 'Le forum limite la lecture des pages (50 par minute) : la miniature arrive dès que possible.'; v.appendChild(p); }
         if (!v.hasAttribute('data-patience')) v.setAttribute('data-patience', '');
         const t = s + ' s';
         if (p.textContent !== t) p.textContent = t;
@@ -12428,7 +12497,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "actualisation", nom: "Actualisation+", version: "0.88", desc: "Actualisation automatique des topics et de la liste.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "actualisation", nom: "Actualisation+", version: "0.90", desc: "Actualisation automatique des topics et de la liste.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("actualisation");
     let arcDefil = 0;
     let arcVisibilite = null;
@@ -12574,14 +12643,10 @@
     if (estEnTrainDecrire()) return;
 
     if (surPageForumPrincipale()) {
-      const champ = document.querySelector('input[placeholder="Rechercher..."]');
-      const loupe = champ && champ.parentElement && champ.parentElement.querySelector('button.search-btn');
-      const prec = document.querySelector('button.page-nav-btn[title="Page précédente"]:not([data-pp])');
-
-      const ppChamp = document.querySelector('[data-pp-liste] input');
-      const ppPrec = document.querySelector('[data-pp-liste] button.page-nav-btn[title="Page précédente"]');
-      const page1 = ppChamp ? (parseInt(ppChamp.value, 10) || 1) === 1 : ppPrec ? ppPrec.disabled : (!prec || prec.disabled);
-      if (loupe && champ && !champ.value.trim() && page1 && !document.documentElement.hasAttribute('data-pp-filtre')) cliquerActualiser(loupe);
+      if (document.documentElement.hasAttribute('data-pp-filtre')) return;
+      quandActualiserPret(function () {
+        return Array.from(document.querySelectorAll('button.icon-btn.refresh-btn')).find(function (b) { return !b.closest('[data-pp], [data-eco-ui]'); }) || null;
+      }, cliquerActualiser);
       return;
     }
 
@@ -12670,8 +12735,8 @@
     'html[data-arc-auto] .arc-barre{display:block}' +
     '.arc-barre>span{display:block;height:100%;width:100%;background:currentColor;opacity:.95;transform-origin:0 50%;transform:scaleX(0)}' +
 
-    'button.refresh-text-btn:disabled>.arc-barre{display:none!important}' +
-    'button.refresh-text-btn:disabled{pointer-events:none}';
+    'button.refresh-text-btn:disabled>.arc-barre,button.refresh-btn:disabled>.arc-barre{display:none!important}' +
+    'button.refresh-text-btn:disabled,button.refresh-btn:disabled{pointer-events:none}';
   (document.head || document.documentElement).appendChild(styleBarre);
 
   let debutCycle = 0;
@@ -12748,7 +12813,7 @@
     const t = e.target && e.target.closest ? e.target.closest(SEL_ACTU) : null;
     if (t) return t;
     if (typeof e.clientX !== 'number') return null;
-    const gris = document.querySelectorAll('button.refresh-text-btn:disabled');
+    const gris = document.querySelectorAll('button.refresh-text-btn:disabled, button.refresh-btn:disabled');
     for (let i = 0; i < gris.length; i++) {
       const r = gris[i].getBoundingClientRect();
       if (r.width && e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) return gris[i];
@@ -12958,7 +13023,7 @@
     });
 
     const texteNotif = document.createElement('span');
-    texteNotif.textContent = 'Notification "Topic actualisé"';
+    texteNotif.textContent = 'Notification "Sujet actualisé" / "Liste actualisée"';
 
     ligneNotif.appendChild(caseNotif);
     ligneNotif.appendChild(texteNotif);
@@ -13743,7 +13808,7 @@
       if (notifTopicActualiseActive) {
         let g = null;
         if (gifActif && gifDonnees) { try { g = gifCourant(); } catch (e) { g = null; } }
-        if (g) { d = dureeLectureGif(g); quoi = 'Le GIF'; } else { d = dureeNotifMs(); quoi = 'La notification « Topic actualisé »'; }
+        if (g) { d = dureeLectureGif(g); quoi = 'Le GIF'; } else { d = dureeNotifMs(); quoi = 'La notification « Sujet actualisé »'; }
       }
       const sec = function (ms) { return (Math.round(ms / 100) / 10).toString().replace('.', ',') + ' s'; };
       const trop = d > intervalleSec * 1000;
@@ -13835,7 +13900,8 @@
     if (!(el instanceof Element)) return false;
     if (!el.classList || !el.classList.contains('toast')) return false;
     const texte = (el.textContent || '').trim();
-    return texte.indexOf('Topic actualis') !== -1;
+
+    return /(Topic|Sujet|Liste) actualis/.test(texte);
   }
 
   const TAILLE_MAX_GIF = 128;
@@ -14479,7 +14545,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "citations", nom: "Citations+", version: "4.66", desc: "Citations dépliées, aperçus et « Répondu par ».", debut: "idle", page: true, reglages: true, code: function (window, history) {
+  ECO_MODULES.push({ id: "citations", nom: "Citations+", version: "4.67", desc: "Citations dépliées, aperçus et « Répondu par ».", debut: "idle", page: true, reglages: true, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("citations");
 (function () {
   'use strict';
@@ -17423,7 +17489,7 @@
   }
 
   const RANGS_API = { admin: 'admin-style', modo: 'moderator-style' };
-  const COULEURS_RANG_DEFAUT = { 'admin-style': '#f13b3b', 'moderator-style': '#4ead3b' };
+  const COULEURS_RANG_DEFAUT = { 'admin-style': '#8f25af', 'moderator-style': '#4ead3b' };
   const rangsPseudos = new Map();
   function rangDuPseudo(pseudo) {
     const k = String(pseudo || '').trim().toLowerCase();
@@ -21068,7 +21134,7 @@
 
   function ecoGlisserEnCours() { return document.documentElement.hasAttribute('data-rp-glisser'); }
 
-  const VERSION = '0.30';
+  const VERSION = '0.42';
 
   const CLE = 'nanachan-liens-plus';
   const DEFAUTS = { embed: true, autoSignatures: false, miniatures: true, titres: true, linkify: true, replier: true };
@@ -25215,7 +25281,7 @@
   function ecoGlisserEnCours() { return document.documentElement.hasAttribute('data-rp-glisser'); }
 
   if (window.top !== window) return;
-  const VERSION = '0.13';
+  const VERSION = '0.14';
 
   const CLE = 'nanachan-mp-plus';
   const DEFAUTS = {
@@ -38656,7 +38722,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "shitbox", nom: "Widgets+", version: "0.32", desc: "Widgets rétractables (placement à droite / en dessous), Favoris (liste / grille, dossiers, ✎ Mes topics ; widget et Notifications+), calendrier des évènements et Shitbox (pubs au clic, défilement réglable).", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "shitbox", nom: "Widgets+", version: "0.35", desc: "Widgets rétractables (placement à droite / en dessous), Favoris (liste / grille, dossiers, ✎ Mes topics ; widget et Notifications+), calendrier des évènements et Shitbox (pubs au clic, défilement réglable).", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("shitbox");
     let sbpDefil = 0;
     let sbpVu = true, sbpVuCible = null, sbpVuObs = null;
@@ -38744,7 +38810,7 @@
 
   function ecoGlisserEnCours() { return document.documentElement.hasAttribute('data-rp-glisser'); }
 
-  const VERSION = '0.12';
+  const VERSION = '0.35';
   document.documentElement.setAttribute('data-shitbox-plus', VERSION);
   const journal = function () {
     try { console.info.apply(console, ['[Shitbox+]'].concat(Array.from(arguments))); } catch (e) {  }
@@ -38754,7 +38820,7 @@
     dureeImage: 20,
     finAnim: true,
     pauseSurvol: true,
-    barre: 'mini',
+    barre: 'forum',
     ordre: 'melange',
     fondu: true,
     actif: true,
@@ -39033,7 +39099,8 @@
     if (!h || h < 40) h = 280;
     s.style.width = h + 'px';
     s.style.height = h + 'px';
-    s.style.margin = cs.margin && cs.margin !== '0px' ? cs.margin : '30px';
+
+    s.style.margin = n.closest('.shitbox-widget') ? '0' : cs.margin && cs.margin !== '0px' ? cs.margin : '30px';
     s.style.maxWidth = '100%';
     barre = document.createElement('div');
     barre.className = 'sbp-barre';
@@ -39673,7 +39740,7 @@
     const segBarre = el('div', 'eco-segments');
     segBarre.setAttribute('role', 'radiogroup');
     ligneBarre.appendChild(segBarre);
-    const boutonsBarre = [['mini', 'Minimaliste', 'Fine barre sous la pub'], ['forum', 'Forum', 'La barre du forum (même style), menée par Shitbox+']].map(function (o) {
+    const boutonsBarre = [['mini', 'Widgets+', 'Fine barre de Widgets+, collée sous la pub'], ['forum', 'Forum', 'La barre du forum (même style, même place), menée par Widgets+']].map(function (o) {
       const b = el('button', null, o[1]);
       b.type = 'button';
       b.setAttribute('role', 'radio');
@@ -40021,8 +40088,8 @@
   function porteAttente() {
     const o = porteLire(), n = Date.now();
     if (o.b > n) return o.b - n;
-    if (o.t.length < 10) return 0;
-    return Math.max(50, o.t[o.t.length - 10] + 60000 - n);
+    if (o.t.length < 25) return 0;
+    return Math.max(50, o.t[o.t.length - 25] + 60000 - n);
   }
   let porteMinuteur = null;
 
@@ -54830,7 +54897,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '0.33';
+  const VERSION = '0.37';
   const html = document.documentElement;
   if (html.hasAttribute('data-fp')) return;
   html.setAttribute('data-fp', VERSION);
@@ -57704,7 +57771,7 @@ html[data-sdp-glisse],html[data-sdp-glisse] *{cursor:grabbing!important}
 (function () {
   'use strict';
 
-  const VERSION = '0.12';
+  const VERSION = '0.14';
   const CLE = 'nanachan-vocaroo-plus';
   const CLE_COLL = 'nanachan-vocaroo-plus-collections';
   const CLE_VOIE = 'nanachan-vocaroo-plus-envoi-page';
@@ -60403,7 +60470,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
 })();
   } });
 
-  ECO_MODULES.push({ id: "profil", nom: "Profil+", version: "0.18", desc: "Carte du membre au survol d'un pseudo, page de profil plus lisible, activité plus longue.", debut: "idle", page: true, reglages: true, code: function (window, history) {
+  ECO_MODULES.push({ id: "profil", nom: "Profil+", version: "0.19", desc: "Carte du membre au survol d'un pseudo, page de profil plus lisible, activité plus longue.", debut: "idle", page: true, reglages: true, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("profil");
 (function () {
   'use strict';
@@ -60489,7 +60556,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
 
   function ecoGlisserEnCours() { return document.documentElement.hasAttribute('data-rp-glisser'); }
 
-  const VERSION = '0.15';
+  const VERSION = '0.19';
   const html = document.documentElement;
 
   const DOSSIER_NORMAL = 'data:image/gif;base64,R0lGODlhEAANAMQAAP/////urf/qmf7ni//lf//kef/hbf/gZP7dV//ZRP/WNP/SIP7OD//MAPrHAPbEAPLBAOq7AOa4AOCzANarANKoAMigALyWALKOAKiGAJp7AJJ0AP///wAAAAAAAAAAACH5BAUUABwALAAAAAAQAA0AAAV1IMc1jeMEYqqOQAtExJo2gGALwDRRlGWho4Fw6GpZGCgHgQBpOiW73u9RgBSvBECGATE0bmAbQpCpRA7foXqQIFckB4hgSacrBJrK5CARFP6Afwt4FRUHFAIGiouKDIQBFT4WFxcYGZcamRsNHAQNhaChhZwhADs=';
@@ -60700,13 +60767,13 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '[data-pf-carte] .pf-nom{display:flex;align-items:center;gap:6px;min-width:0;}',
       '[data-pf-carte] .pf-pseudo{font-weight:700;font-size:15px;color:inherit;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}',
       '[data-pf-carte] .pf-pseudo:hover{text-decoration:underline;}',
-      '[data-pf-carte] .pf-pseudo.pf-admin{color:#f13b3b;}',
+      '[data-pf-carte] .pf-pseudo.pf-admin{color:#8f25af;}',
       '[data-pf-carte] .pf-pseudo.pf-modo{color:#4ead3b;}',
       '[data-pf-carte] .famfamfam-flags{transform:none!important;margin:0!important;flex-shrink:0;}',
       '[data-pf-carte] .pf-etiquettes{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px;}',
       '[data-pf-carte] .pf-etiquettes:empty{display:none;}',
       '[data-pf-carte] .pf-tag{font-size:10.5px;font-weight:700;line-height:16px;padding:0 6px;border-radius:4px;background:rgba(127,127,127,.25);white-space:nowrap;}',
-      '[data-pf-carte] .pf-tag.pf-admin{background:#f13b3b;color:#fff;}',
+      '[data-pf-carte] .pf-tag.pf-admin{background:#8f25af;color:#fff;}',
       '[data-pf-carte] .pf-tag.pf-modo{background:#4ead3b;color:#fff;}',
       '[data-pf-carte] .pf-tag.pf-rouge{background:rgba(220,53,69,.85);color:#fff;}',
       '[data-pf-carte] .pf-infos{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0;}',
@@ -60761,7 +60828,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '[data-pf-act] .pf-post .pf-num{display:inline;padding:0;color:inherit;text-decoration:none;opacity:.7;}',
       '[data-pf-act] .pf-auteur{font-weight:700;color:inherit;text-decoration:none;}',
       '[data-pf-act] .pf-auteur:hover{text-decoration:underline;}',
-      '[data-pf-act] .pf-auteur.pf-admin{color:#f13b3b;}',
+      '[data-pf-act] .pf-auteur.pf-admin{color:#8f25af;}',
       '[data-pf-act] .pf-auteur.pf-modo{color:#4ead3b;}',
       '[data-pf-act] .pf-op{font-size:10px;font-weight:700;margin-left:5px;padding:0 4px;border-radius:3px;background:rgba(127,127,127,.3);}',
       '[data-pf-act] .pf-post .pf-date{margin-left:auto;}',
@@ -62591,7 +62658,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         const n = Date.now();
         const min = pt.t.filter(function (x) { return x > n - 60000; }).length;
         const k = (Array.isArray(pt.k) ? pt.k : []).map(function (x) { return new Date(x).toLocaleTimeString('fr-FR'); });
-        l.push('  Porte des pages (lectures de posts) : ' + min + ' / 20 sur la dernière minute' + (pt.b > n ? ' · BLOQUÉE encore ' + r0((pt.b - n) / 1000) + ' s' : '') +
+        l.push('  Porte des pages (lectures de posts) : ' + min + ' / 50 sur la dernière minute' + (pt.b > n ? ' · BLOQUÉE encore ' + r0((pt.b - n) / 1000) + ' s' : '') +
           ' · refus du serveur (429) récents : ' + (k.length ? k.join(', ') : 'aucun'));
       }
     } catch (e) { l.push('  ? (' + e.message + ')'); }
@@ -65334,8 +65401,9 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
   const ECO_PORTE = { id: 'porte', nom: 'Porte des pages', version: '1', page: true, code: function (window) {
     if (window.__ecoPorte) return;
     const RE = /\/nanachannel\/topics\/\d+\/posts\/?$/;
-    const CLE = 'eco-porte-posts', FEN = 60000, LIMITE = 20;
-    const PLAFOND = { site: LIMITE, eco: LIMITE - 6, fond: LIMITE - 10 };
+
+    const CLE = 'eco-porte-posts', FEN = 60000, LIMITE = 50;
+    const PLAFOND = { site: LIMITE, eco: LIMITE - 10, fond: LIMITE - 25 };
     function chemin(u) { try { const x = new URL(String(u), location.href); return x.origin === location.origin ? x : null; } catch (e) { return null; } }
     function estPosts(u) { const x = chemin(u); return !!x && RE.test(x.pathname); }
     function lire() {
