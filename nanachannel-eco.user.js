@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Nanachannel ECO+
 // @namespace    nanachannel-eco-plus
-// @version      0.9.394
+// @version      0.9.395
 // @downloadURL  https://github.com/Pompokov/nanachannel-eco-plus/raw/refs/heads/main/nanachannel-eco.user.js
 // @updateURL    https://github.com/Pompokov/nanachannel-eco-plus/raw/refs/heads/main/nanachannel-eco.user.js
 // @description  Nanachannel ECO+ : tous les modules réunis (Actualisation+, Blacklist+, Citations+, Fil+, Images+, Liens+, Messages+, MP+, Navigation+, Notifications+, Pages+, Profil+, Réactions+, Recherche+, Sondage+, Thèmes+, Uploads+, Vocaroo+, Widgets+), activables dans le menu ECO+ sous la bannière.
@@ -61,7 +61,7 @@
 // ==/UserScript==
 (function () {
   'use strict';
-  const ECO_VERSION = "0.9.394";
+  const ECO_VERSION = "0.9.395";
   const ECO_MODULES = [];
 
   function ecoMesuresUsine(W, mods, ecoute) {
@@ -31985,7 +31985,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "reactions", nom: "Réactions+", version: "1.97", desc: "Barre ⭐ des Favoris, stickers et réactions lisibles.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "reactions", nom: "Réactions+", version: "1.98", desc: "Barre ⭐ des Favoris, stickers et réactions lisibles.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("reactions");
 (function () {
   'use strict';
@@ -35323,7 +35323,9 @@
       }
       if (zone.closest('[data-rp-panneau], [' + ATTR_BARRE_FAV + ']')) return;
       const barre = barreOutils(zone);
-      if (!barre || barre.querySelector('[' + ATTR_ICONE + ']')) return;
+
+      if (barre && barre.querySelector('[' + ATTR_ICONE + ']')) { reperageBoutonsSite(zone, barre); return; }
+      if (!barre) return;
 
       const rb = Array.from(barre.querySelectorAll('*')).find(function (el) {
         return (el.textContent || '').trim() === 'RB' || /risi/i.test((el.getAttribute('title') || '') + (el.getAttribute('alt') || ''));
@@ -35608,8 +35610,23 @@
 
   let sourceSmileys = null;
 
+  function reperageBoutonsSite(zone, barre) {
+    barre = barre || barreOutils(zone);
+    if (!barre) return;
+    const ok = function (b) { return b && b.isConnected && b.parentElement === barre; };
+    if (ok(zone._rpBoutonHap) && ok(zone._rpBoutonRB)) return;
+    const enfants = Array.from(barre.children).filter(function (c) { return !c.hasAttribute(ATTR_ICONE) && !c.hasAttribute('data-eco-ui'); });
+    const rb = enfants.find(function (c) {
+      return c.querySelector('img.risibank') || (c.textContent || '').trim() === 'RB' || /risi/i.test((c.getAttribute('title') || '') + (c.getAttribute('data-eco-title') || ''));
+    }) || null;
+    let hap = rb && rb.previousElementSibling && !rb.previousElementSibling.hasAttribute(ATTR_ICONE) ? rb.previousElementSibling : null;
+    if (!hap) hap = enfants.find(function (c) { return c !== rb && c.tagName === 'BUTTON' && c.querySelector(':scope > img') && !c.querySelector('img.risibank') && !c.querySelector('.format-toggle-btn'); }) || null;
+    if (rb) { zone._rpBoutonRB = rb; if (reglages.rbBarreOutils === false) rb.style.display = 'none'; }
+    if (hap) { zone._rpBoutonHap = hap; if (reglages.hapBarreOutils === false) hap.style.display = 'none'; }
+  }
   function zoneSourceSmileys(barreFav) {
     const z = barreFav._rpZone;
+    if (z && !(z._rpBoutonHap && z._rpBoutonHap.isConnected)) reperageBoutonsSite(z);
     if (z) return z._rpBoutonHap && z._rpBoutonHap.isConnected ? z : null;
     if (sourceSmileys && sourceSmileys.zone.isConnected && sourceSmileys.zone._rpBoutonHap && sourceSmileys.zone._rpBoutonHap.isConnected) return sourceSmileys.zone;
     return editeurAvec('_rpBoutonHap');
