@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Nanachannel ECO+
 // @namespace    nanachannel-eco-plus
-// @version      0.9.633
+// @version      0.9.671
 // @downloadURL  https://github.com/Pompokov/nanachannel-eco-plus/raw/refs/heads/main/nanachannel-eco.user.js
 // @updateURL    https://github.com/Pompokov/nanachannel-eco-plus/raw/refs/heads/main/nanachannel-eco.user.js
 // @description  Nanachannel ECO+ : tous les modules réunis (Actualisation+, Blacklist+, Citations+, Fil+, Images+, Liens+, Messages+, MP+, Notifications+, Outils+ (Uploads, Vocaroo, Sondage, barre d'outils), Pages+ (avec la navigation), Profil+, Réactions+, Recherche+, Thèmes+, Widgets+), activables dans le menu ECO+ sous la bannière. Mode lite ECO− (clic sur le + du titre du menu).
@@ -64,7 +64,7 @@
 // ==/UserScript==
 (function () {
   'use strict';
-  const ECO_VERSION = "0.9.633";
+  const ECO_VERSION = "0.9.671";
   const ECO_MODULES = [];
 
   function ecoMesuresUsine(W, mods, ecoute) {
@@ -586,7 +586,7 @@
     e.stopImmediatePropagation();
   }, true);
 
-  const ECO_DEFAUTS = {"nanachan-blacklist-plus":{"v":4,"reglages":{"mode":"discret","topics":"cache"},"liste":{}},"nanachan-citations-plus":{"survol":true,"apercuTexte":true,"apercuRepondu":true,"apercuSujet":true,"sansApercuSiLigne":true,"sansApercuSiVisible":true,"delaiSurvol":600,"repondu":true,"indentation":16,"compact":true,"mediasApi":true,"ligneCitation":true,"affCitations":"numeroPseudo","affReponses":"numeroPseudo","couleurRangs":true,"ordreChrono":true,"mentionOP":true,"surlignage":true,"boutonSujet":true,"infosSujet":false,"m446":true},"nanachan-fil-plus":{"v":1,"reglages":{"ecrire":"bas","actuAuto":60,"miseEnAvant":true,"pastilleFil":true,"pseudo":"profil"},"suivis":{}},"nanachan-notifications-plus":{"suivis":{},"exclus":[],"reglages":{"intervalle":60,"suivreFavoris":true,"notifPage":true,"dureeNotif":8,"notifNavigateur":false,"compteurOnglet":true,"styleLigne":"bandeau","tailleCloche":100,"styleCloche":"plus","couleurMessages":"#E0524F","couleurTopics":"#3E8BFF","couleurFavoris":"#F2B526","couleurMp":"#A06BFF","couleurLigneMode":"type","couleurLigne":"#DC3545","dnd":false,"dndForum":true,"dndSuivis":true,"dndFavoris":true,"dndMp":true,"notifMp":true,"dndRecap":true,"couleurFil":"#2EAD7C","dndFil":true,"notifFil":true,"notifForum":true,"notifSuivis":true,"notifFavoris":true,"suivreMesTopics":true,"mesTopics":"creation","m055":true,"histoForum":50}},"nanachan-pages-plus":{"topic":{"mode":"saisie","chargement":"auto","autoDirect":true,"m035":true,"colonne":"partout","colonneRepliee":true,"colonneVue":"compact","colonnePages":"liste","colonneVignette":44,"colonneCarte":120},"liste":{"mode":"saisie","chargement":"auto","autoDirect":false,"vue":"liste","carte":"m","taille":170,"gifAnimes":true,"apercu":true,"compteChaud":true,"titresNouveaux":true}},"nanachan-profil-plus":{"liens":true},"nanachan-reactions-plus":{"tailleSticker":32,"tailleEmoji":18,"sansFond":true,"positionNombre":"dessus","rbBarreOutils":false,"hapBarreOutils":false,"boutonPostFavoris":false,"zoomSurvol":true,"zoomTaille":150,"smileyBouton":"","smileyNom":"","iconeFavoris":"","iconeFavorisNom":"","rangeesFavoris":2,"tailleFavoris":0,"vueParDossier":false,"vueFavoris":"moyennes","dossiersReduits":false,"dossiersReduitsEtroit":true,"dossiersVisibles":7,"quickReacs":true,"quickNombre":4,"quickListe":[]},"nanachan-sondage-plus":{},"nanachan-uploads-plus":{"hote":"noelshack","hoteVideo":"gif","cacherPhotoForum":true,"prio166":true,"gifLossyAuto":true,"webmCompr":false},"nanachan-vocaroo-plus":{"boutonPosts":true},"nanachannel-eco-plus":{"modules":{},"tweaks":{"ecritos":"normal","infobulles":"non","pings":true,"widgetsRetract":true,"pseudosListe":true,"photosPdp":"tout","recadrePdp":true,"couleursStaff":true,"flouNsfw":true,"tagsTitre":true,"spoilCover":"medias","blocsCode":true,"pemt":true,"erreursFermer":"court","drapeauxPays":true,"aideForum":true,"sansFab":false,"menuTopic":true,"nouveauxPosts":true},"apparence":"lie"},"nanachannel-eco-plus-sections":{"blacklist|Options":false,"blacklist|Masquer quelqu'un":true,"blacklist|Utilisateurs masqués (0)":false,"blacklist|Modérateurs et admins (chez toi) (0)":false,"blacklist|Affichage":true,"citations|Liens de topic":false,"citations|Citations et réponses":false,"citations|Affichage des citations":true,"fil|Blogs suivis":false,"images|Recherche d'image":true,"eco:tweaks|🩹 Fixes du forum (patchs non officiels)":false,"messages|Édition d'un post":false,"mpplus|Liste des discussions":true,"mpplus|Dépannage":true,"sondage|Sondages dans les messages":true,"sondage|StrawPoll":false,"uploads|Taille des images dans le post":true,"uploads|Hébergeurs tiers activés":true,"vocaroo|Barre Vocaroo+":true,"vocaroo|Envoi":true,"vocaroo|Micro":true,"vocaroo|Posts":true,"eco:tweaks|🏠 Page d'accueilRetouches de la page d'":false,"eco:tweaks|📐 Mise en pagePlacement des éléments du":false,"eco:tweaks|📱 Application NanachannelLe forum s'ins":false,"messages|Modification d'un post":true,"liens|Liens":true,"navigation|Clic et maintien":false,"navigation|Emplacement des flèches":false,"notifications|Dans un topic":false,"notifications|Alertes":false,"notifications|Ne pas déranger":false,"notifications|Fonctionnement":false,"notifications|Apparence":false,"pages|💬 Topics":false,"pages|📋 Liste des sujets":true,"pages|Affichage":false,"profil|Activité":true,"profil|Sections repliées":true,"profil|Page de profil":true,"recherche|Topics":true,"recherche|Appui maintenu sur un tag (= Ctrl + clic":true,"themes|Mes thèmes(0)":true,"eco:tweaks|👤 PseudosPhotos, couleurs et suggestion":false}};
+  const ECO_DEFAUTS = {"nanachan-blacklist-plus":{"v":4,"reglages":{"mode":"discret","topics":"cache"},"liste":{}},"nanachan-citations-plus":{"survol":true,"apercuTexte":true,"apercuRepondu":true,"apercuSujet":true,"sansApercuSiLigne":true,"sansApercuSiVisible":true,"delaiSurvol":600,"repondu":true,"indentation":16,"compact":true,"mediasApi":true,"ligneCitation":true,"affCitations":"numeroPseudo","affReponses":"numeroPseudo","couleurRangs":true,"ordreChrono":true,"mentionOP":true,"surlignage":true,"boutonSujet":true,"infosSujet":false,"m446":true},"nanachan-fil-plus":{"v":1,"reglages":{"ecrire":"bas","actuAuto":60,"miseEnAvant":true,"pastilleFil":true,"pseudo":"profil"},"suivis":{}},"nanachan-notifications-plus":{"suivis":{},"exclus":[],"reglages":{"intervalle":60,"suivreFavoris":true,"notifPage":true,"dureeNotif":8,"notifNavigateur":false,"compteurOnglet":true,"styleLigne":"bandeau","tailleCloche":100,"styleCloche":"plus","couleurMessages":"#E0524F","couleurTopics":"#3E8BFF","couleurFavoris":"#F2B526","couleurMp":"#A06BFF","couleurLigneMode":"type","couleurLigne":"#DC3545","dnd":false,"dndForum":true,"dndSuivis":true,"dndFavoris":true,"dndMp":true,"notifMp":true,"dndRecap":true,"couleurFil":"#2EAD7C","dndFil":true,"notifFil":true,"notifForum":true,"notifSuivis":true,"notifFavoris":true,"suivreMesTopics":true,"mesTopics":"creation","m055":true,"histoForum":50}},"nanachan-pages-plus":{"topic":{"mode":"saisie","chargement":"auto","autoDirect":true,"m035":true,"colonne":"partout","colonneRepliee":true,"colonneVue":"compact","colonnePages":"liste","colonneVignette":44,"colonneCarte":120},"liste":{"mode":"saisie","chargement":"auto","autoDirect":false,"vue":"liste","carte":"m","taille":170,"gifAnimes":true,"apercu":true,"compteChaud":true,"titresNouveaux":true}},"nanachan-profil-plus":{"liens":true},"nanachan-reactions-plus":{"tailleSticker":32,"tailleEmoji":18,"sansFond":true,"positionNombre":"dessus","rbBarreOutils":false,"hapBarreOutils":false,"boutonPostFavoris":false,"zoomSurvol":true,"zoomTaille":150,"smileyBouton":"","smileyNom":"","iconeFavoris":"","iconeFavorisNom":"","rangeesFavoris":2,"tailleFavoris":0,"vueParDossier":false,"vueFavoris":"moyennes","dossiersReduits":false,"dossiersReduitsEtroit":true,"dossiersVisibles":7,"quickReacs":true,"quickNombre":4,"quickListe":[]},"nanachan-sondage-plus":{},"nanachan-uploads-plus":{"hote":"noelshack","hoteVideo":"gif","cacherPhotoForum":true,"prio166":true,"gifLossyAuto":true,"webmCompr":false},"nanachan-vocaroo-plus":{"boutonPosts":true},"nanachannel-eco-plus":{"modules":{},"tweaks":{"ecritos":"normal","infobulles":"non","pings":true,"widgetsRetract":true,"pseudosListe":true,"photosPdp":"tout","recadrePdp":true,"couleursStaff":true,"flouNsfw":true,"tagsTitre":true,"spoilCover":"medias","blocsCode":true,"pemt":true,"ctrlEntree":true,"fiche":true,"erreursFermer":"court","drapeauxPays":true,"aideForum":true,"sansFab":false,"menuTopic":true,"nouveauxPosts":true},"apparence":"lie"},"nanachannel-eco-plus-sections":{"blacklist|Options":false,"blacklist|Masquer quelqu'un":true,"blacklist|Utilisateurs masqués (0)":false,"blacklist|Modérateurs et admins (chez toi) (0)":false,"blacklist|Affichage":true,"citations|Liens de topic":false,"citations|Citations et réponses":false,"citations|Affichage des citations":true,"fil|Blogs suivis":false,"images|Recherche d'image":true,"eco:tweaks|🩹 Fixes du forum (patchs non officiels)":false,"messages|Édition d'un post":false,"mpplus|Liste des discussions":true,"mpplus|Dépannage":true,"sondage|Sondages dans les messages":true,"sondage|StrawPoll":false,"uploads|Taille des images dans le post":true,"uploads|Hébergeurs tiers activés":true,"vocaroo|Barre Vocaroo+":true,"vocaroo|Envoi":true,"vocaroo|Micro":true,"vocaroo|Posts":true,"eco:tweaks|🏠 Page d'accueilRetouches de la page d'":false,"eco:tweaks|📐 Mise en pagePlacement des éléments du":false,"eco:tweaks|📱 Application NanachannelLe forum s'ins":false,"messages|Modification d'un post":true,"liens|Liens":true,"navigation|Clic et maintien":false,"navigation|Emplacement des flèches":false,"notifications|Dans un topic":false,"notifications|Alertes":false,"notifications|Ne pas déranger":false,"notifications|Fonctionnement":false,"notifications|Apparence":false,"pages|💬 Topics":false,"pages|📋 Liste des sujets":true,"pages|Affichage":false,"profil|Activité":true,"profil|Sections repliées":true,"profil|Page de profil":true,"recherche|Topics":true,"recherche|Appui maintenu sur un tag (= Ctrl + clic":true,"themes|Mes thèmes(0)":true,"eco:tweaks|👤 PseudosPhotos, couleurs et suggestion":false}};
   const ECO_DEFAUTS_GM = {"actualisation:actifPageForum": false, "actualisation:tailleNotif": 100};
 
   function ecoCompleter(cible, def) {
@@ -3676,7 +3676,7 @@
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -8710,14 +8710,14 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "pages", nom: "Pages+", version: "1.47", desc: "Boutons flottants ⏫ ↻ ⏬ (ex-Navigation+). Par pages, saisie du n° de page ; topics sans pages (début et fin).", debut: "start", page: true, reglages: true, code: function (window, history) {
+  ECO_MODULES.push({ id: "pages", nom: "Pages+", version: "1.49", desc: "Boutons flottants ⏫ ↻ ⏬ (ex-Navigation+). Par pages, saisie du n° de page ; topics sans pages (début et fin).", debut: "start", page: true, reglages: true, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("pages");
 
   function cheminIci() { return location.pathname.replace(/^(\/topics\/\d+\/[^/]+)\/\d+\/?$/, '$1'); }
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -10339,6 +10339,8 @@
 
   function dansUnTopic() { return /\/topics\/\d+/.test(cheminIci()); }
 
+  const PAS_AU_SITE = '[data-eco-ui], [data-sbp-medias], [data-fp-ui], [data-fp-pagination], .sbp-med-boite, .sbp-medp-barre, .widget-col, .medias-container';
+
   function paginations() {
     const res = new Set();
     document.querySelectorAll('.pagination').forEach(function (p) { if (!p.closest('[' + ATTR + ']')) res.add(p); });
@@ -10349,7 +10351,7 @@
 
     return Array.from(res).filter(function (p) {
       return !p.closest('.topics-wrapper') && !p.querySelector('.topics-wrapper') &&
-        !p.closest('[data-sbp-medias], .sbp-med-boite, .sbp-medp-barre, .widget-col, .medias-container');
+        !p.closest(PAS_AU_SITE);
     });
   }
   function texteBouton(b) { return (b.textContent || '').replace(/\s+/g, ' ').trim(); }
@@ -11036,14 +11038,14 @@
     const res = [];
     document.querySelectorAll('.page-nav-btn:not([' + ATTR + '])').forEach(function (b) {
       const p = b.parentElement;
-      if (p && res.indexOf(p) === -1 && !p.closest('.topics-wrapper')) res.push(p);
+      if (p && res.indexOf(p) === -1 && !p.closest('.topics-wrapper') && !p.closest(PAS_AU_SITE)) res.push(p);
     });
     return res;
   }
 
   function rafraichirListe() {
     const fleches = Array.from(document.querySelectorAll('.page-nav-btn:not([' + ATTR + '])')).filter(function (x) {
-      return !x.closest('[' + ATTR + ']') && !x.closest('.topics-wrapper');
+      return !x.closest('[' + ATTR + ']') && !x.closest('.topics-wrapper') && !x.closest(PAS_AU_SITE);
     });
     const actives = fleches.filter(function (x) { return !x.disabled; });
     const b = actives[actives.length - 1];
@@ -14209,7 +14211,7 @@
   });
   function cssFavDans(rc) {
     const hote = rc === document ? (document.head || document.documentElement) : rc;
-    if (hote.querySelector(':scope > style[data-pp-fav]')) return;
+    if (Array.prototype.some.call(hote.children, function (x) { return x.hasAttribute('data-pp-fav') && x.localName === 'style'; })) return;
     const st = document.createElement('style');
     st.setAttribute('data-pp-fav', '');
     st.textContent = cssFavPP();
@@ -15141,10 +15143,10 @@
       const saisie = modePagesCol() === 'saisie';
       num.style.display = saisie ? 'none' : '';
       champ.style.display = saisie ? '' : 'none';
-      num.textContent = n;
-      if (col.sr && col.sr.activeElement !== champ) champ.value = n;
+      ecrireCol(num, n);
+      if (col.sr && col.sr.activeElement !== champ && champ.value !== String(n)) champ.value = n;
       champ.style.width = (String(N).length + 2) + 'ch';
-      total.textContent = '/ ' + N;
+      ecrireCol(total, '/ ' + N);
       prem.disabled = prec.disabled = n <= 1 || col.chargement;
       suiv.disabled = der.disabled = n >= N || col.chargement;
       prem.style.display = der.style.display = saisie ? '' : 'none';
@@ -15521,19 +15523,21 @@
       }, 10000);
     }
   }
+  function ecrireCol(x, t) { t = String(t); if (x.textContent !== t) x.textContent = t; }
+  function titrerCol(x, t) { if (x.title !== t) x.title = t; }
   function majEtatCol() {
     if (!col.etat) return;
     const e = col.etat;
-    e.src.textContent = col.source === 'rp' ? 'filtrés · ' + col.items.length : pagineCol() ? '' : col.fin >= col.debut ? (col.debut === col.fin ? 'page ' + col.debut : 'pages ' + col.debut + '–' + col.fin) : '';
+    ecrireCol(e.src, col.source === 'rp' ? 'filtrés · ' + col.items.length : pagineCol() ? '' : col.fin >= col.debut ? (col.debut === col.fin ? 'page ' + col.debut : 'pages ' + col.debut + '–' + col.fin) : '');
     if (e.nav) e.nav._maj();
-    e.src.title = col.source === 'rp' ? 'Liste filtrée de Recherche+ (tags, dossiers, mots-clés)' : '';
+    titrerCol(e.src, col.source === 'rp' ? 'Liste filtrée de Recherche+ (tags, dossiers, mots-clés)' : '');
     e.maj.toggleAttribute('data-tourne', col.chargement);
-    e.plier.textContent = col.etroit ? '✕' : '‹';
-    e.plier.title = col.etroit ? 'Fermer' : 'Replier la liste (› pour la rouvrir)';
+    ecrireCol(e.plier, col.etroit ? '✕' : '‹');
+    titrerCol(e.plier, col.etroit ? 'Fermer' : 'Replier la liste (› pour la rouvrir)');
     e.avant.style.display = col.source === 'api' && col.debut > 1 && !pagineCol() ? '' : 'none';
-    e.avant.textContent = '▲ Page ' + (col.debut - 1) + ' (plus récents)';
-    col.bas.textContent = col.erreur || (col.chargement ? 'Chargement…' : !col.items.length ? 'Aucun sujet.' :
-      pagineCol() ? '' : (col.source === 'api' ? col.finAtteinte : col.rendus >= col.items.length) ? 'Fin de la liste' : '');
+    ecrireCol(e.avant, '▲ Page ' + (col.debut - 1) + ' (plus récents)');
+    ecrireCol(col.bas, col.erreur || (col.chargement ? 'Chargement…' : !col.items.length ? 'Aucun sujet.' :
+      pagineCol() ? '' : (col.source === 'api' ? col.finAtteinte : col.rendus >= col.items.length) ? 'Fin de la liste' : ''));
   }
   function iconeCol(s) {
     if (s.is_epingle) {
@@ -16064,7 +16068,7 @@
       if (o.style.top !== t) o.style.top = t;
       const txt = col.etroit ? '☰' : '›';
       if (o.textContent !== txt) o.textContent = txt;
-      o.title = col.etroit ? 'Liste des sujets' : 'Afficher la liste des sujets';
+      titrerCol(o, col.etroit ? 'Liste des sujets' : 'Afficher la liste des sujets');
       const vu = col.etroit ? !col.ouvert : replie;
       if (vu && o.style.display === 'none' && animCol()) o.animate([{ translate: '-100% 0' }, { translate: '0 0' }], { duration: 220 * animCol(), delay: 120 * animCol(), easing: COURBE_COL, fill: 'backwards' });
       o.style.display = vu ? '' : 'none';
@@ -16245,7 +16249,7 @@
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -16893,8 +16897,20 @@
     if (encoche.title !== titre) { encoche.title = titre; encoche.setAttribute('aria-label', titre); }
   }
 
+  function basZoneMp(gauche) {
+    const c = document.querySelector('#app .container-mp .composer');
+    if (!c) return 0;
+    const r = c.getBoundingClientRect();
+    if (!r.width || !r.height || r.top >= window.innerHeight || r.bottom <= 0) return 0;
+    const bord = BORD_FLECHES + TAILLE_FLECHE;
+    if (gauche ? r.left >= bord : r.right <= window.innerWidth - bord) return 0;
+    const m = c.closest('.container-mp');
+    if (!m || getComputedStyle(m).position !== 'fixed') return 0;
+    return Math.max(0, Math.round(window.innerHeight - r.top)) + 8;
+  }
   function basBoutonSite(gauche) {
-    if (gauche) return 0;
+    const mp = basZoneMp(gauche);
+    if (mp || gauche) return mp;
     const f = document.querySelector('#app .fab-new-topic');
     if (!f) return 0;
     const r = f.getBoundingClientRect();
@@ -17079,7 +17095,7 @@
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -18619,7 +18635,7 @@
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -18840,6 +18856,7 @@
 
     const entete = document.createElement('div');
     entete.style.cssText = 'display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;font-weight:bold;';
+    entete.setAttribute('data-cp-entete', '');
     entete.textContent = '⚙ Citations+';
     const croix = document.createElement('span');
     croix.textContent = '✕';
@@ -22300,7 +22317,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "images", nom: "Images+", version: "0.87", desc: "Grand aperçu au survol, galerie au clic, tailles P / M / G / O, recherche d'image.", debut: "idle", page: true, reglages: false, code: function (window, history) {
+  ECO_MODULES.push({ id: "images", nom: "Images+", version: "0.88", desc: "Grand aperçu au survol, galerie au clic, tailles P / M / G / O, recherche d'image.", debut: "idle", page: true, reglages: false, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("images");
 (function () {
   'use strict';
@@ -22308,7 +22325,7 @@
   if (document.documentElement.hasAttribute('data-ip-lance')) return;
   document.documentElement.setAttribute('data-ip-lance', '');
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -23519,6 +23536,28 @@
   document.addEventListener('load', function (e) { const t = e.target; if (t instanceof HTMLImageElement && t.matches(GAB_SELECTEUR)) appliquer(t); }, true);
   let minuteurResize = null;
   window.addEventListener('resize', function () { clearTimeout(minuteurResize); minuteurResize = setTimeout(function () { toutAppliquer(null); }, 150); });
+
+  let minuteurLargeur = null;
+  document.addEventListener('eco-largeur-posts', function () { clearTimeout(minuteurLargeur); minuteurLargeur = setTimeout(function () { toutAppliquer(null, true); }, 60); });
+  if (typeof ResizeObserver !== 'undefined') {
+    let colonneVue = null, largeurVue = 0;
+    const roColonne = new ResizeObserver(function (l) {
+      const w = Math.round(l[l.length - 1].contentRect.width);
+      if (!w || w === largeurVue) return;
+      const premiere = !largeurVue;
+      largeurVue = w;
+      if (!premiere) { clearTimeout(minuteurLargeur); minuteurLargeur = setTimeout(function () { toutAppliquer(null, true); }, 150); }
+    });
+    const suivreColonne = function () {
+      const c = document.querySelector('.app-col');
+      if (c === colonneVue) return;
+      if (colonneVue) roColonne.unobserve(colonneVue);
+      colonneVue = c;
+      if (c) roColonne.observe(c);
+    };
+    suivreColonne();
+    new MutationObserver(ecoPlanificateur(suivreColonne)).observe(document.body, { childList: true, subtree: true });
+  }
 
   document.addEventListener('nanachan-tailles-reglages', function () { lireRegUp(); toutAppliquer(null); });
   window.addEventListener('storage', function (e) {
@@ -25638,6 +25677,8 @@
     b.title = dans ? 'Dans « ' + nom + ' » — clic pour retirer de la Collection' : 'Ajouter à la Collection (Ajouts récents)';
   });
 
+  function galTouche(id, def) { try { const t = JSON.parse(document.documentElement.getAttribute('data-eco-touches') || '{}'); return typeof t[id] === 'string' ? t[id] : def; } catch (e) { return def; } }
+
   function galPoserGrille(on) {
     const r = gal.racine, b = r.querySelector('[data-g="grille"]');
     galFermerMenu();
@@ -25932,9 +25973,12 @@
   }
   document.addEventListener('keydown', function (e) {
     if (!galOuverte()) return;
-    const k = e.key;
+    const k = e.key, seule = !e.ctrlKey && !e.metaKey && !e.altKey && !(e.target && /^(INPUT|TEXTAREA)$/.test(e.target.tagName) && e.target.type !== 'range') ? (e.shiftKey && /^[a-z]$/i.test(k) ? 'shift+' : '') + k.toLowerCase() : '';
     let fait = true;
-    if (k === 'Escape') {
+
+    if (seule && seule === galTouche('g.grille', 'g')) { if (!e.repeat) galPoserGrille(!gal.racine.hasAttribute('data-grille')); }
+    else if (seule && seule === galTouche('g.son', 'm') && gal.media && gal.media.tagName === 'VIDEO') { if (!e.repeat) gal.lecteur.son(); }
+    else if (k === 'Escape') {
       if (gal.menu.style.display === 'block') galFermerMenu();
       else if (gal.racine.hasAttribute('data-grille')) { gal.racine.removeAttribute('data-grille'); const b = gal.racine.querySelector('[data-g="grille"]'); if (b) b.setAttribute('aria-pressed', 'false'); }
       else fermerGalerie(false);
@@ -25974,7 +26018,7 @@
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -26709,7 +26753,7 @@
     '[' + ATTR + '-menu] label input{margin:2px 0 0;flex:none;cursor:pointer;}' +
     '[' + ATTR + '-menu] label small{display:block;opacity:.55;font-size:11px;}' +
     '[' + ATTR + '-menu]{max-height:calc(100vh - 16px);overflow:auto;}' +
-    '[' + ATTR + '-menu] .lp-bascule{display:block;width:100%;margin:4px 0 2px;padding:4px 6px;text-align:left;background:rgba(127,127,127,.12);color:inherit;border:0;border-radius:4px;cursor:pointer;font-size:12px;}' +
+    '[' + ATTR + '-menu] .lp-bascule{display:block;width:100%;margin:4px 0 2px;padding:4px 6px;text-align:left;background:rgba(127,127,127,.12);color:inherit;border:0;border-radius:4px;cursor:pointer;font-size:12px;font-family:inherit;}' +
     '[' + ATTR + '-menu] .lp-bascule:hover{background:rgba(127,127,127,.22);}' +
     '[' + ATTR + '-menu] .lp-medias{margin:2px 0 4px;border:1px solid #373B41;border-radius:6px;overflow:hidden;}' +
     '[' + ATTR + '-menu] .lp-mcorps{max-height:230px;overflow:auto;}' +
@@ -26718,6 +26762,7 @@
     '[' + ATTR + '-menu] .lp-mcorps .lp-mligne:nth-child(odd){background:rgba(127,127,127,.06);}' +
     '[' + ATTR + '-menu] .lp-mcorps .lp-mligne:hover{background:rgba(127,127,127,.16);}' +
     '[' + ATTR + '-menu] .lp-mtete{background:rgba(127,127,127,.14);font-size:11px;opacity:.85;}' +
+    '[' + ATTR + '-menu] .lp-mtete > span:not(.lp-mnom){text-align:left;}' +
     '[' + ATTR + '-menu] .lp-col{background:none;border:0;color:inherit;font-size:11px;cursor:pointer;padding:0;text-decoration:underline dotted;}' +
     '[' + ATTR + '-menu] .lp-col:disabled{cursor:default;opacity:.4;text-decoration:none;}' +
     '[' + ATTR + '-menu] .lp-mnom{display:flex;align-items:center;gap:6px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}' +
@@ -27707,9 +27752,14 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "messages", nom: "Messages+", version: "0.97", desc: "Fenêtre de réponse flottante et aperçu de l'édition.", debut: "idle", page: true, reglages: false, code: function (window, history) {
+  ECO_MODULES.push({ id: "messages", nom: "Messages+", version: "1.01", desc: "Fenêtre de réponse flottante et aperçu de l'édition.", debut: "idle", page: true, reglages: false, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("messages");
 
+    function toucheDe(id, def) { try { const t = JSON.parse(document.documentElement.getAttribute('data-eco-touches') || '{}'); return typeof t[id] === 'string' ? t[id] : def; } catch (e) { return def; } }
+    function combiDe(e) { const k = String(e.key || '').toLowerCase(); return (e.ctrlKey || e.metaKey ? 'ctrl+' : '') + (e.shiftKey && /^[a-z]$/.test(k) ? 'shift+' : '') + k; }
+    function motsDe(c) { return c.replace(/^ctrl\+/, /Mac/i.test(navigator.platform || '') ? '⌘ + ' : 'Ctrl + ').replace('shift+', 'Maj + ').replace(/.$/, function (x) { return x.toUpperCase(); }); }
+    const TOUCHES_AA = { b: 'ctrl+b', i: 'ctrl+i', u: 'ctrl+u', s: 'ctrl+shift+s', code: 'ctrl+e', spoil: 'ctrl+shift+h', gros: 'ctrl+shift+b', arc: 'ctrl+shift+a' };
+    function motsAa(k) { return TOUCHES_AA[k] ? motsDe(toucheDe('m.' + k, TOUCHES_AA[k])) : ''; }
     let mpEnclos = null;
     (function aaPlus() {
       const ENTREES = [
@@ -27738,7 +27788,6 @@
         code: ico + '<path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>',
       };
       const NOMS_K = { 'gras': 'b', 'italique': 'i', 'souligné': 'u', 'barré': 's', 'spoil': 'spoil', 'gros': 'gros', 'arc-en-ciel': 'arc', 'code': 'code' };
-      const TOUCHES = { b: 'Ctrl + B', i: 'Ctrl + I', u: 'Ctrl + U', s: 'Ctrl + Maj + S', code: 'Ctrl + E' };
       st.textContent += M + ':not([hidden]){display:grid;grid-template-columns:repeat(4,1fr);gap:2px;box-sizing:border-box;width:270px;max-width:calc(100vw - 16px);padding:6px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.35)}' +
         M + ':not([data-pf-format]){left:0;right:auto;transform:none;margin-bottom:6px}' +
         I + '{grid-column:span 2;display:flex;flex-direction:row-reverse;align-items:center;justify-content:flex-end;gap:10px;box-sizing:border-box;width:100%;min-height:34px;margin:0;padding:4px 10px;border-radius:7px;text-align:left;white-space:nowrap;line-height:1.2;cursor:pointer}' +
@@ -27811,7 +27860,11 @@
           if (!k || b.hasAttribute('data-mp-aa-k')) return;
           b.setAttribute('data-mp-aa-k', k);
           b.insertAdjacentHTML('beforeend', ICONES[k]);
-          if (TOUCHES[k]) b.title = nom + ' (' + TOUCHES[k] + ')';
+          if (TOUCHES_AA[k]) {
+            const titrer = function () { const t = motsAa(k); b.title = nom + (t ? ' (' + t + ')' : ''); };
+            titrer();
+            b._mpTitrer = titrer;
+          }
         });
       }
 
@@ -27832,6 +27885,7 @@
         }).observe(document.documentElement, { childList: true, subtree: true });
       } catch (e) {  }
       tout();
+      document.addEventListener('eco-touches', function () { document.querySelectorAll('[data-mp-aa-k]').forEach(function (b) { if (b._mpTitrer) b._mpTitrer(); }); });
       document.addEventListener('click', function (e) {
         const aa = e.target && e.target.closest && e.target.closest('button.bouton-toolbar[title="Formatage du texte"], .bouton-toolbar.format-toggle-btn');
         if (!aa) return;
@@ -28061,7 +28115,9 @@
           bt.setAttribute('data-mp-aa-cle', x[2]);
           bt.setAttribute('aria-label', x[3]);
           bt.setAttribute('aria-pressed', 'false');
-          bt.title = x[3] + ' (' + x[0] + '…' + x[1] + ')' + ({ b: ' · Ctrl + B', i: ' · Ctrl + I', u: ' · Ctrl + U', s: ' · Ctrl + Maj + S', code: ' · Ctrl + E' }[x[2]] || '');
+          const titrer = function () { const t = motsAa(x[2]); bt.title = x[3] + ' (' + x[0] + '…' + x[1] + ')' + (t ? ' · ' + t : ''); };
+          titrer();
+          document.addEventListener('eco-touches', titrer);
           bt.innerHTML = x[4];
           bt.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); basculer(x); });
           bulle.appendChild(bt);
@@ -28154,7 +28210,7 @@
           const k = cleEntree(it);
 
           const on = !!(k && e[k] && !(k === 'code' && c.a === c.b));
-          if (k === 'code') it.title = e.code && c.a === c.b ? 'Nouveau bloc de code, sous celui-ci' : 'Bloc de code ou dessin ASCII ([code]…[\\code]) · Ctrl + E';
+          if (k === 'code') it.title = e.code && c.a === c.b ? 'Nouveau bloc de code, sous celui-ci' : 'Bloc de code ou dessin ASCII ([code]…[\\code])' + (motsAa('code') ? ' · ' + motsAa('code') : '');
           if (it.hasAttribute('data-mp-aa-on') !== on) it.toggleAttribute('data-mp-aa-on', on);
         });
       }
@@ -28370,6 +28426,7 @@
       }, true);
       document.addEventListener('keydown', function (e) {
         if (e.key !== 'Enter' || e.shiftKey || e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+        if (e.isTrusted && document.documentElement.hasAttribute('data-eco-ctrl-entree')) return;
         const c = zoneActive(), cadre = c && cadreDe(c.zone);
         if (cadre && cadre.querySelector('input.input-mp')) nettoyer(c.zone);
       }, true);
@@ -28556,7 +28613,7 @@
         if (nom.textContent !== t) nom.textContent = t;
         poser(nom, 'title', t);
         [['plus', 'Nouveau bloc de code, sous celui-ci'],
-          ['sortir', code ? 'Écrire après le bloc (Ctrl + Entrée)' : 'Continuer en texte normal (Ctrl + Entrée)'],
+          ['sortir', (code ? 'Écrire après le bloc' : 'Continuer en texte normal') + (document.documentElement.hasAttribute('data-eco-ctrl-entree') ? '' : ' (Ctrl + Entrée)')],
           ['retirer', code ? 'Retirer les balises de ce bloc (le texte reste)' : 'Retirer ' + t + ' (le texte reste)']].forEach(function (x) {
           const b = barreCode.querySelector('[data-act="' + x[0] + '"]');
           if (x[0] === 'plus') b.style.setProperty('display', code ? 'inline-flex' : 'none', 'important');
@@ -28656,9 +28713,12 @@
 
       document.addEventListener('keydown', function (e) {
         if (!(e.ctrlKey || e.metaKey) || (e.ctrlKey && e.metaKey) || e.altKey || e.isComposing) return;
-        const t = String(e.key || '').toLowerCase();
-        const k = e.shiftKey ? (t === 's' ? 's' : null) : { b: 'b', i: 'i', u: 'u', e: 'code' }[t];
-        if (!k) return;
+        const cb = combiDe(e), k = Object.keys(TOUCHES_AA).find(function (x) { return toucheDe('m.' + x, TOUCHES_AA[x]) === cb; });
+        if (!k) {
+
+          if (e.target && e.target.isContentEditable && Object.keys(TOUCHES_AA).some(function (x) { return TOUCHES_AA[x] === cb; }) && zoneActive()) { e.preventDefault(); e.stopPropagation(); }
+          return;
+        }
         const c = zoneActive();
         if (!c) return;
         e.preventDefault();
@@ -28701,7 +28761,7 @@
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -28912,7 +28972,7 @@
     '[data-mp-visuel-ed] [data-mp-spoil-bouton][data-ferme]{margin-bottom:0}' +
     '[data-mp-visuel-ed] [data-mp-spoil-bouton][data-ferme]::after{content:"▸"}' +
     '[data-mp-visuel-ed] [data-mp-spoil]:has(>[data-mp-spoil-bouton][data-ferme]){padding-bottom:0}' +
-    '[data-mp-visuel-ed] [data-mp-spoil]:has(>[data-mp-spoil-bouton][data-ferme])::before,[data-mp-visuel-ed] [data-mp-spoil]:has(>[data-mp-spoil-bouton][data-ferme])>:not([data-mp-spoil-bouton]),[data-mp-visuel-ed] [data-mp-spoil-cache]{display:none!important}' +
+    '[data-mp-visuel-ed] [data-mp-spoil]:has(>[data-mp-spoil-bouton][data-ferme])::before,[data-mp-visuel-ed] [data-mp-spoil]>[data-mp-spoil-bouton][data-ferme]~:not([data-mp-spoil-bouton]),[data-mp-visuel-ed] [data-mp-spoil-cache]{display:none!important}' +
 
     '[data-mp-visuel-ed][data-mp-bord]{caret-color:transparent!important}' +
     '[data-mp-visuel-ed] [data-mp-curseur]{display:inline-block;width:0;height:1.15em;vertical-align:text-bottom;pointer-events:none;visibility:hidden}' +
@@ -30915,27 +30975,33 @@
       if (a.trait) a.trait.remove();
       if (a.atome) a.atome.removeAttribute('data-mp-souleve');
       document.removeEventListener('touchmove', bouge, { capture: true });
+      window.removeEventListener('mousemove', bougeSouris, true);
+      window.removeEventListener('mouseup', lacheSouris, true);
+      window.removeEventListener('keydown', toucheSouris, true);
+      window.removeEventListener('blur', fin);
       document.documentElement.removeAttribute('data-mp-bloc-tenu');
+      document.documentElement.removeAttribute('data-mp-case-tenue');
       a = null;
       ed._mpSouleve = false;
     };
     const posBloc = function (at) { const f = at && at._mpPos; const p = typeof f === 'function' ? f() : null; return typeof p === 'number' ? p : null; };
     const soulever = function () {
       if (!a || !a.atome.isConnected || view.isDestroyed) { fin(); return false; }
-      const p = posBloc(a.atome);
+      const p = a.att ? null : posBloc(a.atome);
       const n = p == null ? null : view.state.doc.nodeAt(p);
-      if (!n || !n.isAtom) { fin(); return false; }
+      if (!a.att && (!n || !n.isAtom)) { fin(); return false; }
       a.souleve = true;
       ed._mpSouleve = true;
       document.documentElement.setAttribute('data-mp-bloc-tenu', '');
-      try { view.dispatch(view.state.tr.setSelection(ECO_PM.NodeSelection.create(view.state.doc, p))); } catch (e) {  }
+      if (a.souris) document.documentElement.setAttribute('data-mp-case-tenue', '');
+      if (!a.att) try { view.dispatch(view.state.tr.setSelection(ECO_PM.NodeSelection.create(view.state.doc, p))); } catch (e) {  }
       a.atome.setAttribute('data-mp-souleve', '');
       const f = document.createElement('div');
       f.setAttribute('data-mp-bloc-fantome', '');
       f.setAttribute('data-eco-ui', '');
       const im = a.atome.querySelector('img');
       const vd = a.atome.querySelector('video');
-      if (im && im.src) { const c = document.createElement('img'); c.src = im.src; c.alt = ''; f.appendChild(c); } else if (vd && vd.src) { const c = document.createElement('video'); c.src = vd.src; c.muted = true; c.preload = 'metadata'; f.appendChild(c); } else { const t = document.createElement('span'); t.textContent = (a.atome.textContent || '').trim().slice(0, 60) || vBlocLien(n); f.appendChild(t); }
+      if (a.att) f.appendChild(vImageCase(a.atome)); else if (im && im.src) { const c = document.createElement('img'); c.src = im.src; c.alt = ''; f.appendChild(c); } else if (vd && vd.src) { const c = document.createElement('video'); c.src = vd.src; c.muted = true; c.preload = 'metadata'; f.appendChild(c); } else { const t = document.createElement('span'); t.textContent = (a.atome.textContent || '').trim().slice(0, 60) || vBlocLien(n); f.appendChild(t); }
       f.style.left = a.x + 'px';
       f.style.top = a.y + 'px';
       document.body.appendChild(f);
@@ -30949,6 +31015,13 @@
       return true;
     };
     const viser = function (x, y) {
+      if (a.att) {
+        const v = vViserCase(ed, view, a.att, x, y);
+        a.cible = v;
+        a.trait.hidden = !v;
+        if (v) { a.trait.style.left = Math.round(v.x - 1) + 'px'; a.trait.style.top = Math.round(v.y) + 'px'; a.trait.style.height = Math.max(14, Math.round(v.h)) + 'px'; }
+        return;
+      }
       let p = null;
       try { p = view.posAtCoords({ left: x, top: y }); } catch (e) { p = null; }
       const ici = posBloc(a.atome);
@@ -30967,6 +31040,61 @@
       }
       a.trait.hidden = true;
     };
+
+    function bougeSouris(e) {
+      if (!a || !a.souris) return;
+      if (!(e.buttons & 1)) { fin(); return; }
+      bouge({ touches: [e], cancelable: e.cancelable, preventDefault: function () { e.preventDefault(); } });
+    }
+    function lacheSouris(e) {
+      if (!a || !a.souris || e.button) return;
+      const leve = a.souleve;
+      poserCase();
+      if (!leve) return;
+      e.preventDefault();
+      e.stopPropagation();
+
+      const non = function (c) { c.preventDefault(); c.stopPropagation(); };
+      window.addEventListener('click', non, { capture: true, once: true });
+      setTimeout(function () { window.removeEventListener('click', non, true); }, 0);
+    }
+    function toucheSouris(e) { if (e.key === 'Escape' && a && a.souleve) { e.preventDefault(); e.stopImmediatePropagation(); fin(); } }
+    function poserCase() {
+      const x = a.att, v = a.souleve ? a.cible : null;
+      fin();
+      const l = ed._mpAttentes;
+      if (!v || view.isDestroyed || l.indexOf(x) === -1) return;
+      x.off = v.off;
+
+      const rang = l.filter(function (y) { return y !== x && y.off === v.off; }).sort(function (y, z) { return y.seq - z.seq; });
+      rang.splice(v.rang, 0, x);
+      rang.forEach(function (y) { y.seq = ++vAttenteSeq; });
+      x.dom.setAttribute('data-mp-pose', '');
+      setTimeout(function () { x.dom.removeAttribute('data-mp-pose'); }, 400);
+      view.dispatch(view.state.tr.setMeta('mp-attente', true).setMeta('addToHistory', false));
+    }
+    const caseDe = function (e) {
+      const c = e.target && e.target.closest && e.target.closest('[data-mp-attente]');
+      return c && view.dom.contains(c) ? ed._mpAttentes.find(function (x) { return x.dom === c; }) || null : null;
+    };
+
+    const surCommandes = function (e, y) {
+      const v = e.target.closest('video[controls]');
+      return !!v && y > v.getBoundingClientRect().bottom - Math.min(70, v.offsetHeight / 2);
+    };
+    view.dom.addEventListener('mousedown', function (e) {
+      if (e.button || e.ctrlKey || view.isDestroyed) return;
+      const x = caseDe(e);
+      if (!x || surCommandes(e, e.clientY)) return;
+      if (a) fin();
+      if (!e.target.closest('video')) e.preventDefault();
+      a = { atome: x.dom, att: x, souris: true, x: e.clientX, y: e.clientY, pret: true, souleve: false, cible: null };
+      window.addEventListener('mousemove', bougeSouris, true);
+      window.addEventListener('mouseup', lacheSouris, true);
+      window.addEventListener('keydown', toucheSouris, true);
+      window.addEventListener('blur', fin);
+    }, true);
+    view.dom.addEventListener('dragstart', function (e) { if (caseDe(e)) { e.preventDefault(); e.stopImmediatePropagation(); } }, true);
     function bouge(e) {
       if (!a) return;
       const t = e.touches && e.touches[0];
@@ -30982,29 +31110,41 @@
       a.fantome.style.top = t.clientY + 'px';
 
       const vh = window.innerHeight;
-      if (t.clientY < 70) window.scrollBy(0, -10); else if (t.clientY > vh - 90) window.scrollBy(0, 10);
+      if (t.clientY < (a.souris ? 60 : 70) && (!a.att || t.clientY < a.y - 8)) window.scrollBy(0, -10); else if (t.clientY > vh - (a.souris ? 40 : 90) && (!a.att || t.clientY > a.y + 8)) window.scrollBy(0, 10);
       viser(t.clientX, t.clientY);
     }
     view.dom.addEventListener('touchstart', function (e) {
       if (a) fin();
       if (!e.touches || e.touches.length !== 1 || view.isDestroyed) return;
-      const at = e.target && e.target.closest && e.target.closest('.mp-v-atome');
+      const att = caseDe(e);
+      if (att && surCommandes(e, e.touches[0].clientY)) return;
+      const at = att ? att.dom : e.target && e.target.closest && e.target.closest('.mp-v-atome');
       if (!at || !view.dom.contains(at)) return;
 
       if (e.target.closest('[data-mp-apercu-direct] :is(video, audio, iframe, button, input, select, textarea, [role=button], [data-lp-service], [data-lp-bouton], [data-lp-cadre], [data-sdp-hote], .sdp-res)')) return;
       const t = e.touches[0];
-      a = { atome: at, x: t.clientX, y: t.clientY, pret: false, souleve: false, cible: null };
+      a = { atome: at, att: att, x: t.clientX, y: t.clientY, pret: false, souleve: false, cible: null };
       a.minuteur = setTimeout(function () {
         if (!a) return;
         a.pret = true;
         try { if (navigator.vibrate) navigator.vibrate(10); } catch (x) {  }
       }, V_PRET);
       document.addEventListener('touchmove', bouge, { capture: true, passive: false });
+
+      const tc = e.target;
+      if (att && !tc._mpGeste) {
+        tc._mpGeste = true;
+        tc.addEventListener('touchmove', function (m) { if (!tc.isConnected) bouge(m); }, { passive: false });
+        tc.addEventListener('touchend', function (m) { if (!tc.isConnected) finDoigt(m); }, { passive: false });
+        tc.addEventListener('touchcancel', function () { if (!tc.isConnected) fin(); }, { passive: true });
+      }
     }, { passive: true });
-    view.dom.addEventListener('touchend', function (e) {
+    view.dom.addEventListener('touchend', finDoigt, { passive: false });
+    function finDoigt(e) {
       if (!a) return;
       if (!a.souleve) { fin(); return; }
       if (e.cancelable) e.preventDefault();
+      if (a.att) { poserCase(); return; }
       const p = posBloc(a.atome), cible = a.cible, boite = a.boite;
       fin();
       if (p == null || cible == null || view.isDestroyed) { view.focus(); return; }
@@ -31013,10 +31153,66 @@
       const tr = vDeplacer(st, p, p + 1, cible, boite);
       if (tr) view.dispatch(tr.scrollIntoView());
       view.focus();
-    }, { passive: false });
+    }
     view.dom.addEventListener('touchcancel', fin, { passive: true });
 
-    view.dom.addEventListener('contextmenu', function (e) { if (a && a.souleve) e.preventDefault(); else fin(); });
+    view.dom.addEventListener('contextmenu', function (e) { if (a && (a.souleve || (a.att && !a.souris))) e.preventDefault(); else fin(); });
+  }
+
+  function vImageCase(dom) {
+    const vg = dom._mpVignette, c = vg.cloneNode(true), b = document.createElement('div');
+    const de = vg.querySelectorAll('canvas, video'), vers = c.querySelectorAll('canvas, video');
+    Array.prototype.forEach.call(vers, function (n, i) {
+      const o = de[i], t = document.createElement('canvas');
+      t.width = o.videoWidth || (o.tagName === 'CANVAS' ? o.width : 0) || 1;
+      t.height = o.videoHeight || (o.tagName === 'CANVAS' ? o.height : 0) || 1;
+      t.style.cssText = o.style.cssText;
+      try { t.getContext('2d').drawImage(o, 0, 0); } catch (e) {  }
+      n.replaceWith(t);
+    });
+    const m = vg.firstElementChild || vg, l = Math.max(1, m.offsetWidth), h = Math.max(1, m.offsetHeight), k = Math.min(1, 160 / l, 120 / h);
+    b.setAttribute('data-mp-case-copie', '');
+    b.style.cssText = 'overflow:hidden;width:' + Math.round(l * k) + 'px;height:' + Math.round(h * k) + 'px';
+    c.style.cssText = 'display:block;width:' + l + 'px;height:' + h + 'px;transform:scale(' + k + ');transform-origin:0 0';
+    b.appendChild(c);
+    return b;
+  }
+
+  function vViserCase(ed, view, att, x, y) {
+    const z = view.dom.getBoundingClientRect();
+    if (x < z.left - 30 || x > z.right + 30 || y < z.top - 30 || y > z.bottom + 30) return null;
+    let r = null;
+    try { r = view.posAtCoords({ left: x, top: y }); } catch (e) { r = null; }
+    if (!r) return null;
+    const st = view.state, s = vSerialiser(st.doc, ed._mpOrdre.cmp), l = ed._mpAttentes;
+    let pos = r.pos, off = null;
+
+    const sous = l.find(function (c) { const b = c.dom.getBoundingClientRect(); return b.width && x >= b.left && x <= b.right && y >= b.top && y <= b.bottom; });
+    if (sous === att) return null;
+    if (sous) { off = sous.off; pos = vVersDoc(s, Math.min(off, s.texte.length)); }
+    else {
+
+      const $p = st.doc.resolve(pos), n = $p.textOffset ? $p.parent.child($p.index()) : null;
+      if (n && n.marks.some(function (m) { return m.type.name === 'lien' || m.type.name === 'ref'; })) pos += $p.textOffset * 2 < n.nodeSize ? -$p.textOffset : n.nodeSize - $p.textOffset;
+      const cote = vCoteBord(st.doc.resolve(pos));
+      off = cote ? vCodeBord(s, { pos: pos, cote: cote, dedans: !!vBoiteSous(view, x, y) }) : vVersCode(s, pos, false);
+    }
+    const ordre = function (p, q) { return p.seq - q.seq; };
+    const la = l.filter(function (c) { return c.off === off; }).sort(ordre), autres = la.filter(function (c) { return c !== att; });
+    let rang = 0;
+    autres.forEach(function (c, i) {
+      const b = c.dom.getBoundingClientRect();
+      if (y > b.bottom || (y >= b.top && x > (b.left + b.right) / 2)) rang = i + 1;
+    });
+    if (la.indexOf(att) === rang) return null;
+    if (autres.length) {
+      const b = autres[rang ? rang - 1 : 0].dom.getBoundingClientRect();
+      return { off: off, rang: rang, x: rang ? b.right + 2 : b.left - 2, y: b.top, h: b.height };
+    }
+    try {
+      const c = view.coordsAtPos(pos);
+      return { off: off, rang: rang, x: c.left, y: c.top, h: c.bottom - c.top };
+    } catch (e) { return null; }
   }
 
   let vColleRaf = 0;
@@ -31260,14 +31456,16 @@
       props: {
         decorations: function (st) {
           const l = ed._mpAttentes;
+          if (ed.hasAttribute('data-mp-a-attente') !== !!l.length) ed.toggleAttribute('data-mp-a-attente', !!l.length);
           if (!l.length || !ed._mpOrdre) return null;
           const s = vSerialiser(st.doc, ed._mpOrdre.cmp);
           return PM.DecorationSet.create(st.doc, l.map(function (x) {
             const off = Math.max(0, Math.min(x.off, s.texte.length)), pos = vVersDoc(s, off);
-            const o = { key: x.id, side: x.seq, ignoreSelection: true, stopEvent: function () { return x.dom.hasAttribute('data-mp-apercu'); } };
+            const o = { key: x.id + ':' + x.seq, side: x.seq, ignoreSelection: true, stopEvent: function (e) { return x.dom.hasAttribute('data-mp-apercu') || /^(mouse|drag|touch)/.test(e.type); } };
 
             const $p = st.doc.resolve(pos);
-            if (vCoteBord($p) === 'apres' && off <= vVersCode(s, pos, false)) o.marks = [vSchema().marks.spoil.create()];
+            const bd = vCoteBord($p);
+            if ((bd === 'apres' && off <= vVersCode(s, pos, false)) || (bd === 'avant' && off >= vVersCode(s, pos, true))) o.marks = [vSchema().marks.spoil.create()];
             return PM.Decoration.widget(pos, x.dom, o);
           }));
         },
@@ -31490,7 +31688,7 @@
     const c = document.createElement('span');
     c.setAttribute('data-mp-attente', d.id || '');
     c.setAttribute('contenteditable', 'false');
-    c.title = (d.nom ? d.nom + ' — ' : '') + 'envoi en cours…';
+    c.title = (d.nom ? d.nom + ' — ' : '') + 'envoi en cours…\nGlisse la case pour choisir où le média arrivera';
     const v = document.createElement('span');
     v.className = 'mp-att-vignette';
     v.textContent = d.video ? '🎞' : '🖼';
@@ -31509,14 +31707,14 @@
     const st = document.createElement('style');
     st.textContent =
       '[data-mp-attente]{display:inline-flex;flex-direction:column;align-items:stretch;gap:4px;vertical-align:bottom;margin:2px 3px;padding:4px;' +
-      'border:1px dashed var(--link-color,#5c9fd6);border-radius:6px;user-select:none;cursor:default;max-width:170px;box-sizing:border-box;}' +
+      'border:1px dashed var(--link-color,#5c9fd6);border-radius:6px;user-select:none;cursor:grab;max-width:170px;box-sizing:border-box;}' +
       '[data-mp-attente] .mp-att-vignette{display:flex;align-items:center;justify-content:center;min-width:60px;min-height:46px;font-size:22px;opacity:.7;}' +
       '[data-mp-attente] .mp-att-vignette img{display:block;max-width:160px;max-height:110px;object-fit:contain;opacity:.55;border-radius:3px;}' +
       '[data-mp-attente] .mp-att-barre{position:relative;display:block;height:4px;border-radius:2px;background:rgba(127,127,127,.25);overflow:hidden;}' +
       '[data-mp-attente] .mp-att-rempli{position:absolute;top:0;bottom:0;left:0;width:35%;border-radius:2px;background:var(--link-color,#5c9fd6);animation:mp-att-vague calc(1.3s * var(--eco-kr,1)) ease-in-out infinite;}' +
       '[data-mp-attente] .mp-att-rempli[data-x]{animation:none;transition:width calc(.15s * var(--eco-kr,1));}' +
 
-      '[data-mp-visuel-ed]:has([data-mp-attente])::before,[data-mp-visuel-ed]:has([data-mp-attente]) ::before{visibility:hidden;}' +
+      '[data-mp-visuel-ed][data-mp-a-attente]::before,[data-mp-visuel-ed][data-mp-a-attente] ::before{visibility:hidden;}' +
       '[data-mp-attente][data-mp-grand]{max-width:100%;width:max-content;margin:4px;border-width:2px;border-color:color-mix(in srgb,var(--button-color,#7a7a8c) 55%,var(--text-color,#e8e8e8));}' +
       '[data-mp-attente][data-mp-grand] .mp-att-vignette{display:block;opacity:1;min-width:0;min-height:0;font-size:inherit;transition:opacity calc(.2s * var(--eco-kr,1));}' +
       '[data-mp-attente][data-mp-grand] .mp-att-vignette img{max-width:none;max-height:none;opacity:1;border-radius:0;margin:0;}' +
@@ -31525,6 +31723,16 @@
       '[data-mp-attente] .mp-att-note{width:0;min-width:max(100%,215px);font-size:11px;line-height:1.3;opacity:.7;white-space:normal;}' +
       'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=outils]) [data-mp-attente][data-mp-apercu]{animation:mp-ap-vient calc(.2s * var(--eco-kr,1)) cubic-bezier(.2,0,0,1);}' +
       '@keyframes mp-ap-vient{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}' +
+
+      '[data-mp-attente],[data-mp-attente] *{-webkit-user-drag:none;-webkit-touch-callout:none;}' +
+      '[data-mp-attente][data-mp-souleve]{opacity:.35;}' +
+      'html[data-mp-case-tenue],html[data-mp-case-tenue] *{cursor:grabbing!important;}' +
+      '[data-mp-bloc-fantome]:has([data-mp-case-copie]){max-width:none;max-height:none;}' +
+      '[data-mp-case-copie] :is(img,canvas,video){max-width:none;max-height:none;}[data-mp-case-copie] span{padding:0;}' +
+      'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=outils]) [data-mp-attente]{transition:opacity calc(.15s * var(--eco-kr,1)),border-color calc(.15s * var(--eco-kr,1));}' +
+      'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=outils]) [data-mp-attente]:hover{border-color:var(--link-color,#5c9fd6);}' +
+      'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=outils]) [data-mp-attente][data-mp-pose]{animation:mp-ap-pose calc(.22s * var(--eco-kr,1)) cubic-bezier(.2,0,0,1);}' +
+      '@keyframes mp-ap-pose{from{opacity:.35;transform:scale(.94)}to{opacity:1;transform:none}}' +
       '@keyframes mp-att-vague{0%{left:-35%}100%{left:100%}}' +
       '[data-mp-reheb]{display:inline-block;margin:0 4px;padding:0 7px;border:1px solid currentColor;border-radius:9px;font-size:11px;line-height:16px;font-weight:600;' +
       'cursor:pointer;opacity:.8;white-space:nowrap;vertical-align:1px;user-select:none;color:var(--link-color,#5c9fd6);}[data-mp-reheb]:hover{opacity:1;}';
@@ -31603,7 +31811,22 @@
   }
 
   const SET_INPUT_Z = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
-  function valeurZone(z, v) { (z instanceof window.HTMLInputElement ? SET_INPUT_Z : setterZone).call(z, v); }
+
+  function vCe() { return document.documentElement.hasAttribute('data-eco-ctrl-entree'); }
+  function vEstMp(z) { return z.tagName === 'INPUT' && z.classList.contains('input-mp'); }
+  function vLire(z) { return vEstMp(z) ? z.value.replace(/\u2028/g, '\n') : z.value; }
+  function vPourChamp(z, v) { return vEstMp(z) ? v.replace(/\r\n?|\n/g, vCe() ? '\u2028' : ' ') : v; }
+  function vInvite(z) {
+    if (!vEstMp(z) || !vCe()) return z.getAttribute('placeholder') || '';
+    return 'Écris ton message…' + (window.matchMedia('(hover:none)').matches ? '' : ' (Ctrl + Entrée pour envoyer)');
+  }
+  function valeurZone(z, v) { (z instanceof window.HTMLInputElement ? SET_INPUT_Z : setterZone).call(z, vPourChamp(z, v)); }
+
+  document.addEventListener('eco-mp-envoyer', function (e) {
+    const z = e.target;
+    if (!z || !z.matches || !z.matches('input.input-mp')) return;
+    if (z._mpEd && z._mpEd.isConnected) { e.preventDefault(); vEnvoyerMp(z._mpEd); } else if (z._mpLignes && z._mpLignes.isConnected) { e.preventDefault(); z._mpLignes._mpEnvoyer(); }
+  });
   function vEnvoyerMp(ed) {
     const zone = ed._mpZone;
     vEcrire(ed);
@@ -31614,13 +31837,13 @@
     });
     setTimeout(function () {
       if (!zone.isConnected || zone.value !== avant) return;
-      vAlerte(zone, 'Envoi impossible depuis Moderne : repassé en Classique, appuie sur Entrée.');
+      vAlerte(zone, 'Envoi impossible depuis Moderne : repassé en Classique, appuie sur ' + (vCe() ? 'Ctrl + ' : '') + 'Entrée.');
       vBascule(zone, false);
     }, 1200);
   }
   function vEntree(ed) {
     return function (st, dispatch) {
-      if (ed._mpZone && ed._mpZone.tagName === 'INPUT') {
+      if (ed._mpZone && ed._mpZone.tagName === 'INPUT' && !(vCe() && vEstMp(ed._mpZone))) {
         if (dispatch && ed._mpZone.classList.contains('input-mp')) vEnvoyerMp(ed);
         return true;
       }
@@ -31839,7 +32062,7 @@
     ['image', 'video', 'smiley', 'sticker', 'lecteur'].forEach(function (g) { vues[g] = vVueAtome; });
     const st0 = PM.EditorState.create({
       schema: S,
-      doc: vAnalyser(zone.value),
+      doc: vAnalyser(vLire(zone)),
       plugins: [touches, PM.keymap(PM.baseKeymap), PM.history(), norme, codeVide, PM.dropCursor({ color: 'var(--link-color, #5c9fd6)', width: 2 }), vide, selBlocs, selApres, vPluginAttente(ed), vPluginReheb(ed), vPluginSpoil(ed)],
     });
     const view = new PM.EditorView({ mount: ed }, {
@@ -31974,7 +32197,7 @@
     ed._mpDernier = c.s.texte;
 
     const d = Math.min(c.a, c.b), f = Math.max(c.a, c.b);
-    if (zone.value !== c.s.texte) {
+    if (vLire(zone) !== c.s.texte) {
       valeurZone(zone, c.s.texte);
       try { zone.setSelectionRange(d, f); } catch (e) {  }
       zone.dispatchEvent(new Event('input', { bubbles: true }));
@@ -31997,8 +32220,8 @@
     const zone = ed._mpZone;
     const view = ed._mpVue;
     const a = zone.selectionStart, b = zone.selectionEnd;
-    ed._mpOrdre = vNouvelOrdre(zone.value);
-    const tr = vRemplacer(view.state, view.state.tr, zone.value, a, a === b ? null : b, ed._mpOrdre);
+    ed._mpOrdre = vNouvelOrdre(vLire(zone));
+    const tr = vRemplacer(view.state, view.state.tr, vLire(zone), a, a === b ? null : b, ed._mpOrdre);
     view.dispatch(tr);
     if (focus || view.hasFocus()) view.focus();
   }
@@ -32018,19 +32241,21 @@
     let vue = null;
     const ed = document.createElement('div');
     try {
-      const ordre = vNouvelOrdre(zone.value);
+      const ordre = vNouvelOrdre(vLire(zone));
 
-      if (ordre.vide || vSerialiser(vAnalyser(zone.value), ordre.cmp).texte !== zone.value) throw new Error('aller-retour');
+      if (ordre.vide || vSerialiser(vAnalyser(vLire(zone)), ordre.cmp).texte !== vLire(zone)) throw new Error('aller-retour');
 
       ed.setAttribute('data-mp-visuel-ed', 'v' + (++vNumeros));
       ed.setAttribute('data-eco-ui', '');
-      ed.setAttribute('data-placeholder', zone.getAttribute('placeholder') || '');
+      ed.setAttribute('data-placeholder', vInvite(zone));
       ed._mpZone = zone;
       ed._mpOrdre = ordre;
-      ed._mpDernier = zone.value;
+      ed._mpDernier = vLire(zone);
       vue = vCreerVue(ed, zone);
       ed._mpVue = vue;
-      ed._mpRelire = function () { if (zone.value !== ed._mpDernier) { ed._mpDernier = zone.value; vRedessiner(ed, false); } };
+      vVivants.add(ed);
+      if (vLargeurs) vLargeurs.observe(ed);
+      ed._mpRelire = function () { if (vLire(zone) !== ed._mpDernier) { ed._mpDernier = vLire(zone); vRedessiner(ed, false); } };
       ed._mpPlacer = function (p) { vPlacer(ed, p); };
     } catch (e) {
       if (vue) try { vue.destroy(); } catch (x) {  }
@@ -32105,7 +32330,7 @@
   function vSynchroDepuisZone(zone, focus) {
     const ed = zone._mpEd;
     if (!ed || !ed.isConnected || !ed._mpVue || rendusEnCours) return;
-    if (zone.value !== ed._mpDernier || ed._mpSmileys !== vSmileysVersion) {
+    if (vLire(zone) !== ed._mpDernier || ed._mpSmileys !== vSmileysVersion) {
       ed._mpSmileys = vSmileysVersion;
       vRedessiner(ed, focus);
     }
@@ -32144,7 +32369,7 @@
     g.setAttribute('data-mp-bascule-visuel', '');
     g.setAttribute('data-eco-ui', '');
     [['classique', 'Classique', 'Écrire le code du message (**gras**, liens…), aperçu en dessous, comme le forum'],
-      ['direct', 'Moderne', 'L\'aperçu dans le message : tu écris directement dans le message mis en forme (gras, italique, spoilers, images, vidéos, smileys, liens, >>n°, @pseudo). Ctrl+Z / Ctrl+Y, Ctrl+B / I / U']].forEach(function (o) {
+      ['direct', 'Moderne', 'L\'aperçu dans le message : tu écris directement dans le message mis en forme (gras, italique, spoilers, images, vidéos, smileys, liens, >>n°, @pseudo). Ctrl+Z / Ctrl+Y et raccourcis de mise en forme']].forEach(function (o) {
       const b = document.createElement('button');
       b.type = 'button';
       b.setAttribute('role', 'radio');
@@ -32175,10 +32400,16 @@
     zone._mpCaches = [];
     if (!direct || !a) return a;
     a.aMasquer.forEach(function (x) {
+
+      const lp = x.parentElement ? x.parentElement.clientWidth : 0;
       if (!x.hasAttribute('data-mp-direct-cache')) {
         const w = x.getBoundingClientRect().width || zone.getBoundingClientRect().width;
+        x._mpEcart = lp ? lp - w : null;
         x.style.setProperty('width', Math.round(w) + 'px', 'important');
         x.setAttribute('data-mp-direct-cache', '');
+      } else if (lp && x._mpEcart != null) {
+        const w = Math.max(40, Math.round(lp - x._mpEcart)) + 'px';
+        if (x.style.width !== w) x.style.setProperty('width', w, 'important');
       }
       zone._mpCaches.push(x);
     });
@@ -32206,6 +32437,24 @@
     const lim = Math.min(w || 1e5, Math.max(40, ed.clientWidth - (parseFloat(getComputedStyle(ed).paddingLeft) || 0) - (parseFloat(getComputedStyle(ed).paddingRight) || 0)));
     if (lim && lim < 1e5 && ed.style.getPropertyValue('--mp-largeur') !== lim + 'px') ed.style.setProperty('--mp-largeur', Math.round(lim) + 'px');
   }
+
+  const vLargeurs = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(function (l) {
+    l.forEach(function (x) {
+      const ed = x.target, w = Math.round(x.contentRect.width);
+      if (!w || ed._mpLarg === w) return;
+      const premiere = !ed._mpLarg;
+      ed._mpLarg = w;
+      if (premiere || ed._mpLargT) return;
+      ed._mpLargT = setTimeout(function () {
+        ed._mpLargT = 0;
+        const zone = ed._mpZone;
+        if (!ed.isConnected || !zone || zone._mpEd !== ed) return;
+        vApercuDirect(zone);
+        vLargeurApercu(zone);
+        document.dispatchEvent(new CustomEvent('eco-largeur-posts'));
+      }, 120);
+    });
+  });
   let vJumeaux = 0;
   function vTaillesImages(zone) {
     if (zone) return;
@@ -32315,7 +32564,7 @@
       ta.setAttribute('data-mp-mp-lignes', '');
       ta.setAttribute('data-eco-ui', '');
       ta.rows = 1;
-      ta.placeholder = zone.getAttribute('placeholder') || '';
+      ta.placeholder = vInvite(zone);
       ta.maxLength = zone.maxLength > 0 ? zone.maxLength : 1000;
       ta.spellcheck = zone.spellcheck;
       const cs = getComputedStyle(zone);
@@ -32327,7 +32576,7 @@
       ta.style.padding = '8px 10px';
       ta.style.lineHeight = '1.4';
       ta.style.minHeight = Math.max(zone.offsetHeight, 38) + 'px';
-      ta.value = zone.value;
+      ta.value = vLire(zone);
       zone.before(ta);
       zone._mpLignes = ta;
       const ajuster = function () {
@@ -32340,14 +32589,14 @@
       ta._mpAjuster = ajuster;
       const versChamp = function () {
         let v = ta.value;
-        if (/[\r\n]/.test(v)) {
+        if (/[\r\n]/.test(v) && !vCe()) {
           const a = ta.selectionStart, b = ta.selectionEnd;
           v = v.replace(/\r\n?|\n/g, ' ');
           ta.value = v;
           ta.setSelectionRange(a, b);
         }
         ta._mpEcrit = v;
-        if (zone.value !== v) { SET_INPUT_Z.call(zone, v); zone.dispatchEvent(new Event('input', { bubbles: true })); }
+        if (vLire(zone) !== v) { valeurZone(zone, v); zone.dispatchEvent(new Event('input', { bubbles: true })); }
         try { zone.setSelectionRange(ta.selectionStart, ta.selectionEnd); } catch (e) {  }
         ajuster();
       };
@@ -32356,19 +32605,23 @@
       ['select', 'keyup', 'mouseup', 'focus'].forEach(function (t) { ta.addEventListener(t, selection); });
       ta.addEventListener('keydown', function (e) {
         if (e.key !== 'Enter' || e.isComposing) return;
+        if (vCe() && !e.ctrlKey && !e.metaKey) return;
         e.preventDefault();
         if (e.shiftKey) return;
+        ta._mpEnvoyer();
+      });
+      ta._mpEnvoyer = function () {
         versChamp();
         if (!zone.value.trim()) return;
         ['keydown', 'keypress', 'keyup'].forEach(function (t) {
           try { zone.dispatchEvent(new KeyboardEvent(t, { key: 'Enter', code: 'Enter', keyCode: 13, which: 13, bubbles: true, cancelable: true })); } catch (x) {  }
         });
-        [150, 500, 1200].forEach(function (d) { setTimeout(function () { if (ta.value !== zone.value && document.activeElement === ta) { ta.value = zone.value; ajuster(); } }, d); });
-      });
+        [150, 500, 1200].forEach(function (d) { setTimeout(function () { if (ta.value !== vLire(zone) && (document.activeElement === ta || !zone.value)) { ta.value = vLire(zone); ajuster(); } }, d); });
+      };
 
       const depuisChamp = function () {
-        if (ta.value === zone.value) return;
-        ta.value = zone.value;
+        if (ta.value === vLire(zone)) return;
+        ta.value = vLire(zone);
         try { ta.setSelectionRange(zone.selectionStart, zone.selectionEnd); } catch (e) {  }
         ajuster();
       };
@@ -32396,13 +32649,16 @@
       requestAnimationFrame(ajuster);
     }
     const direct = zone.hasAttribute('data-mp-visuel');
+    const invite = vInvite(zone);
+    if (ta.placeholder !== invite) ta.placeholder = invite;
+    if (zone._mpEd && zone._mpEd.getAttribute('data-placeholder') !== invite) zone._mpEd.setAttribute('data-placeholder', invite);
     if (ta.hidden !== direct) ta.hidden = direct;
     if (zone.hasAttribute('data-mp-lignes-actif') === direct) zone.toggleAttribute('data-mp-lignes-actif', !direct);
 
-    if (!direct && ta.value !== zone.value && (document.activeElement !== ta || zone.value !== ta._mpEcrit)) {
+    if (!direct && ta.value !== vLire(zone) && (document.activeElement !== ta || vLire(zone) !== ta._mpEcrit)) {
       const fin = document.activeElement === ta ? Math.min(zone.value.length, ta.selectionEnd + Math.max(0, zone.value.length - ta.value.length)) : null;
-      ta.value = zone.value;
-      ta._mpEcrit = zone.value;
+      ta.value = vLire(zone);
+      ta._mpEcrit = vLire(zone);
       if (fin != null) try { ta.setSelectionRange(fin, fin); } catch (e) {  }
       ta._mpAjuster();
     }
@@ -32749,9 +33005,24 @@
     if (v !== garde) brEcrire(id, v);
   }
   window.addEventListener('pagehide', function () { vZones().forEach(function (z) { if (z._mpBrouillon) try { vBrouillon(z); } catch (e) {  } }); });
+
+  const vVivants = new Set();
+  let vMenageT = 0;
+  function vMenage() {
+    vMenageT = 0;
+    vVivants.forEach(function (ed) {
+      const v = ed._mpVue;
+      if (ed.isConnected && v && !v.isDestroyed) return;
+      vVivants.delete(ed);
+      if (vLargeurs) vLargeurs.unobserve(ed);
+      if (ed._mpVoisins) ed._mpVoisins.disconnect();
+      if (v && !v.isDestroyed) try { v.destroy(); } catch (e) {  }
+    });
+  }
   function vAssurer() {
+    if (!vMenageT && Array.from(vVivants).some(function (ed) { return !ed.isConnected; })) vMenageT = setTimeout(vMenage, 4000);
     document.querySelectorAll('[data-mp-visuel-ed]').forEach(function (ed) {
-      if (!ed._mpZone || !ed._mpZone.isConnected || !vRecoller(ed)) {
+      if ((ed._mpVue && ed._mpVue.isDestroyed) || !ed._mpZone || !ed._mpZone.isConnected || !vRecoller(ed)) {
         if (ed._mpVoisins) ed._mpVoisins.disconnect();
         if (ed._mpVue) try { ed._mpVue.destroy(); } catch (e) {  }
         ed.remove();
@@ -32813,12 +33084,12 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "mpplus", nom: "MP+", version: "0.20", desc: "Envoyer un MP depuis un post (✉). Discussions privées : aperçu 1:1, recherche en pastilles, recherche dans toutes les discussions, tout charger, corbeille, profils.", debut: "start", page: true, reglages: false, code: function (window, history) {
+  ECO_MODULES.push({ id: "mpplus", nom: "MP+", version: "0.21", desc: "Envoyer un MP depuis un post (✉). Discussions privées : aperçu 1:1, recherche en pastilles, recherche dans toutes les discussions, tout charger, corbeille, profils.", debut: "start", page: true, reglages: false, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("mpplus");
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -33331,6 +33602,7 @@
     '  background:linear-gradient(currentColor,currentColor) left center/calc(50% - 120px) 1px no-repeat,linear-gradient(currentColor,currentColor) right center/calc(50% - 120px) 1px no-repeat}',
 
     '#liste-messages > .message[data-mpp-masque]{display:none!important}',
+    '.liste-messages .bulle{white-space:pre-wrap}',
     '#liste-messages > .message[data-mpp-courant] .bulle{outline:2px solid var(--line-color,var(--button-color,#ffc432));outline-offset:2px}',
     '#liste-messages > .message[data-mpp-eclair] .bulle{animation:mpp-eclair calc(1.6s * var(--eco-kr,1)) ease-out}',
     '@keyframes mpp-eclair{0%,30%{box-shadow:0 0 0 4px var(--line-color,var(--button-color,#ffc432))}100%{box-shadow:0 0 0 4px transparent}}',
@@ -33452,7 +33724,7 @@
 
     '.mpp-apercu-boite{scrollbar-width:thin;scrollbar-color:var(--border-color,rgba(127,127,127,.5)) transparent}',
     '.mpp-apercu-boite::-webkit-scrollbar{width:6px}.mpp-apercu-boite::-webkit-scrollbar-track{background:transparent}.mpp-apercu-boite::-webkit-scrollbar-thumb{background:var(--border-color,rgba(127,127,127,.5));border-radius:3px}',
-    '.mpp-apercu-boite{box-sizing:border-box;padding:8px 12px;border-radius:12px;max-height:35vh;overflow:auto;word-break:break-word;',
+    '.mpp-apercu-boite{white-space:pre-wrap;box-sizing:border-box;padding:8px 12px;border-radius:12px;max-height:35vh;overflow:auto;word-break:break-word;',
     '  background:var(--preview-background-color,var(--container-color,#2a2b30));color:var(--text-color,#ddd);border:1px solid var(--border-color,#3a3b41)}',
     '.mpp-apercu-boite img.sticker,.mpp-apercu-boite img[data-mpp-img]{max-width:min(100%,320px);max-height:220px;vertical-align:middle}',
 
@@ -34636,7 +34908,7 @@
     const champ = champSaisie();
     const c = cadreApercu;
     if (!c || !champ) return;
-    const texte = champ.value || '';
+    const texte = (champ.value || '').replace(/\u2028/g, '\n');
     const visible = !!texte.trim();
     if (c.hidden === visible) c.hidden = !visible;
     clearTimeout(minuteurLiberer);
@@ -34668,7 +34940,7 @@
         let n = 0;
         const DELAIS = [600, 1500, 3000];
         const suite = function () {
-          if (!champSaisie() || champSaisie().value !== texte) return;
+          if (!champSaisie() || champSaisie().value.replace(/\u2028/g, '\n') !== texte) return;
           majApercu('controle').then(function () { if (++n < DELAIS.length) minuteurControle = setTimeout(suite, DELAIS[n] - DELAIS[n - 1]); });
         };
         minuteurControle = setTimeout(suite, DELAIS[0]);
@@ -36037,12 +36309,12 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "recherche", nom: "Recherche+", version: "0.61", desc: "Classique | Moderne : une seule barre de recherche (mots, @pseudo, OP:, dates, tri), Tout | Sujets | Messages (index des messages lu en fond), tags et types de dossiers, messages des membres.", debut: "idle", page: true, reglages: false, code: function (window, history) {
+  ECO_MODULES.push({ id: "recherche", nom: "Recherche+", version: "0.62", desc: "Classique | Moderne : une seule barre de recherche (mots, @pseudo, OP:, dates, tri), Tout | Sujets | Messages (index des messages lu en fond), tags et types de dossiers, messages des membres.", debut: "idle", page: true, reglages: false, code: function (window, history) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("recherche");
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -38468,7 +38740,9 @@
   function paginationsNatives() {
     const barres = new Set();
 
-    document.querySelectorAll('.page-nav-btn:not([data-pp])').forEach(function (b) { if (b.parentElement && !b.closest('#' + ID_LISTE)) barres.add(b.parentElement); });
+    document.querySelectorAll('.page-nav-btn:not([data-pp])').forEach(function (b) {
+      if (b.parentElement && !b.closest('#' + ID_LISTE + ', [data-eco-ui], [data-sbp-medias], .widget-col, .medias-container')) barres.add(b.parentElement);
+    });
     return Array.from(barres);
   }
 
@@ -39171,7 +39445,8 @@
     'borderLeftWidth', 'borderLeftStyle', 'borderLeftColor', 'borderTopLeftRadius', 'borderTopRightRadius',
     'borderBottomLeftRadius', 'borderBottomRightRadius', 'boxShadow', 'outline', 'transition',
     'paddingLeft', 'paddingRight'];
-  const PROPS_TEXTE = ['fontFamily', 'fontSize', 'fontWeight', 'fontStyle', 'letterSpacing', 'color'];
+
+  const PROPS_TEXTE = ['fontSize', 'fontWeight', 'fontStyle', 'letterSpacing', 'color'];
   let signatureStyleMots = '';
   let dernierStyleMots = 0;
 
@@ -39306,6 +39581,7 @@
     poserReglesEtat();
   }
 
+  let retirerClicsMots = null;
   function creerBarreMots() {
     const ligne = document.createElement('div');
     ligne.className = 'rp-ligne-mots';
@@ -39407,9 +39683,15 @@
         if (champ.isConnected) { majBoutonsBarre(); rendre(); }
       }, 0);
     };
+    if (retirerClicsMots) retirerClicsMots();
     document.addEventListener('mousedown', clicAilleurs, true);
     document.addEventListener('touchstart', clicAilleurs, { capture: true, passive: true });
     document.addEventListener('click', clicResultats, true);
+    retirerClicsMots = function () {
+      document.removeEventListener('mousedown', clicAilleurs, true);
+      document.removeEventListener('touchstart', clicAilleurs, true);
+      document.removeEventListener('click', clicResultats, true);
+    };
     champ.addEventListener('keydown', function (e) {
       const boite = document.querySelector('#' + ID_SUGGESTIONS + '[data-rp-barre]');
       const lignes = boite ? boite.querySelectorAll('.rp-sugg') : [];
@@ -40706,7 +40988,7 @@
       if (p && candidats.indexOf(p) === -1) candidats.push(p);
     });
     const bons = candidats.filter(function (el) {
-      return !el.closest('.post-container') && !el.closest('#' + ID_TOPIC) && avantPosts(el);
+      return !el.closest('.post-container') && !el.closest('#' + ID_TOPIC) && !el.closest('[data-eco-ui], [data-sbp-medias], .widget-col, .medias-container') && avantPosts(el);
     });
     bons.sort(function (a, b) { return a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1; });
     if (bons[0]) return { el: bons[0], apres: false };
@@ -40797,7 +41079,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "reactions", nom: "Réactions+", version: "1.113", desc: "Deux onglets. Réactions : sous les posts et les blogs, réactions lisibles, Quick Réacts, glisser une image. Collection : tes stickers et smileys en dossiers, dans la barre de l'éditeur.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "reactions", nom: "Réactions+", version: "1.115", desc: "Deux onglets. Réactions : sous les posts et les blogs, réactions lisibles, Quick Réacts, glisser une image. Collection : tes stickers et smileys en dossiers, dans la barre de l'éditeur.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("reactions");
     const ecoDlg = function () { return typeof ecoDialogue === 'object' ? ecoDialogue : window.__ecoDialogue; };
 (function () {
@@ -40805,7 +41087,7 @@
 
   const SEL_ZONES = 'textarea, input.input-mp, input.signature-input';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -43463,7 +43745,7 @@
     url = normaliserLien(url);
     notifier('Ajout de la réaction…');
     const ok = await reagirAvec(post, url);
-    notifier(ok ? 'Réaction ajoutée' : 'La réaction n\'a pas pu être ajoutée toute seule : la fenêtre du site est ouverte (lien copié).', !ok);
+    direReaction(ok);
   }
 
   let glisse = null;
@@ -43655,7 +43937,14 @@
   function barreFavorisDe(zone) {
     return zone.parentElement && zone.parentElement.querySelector(':scope > [' + ATTR_BARRE_FAV + ']');
   }
+
+  ['dragover', 'dragend', 'drop'].forEach(function (type) {
+    window.addEventListener(type, function (e) {
+      document.querySelectorAll('[' + ATTR_ICONE + ']').forEach(function (x) { if (x._rpFenetre) x._rpFenetre[type](e); });
+    }, true);
+  });
   function activerGlisserSurEtoile(etoile, zone0) {
+    etoile._rpFenetre = { dragover: glisserDessus, dragend: function () { if (ouverteParGlisser) refermer(); contour(false); }, drop: function () { contour(false); } };
 
     function Z() { return (etoile._rpZone && etoile._rpZone.isConnected) ? etoile._rpZone : zone0; }
     function glisseImage(e) {
@@ -43683,7 +43972,7 @@
       }, 100);
     }
 
-    window.addEventListener('dragover', function (e) {
+    function glisserDessus(e) {
       if (!ouverteParGlisser) return;
       const els = [Z(), barreOutils(Z())];
       if (els.some(function (el) {
@@ -43691,7 +43980,7 @@
         const r = el.getBoundingClientRect();
         return e.clientX >= r.left - 10 && e.clientX <= r.right + 10 && e.clientY >= r.top - 10 && e.clientY <= r.bottom + 10;
       })) vuDedans = Date.now();
-    }, true);
+    }
     function refermer() {
       ouverteParGlisser = false;
       clearInterval(veille);
@@ -43721,13 +44010,9 @@
         if (ouverteParGlisser) { vuDedans = Date.now(); suivreBarre(); }
       });
     });
-
-    window.addEventListener('dragend', function () { if (ouverteParGlisser) refermer(); }, true);
     etoile.addEventListener('dragleave', function (e) {
       if (!e.relatedTarget || !etoile.contains(e.relatedTarget)) contour(false);
     });
-    window.addEventListener('dragend', function () { contour(false); }, true);
-    window.addEventListener('drop', function () { contour(false); }, true);
     etoile.addEventListener('drop', function (e) {
       if (!glisseImage(e)) return;
       e.preventDefault();
@@ -43835,7 +44120,7 @@
     fermerFavorisPost();
     notifier('Ajout de la réaction…');
     const ok = await reagirAvec(post, url);
-    notifier(ok ? 'Réaction ajoutée' : 'La réaction n\'a pas pu être ajoutée toute seule : la fenêtre du site est ouverte (lien copié).', !ok);
+    direReaction(ok);
   }
 
   function barreEtroite(barreFav) {
@@ -44016,7 +44301,7 @@
     if (fenetreFavPost && fenetreFavPost.post === post) fermerFavorisPost();
     notifier('Ajout de la réaction…');
     const ok = await reagirAvec(post, url);
-    notifier(ok ? 'Réaction ajoutée' : 'La réaction n\'a pas pu être ajoutée toute seule : la fenêtre du site est ouverte (lien copié).', !ok);
+    direReaction(ok);
   }
 
   function choisirPourSlot(post, i) {
@@ -46039,7 +46324,14 @@
 
   function majFonduNav(nav) {
     const haut = nav.scrollTop > 1;
-    const bas = nav.scrollTop + nav.clientHeight < nav.scrollHeight - 1;
+
+    let reste = nav.scrollHeight - nav.clientHeight - nav.scrollTop;
+    if (reste > 1 && reste < 30 && nav.firstElementChild) {
+      let fin = 0;
+      for (let c = nav.lastElementChild, i = 0; c && i < 40; c = c.previousElementSibling, i++) fin = Math.max(fin, c.offsetTop + c.offsetHeight);
+      reste = Math.min(reste, fin - nav.firstElementChild.offsetTop - nav.clientHeight - nav.scrollTop);
+    }
+    const bas = reste > 1;
     const m = !haut && !bas ? 'none'
       : 'linear-gradient(to bottom,' + (haut ? 'transparent 0,#000 22px' : '#000 0') + ',' + (bas ? '#000 calc(100% - 22px),transparent 100%' : '#000 100%') + ')';
     nav.style.webkitMaskImage = m;
@@ -46098,6 +46390,15 @@
     if (!glisserDefil.actif || Date.now() - glisserDefil.vu > 250) { glisserDefil.actif = false; return; }
     const x = glisserDefil.x;
     const y = glisserDefil.y;
+
+    const vp = glisserDefil.cible && glisserDefil.cible.closest && glisserDefil.cible.closest('[data-vp-barre]');
+    if (vp) {
+      const rv = vp.getBoundingClientRect();
+      if (y > window.innerHeight - 28 && rv.bottom > window.innerHeight) window.scrollBy(0, Math.min(3, Math.ceil(rv.bottom - window.innerHeight)));
+      else if (y < 80 && rv.top < 52) window.scrollBy(0, -Math.min(3, Math.ceil(52 - rv.top)));
+      glisserDefil.raf = requestAnimationFrame(boucleDefilGlisser);
+      return;
+    }
 
     const z = glisserDefil.cible && zoneDefilante(glisserDefil.cible, x, y);
     let bouge = false;
@@ -47514,7 +47815,7 @@
 
   function memeImage(a, b) {
     const n = function (u) {
-      return normaliserLien(String(u || '')).replace(/^https?:\/\//i, '').replace(/[?#].*$/, '').toLowerCase();
+      return (mediaForum(u) || normaliserLien(String(u || ''))).replace(/^https?:\/\//i, '').replace(/[?#].*$/, '').toLowerCase();
     };
     return n(a) === n(b);
   }
@@ -47526,15 +47827,88 @@
     return (numero && document.getElementById('post-' + numero)) || post;
   }
 
-  async function reagirAvec(post, url) {
-    post = postReel(post);
-    const boutonReact = duPost(post, '.reaction-list-btn');
-    if (!boutonReact) return false;
+  const CLE_REFUS_FORUM = 'nanachan-reactions-plus-refus-forum';
+  let echecReaction = '';
+  function direReaction(ok) {
+    notifier(ok ? 'Réaction ajoutée' : echecReaction || 'La réaction n\'a pas pu être ajoutée toute seule : la fenêtre du site est ouverte (lien copié).', !ok);
+  }
 
-    const existante = duPostTous(post, '.reactions-bar .reaction-btn').find(function (btn) {
+  function mediaForum(url) {
+    const m = /^https?:\/\/(?:www\.)?nanachannel\.moe\/+media\/uploads\/([^\/?#\s]+)/i.exec(String(url || ''));
+    return m ? 'https://nanachannel.moe/media/uploads/' + m[1] : '';
+  }
+  function forumRefuse() {
+    try { return Date.now() - (+localStorage.getItem(CLE_REFUS_FORUM) || 0) < 7 * 864e5; } catch (e) { return false; }
+  }
+  function noterRefusForum(oui) {
+    try { if (oui) localStorage.setItem(CLE_REFUS_FORUM, String(Date.now())); else localStorage.removeItem(CLE_REFUS_FORUM); } catch (e) {  }
+  }
+  const copiesForum = {};
+  function copieNoelshackForum(media) {
+    if (copiesForum[media]) return copiesForum[media];
+
+    const cle = 'reaction:' + media;
+    const connu = conversionConnue(cle);
+    const p = (connu ? sourceVivante(connu) : Promise.resolve('mort')).then(function (etat) {
+      if (etat !== 'mort') return connu;
+      if (!uploadsPlusPresent()) throw new Error('Le site refuse ses propres images en réaction : active Uploads+ pour les convertir en Noelshack.');
+      return fichierDepuisLien(media).catch(function () { return media; }).then(function (source) {
+        return envoyerViaUploadsPlus(source, '', 'Converti pour la réaction', true)
+          .then(function (res) { return verifierEnvoiNoelshack(res, source); });
+      }).then(function (res) { const lien = normaliserLien(res.url); memoriserConversion(cle, lien); return lien; });
+    });
+    const fin = function () { delete copiesForum[media]; };
+    p.then(fin, fin);
+    copiesForum[media] = p;
+    return p;
+  }
+  const reactionsEnCours = new Map();
+  function reagirAvec(post, url) {
+    echecReaction = '';
+    post = postReel(post);
+    const media = mediaForum(url);
+    if (!media) return reagirParLien(post, url);
+    const enCours = reactionsEnCours.get(post) || {};
+    if (enCours[media]) return enCours[media];
+    reactionsEnCours.set(post, enCours);
+    const p = reagirMediaForum(post, media).catch(function (e) {
+      echecReaction = (e && e.message) || 'Conversion Noelshack impossible.';
+      return false;
+    });
+    enCours[media] = p;
+    p.then(function () { delete enCours[media]; });
+    return p;
+  }
+  async function reagirMediaForum(post, media) {
+    if (/\.(?:mp4|webm|ogg|mov|m4v)$/i.test(media)) throw new Error('Une vidéo ne peut pas servir de réaction.');
+    if (!forumRefuse() || reactionExistante(post, media)) {
+      const r = await reagirParLien(post, media, true);
+      if (r === true) { noterRefusForum(false); return true; }
+      if (!r || !r.refus) return false;
+      console.info('[Réactions+] média du forum refusé par le site (« ' + r.refus + ' ») → copie Noelshack');
+
+      if (/lien|url|link|image|noelshack|risibank|h[ée]berg|domain/i.test(r.refus.replace(/^Impossible d'ajouter.*/i, ''))) noterRefusForum(true);
+    }
+    const id = post.id;
+    const lien = await copieNoelshackForum(media);
+
+    if (!post.isConnected) post = (id && document.getElementById(id)) || post;
+    if (!post.isConnected) throw new Error('Le post n\'est plus à l\'écran : réaction annulée.');
+    notifier('Ajout de la réaction…');
+    return reagirParLien(post, lien);
+  }
+  function reactionExistante(post, url) {
+    return duPostTous(post, '.reactions-bar .reaction-btn').find(function (btn) {
       const img = btn.querySelector('img');
       return img && (memeImage(img.getAttribute('src'), url) || memeImage(img.currentSrc, url));
     });
+  }
+
+  async function reagirParLien(post, url, essai) {
+    const boutonReact = duPost(post, '.reaction-list-btn');
+    if (!boutonReact) return false;
+
+    const existante = reactionExistante(post, url);
     if (existante) {
       if (!existante.classList.contains('selected')) existante.click();
       await fermerMenuReactions(post, boutonReact);
@@ -47608,7 +47982,26 @@
       if (!valider) { montrer(); champ.focus(); return false; }
       valider.click();
 
-      const ferme = await attendre(function () { return !champ.isConnected || champ.offsetParent === null; }, 3000);
+      const partie = function () { return !champ.isConnected || champ.offsetParent === null; };
+      const boite = champ.closest('.modale') || valider.parentElement.parentElement;
+      let refus = '';
+      await attendre(function () {
+        if (partie()) return true;
+        const err = boite.querySelector('.custom-reaction-error');
+        refus = err ? err.textContent.trim() : '';
+        return !!refus;
+      }, 8000);
+      const ferme = partie();
+      if (!ferme && refus && essai) {
+        const annuler = boite.querySelector('.cancel-btn');
+        if (annuler) {
+          annuler.click();
+          await attendre(partie, 1500);
+          montrer();
+          await fermerMenuReactions(post, boutonReact);
+          return { refus: refus };
+        }
+      }
       montrer();
       if (!ferme) { copier(url); champ.focus(); return false; }
       await fermerMenuReactions(post, boutonReact);
@@ -49068,7 +49461,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "shitbox", nom: "Widgets+", version: "0.82", desc: "Widgets rétractables (placement à droite / en dessous), Favoris (liste / grille, dossiers, ✎ Mes topics, Sélectionner pour retirer ou ranger plusieurs sujets ; widget et Notifications+), Derniers médias (interrupteur NSFW, Tout | Images | Vidéos, pages, menu des médias, page Médias refaite), calendrier des évènements et Shitbox (pubs au clic, défilement réglable).", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "shitbox", nom: "Widgets+", version: "0.83", desc: "Widgets rétractables (placement à droite / en dessous), Favoris (liste / grille, dossiers, ✎ Mes topics, Sélectionner pour retirer ou ranger plusieurs sujets ; widget et Notifications+), Derniers médias (interrupteur NSFW, Tout | Images | Vidéos, pages, menu des médias, page Médias refaite), calendrier des évènements et Shitbox (pubs au clic, défilement réglable).", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("shitbox");
     const ecoDlg = function () { return typeof ecoDialogue === 'object' ? ecoDialogue : window.__ecoDialogue; };
     let sbpDefil = 0;
@@ -49076,7 +49469,7 @@
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -51921,6 +52314,12 @@
     for (let i = 0; i < hs.length; i++) if (/^\s*Favoris\s*$/i.test(hs[i].textContent || '')) return hs[i].parentElement;
     return null;
   }
+
+  function direOuvert(b, ouvert, titre, nom) {
+    if (b.getAttribute('aria-expanded') !== String(ouvert)) b.setAttribute('aria-expanded', String(ouvert));
+    if (b.title !== titre) b.title = titre;
+    if (nom && b.getAttribute('aria-label') !== titre) b.setAttribute('aria-label', titre);
+  }
   function majFavoris() {
     document.documentElement.toggleAttribute('data-sbp-favoris', !!reglages.favoris);
     const w = widgetFavoris();
@@ -51944,9 +52343,7 @@
       });
       w.appendChild(b);
     }
-    b.setAttribute('aria-expanded', String(!!reglages.favOuvert));
-    b.title = reglages.favOuvert ? 'Replier la liste des favoris' : 'Dérouler la liste des favoris';
-    b.setAttribute('aria-label', b.title);
+    direOuvert(b, !!reglages.favOuvert, reglages.favOuvert ? 'Replier la liste des favoris' : 'Dérouler la liste des favoris', true);
     let zone = w.querySelector(':scope > .sbp-fav-zone');
     if (!reglages.favOuvert) { if (zone) zone.remove(); return; }
     if (!zone) {
@@ -52507,9 +52904,7 @@
       });
       w.appendChild(b);
     }
-    b.setAttribute('aria-expanded', String(!!reglages.calOuvert));
-    b.title = reglages.calOuvert ? 'Replier le calendrier des évènements' : 'Dérouler le calendrier des évènements';
-    b.setAttribute('aria-label', b.title);
+    direOuvert(b, !!reglages.calOuvert, reglages.calOuvert ? 'Replier le calendrier des évènements' : 'Dérouler le calendrier des évènements', true);
     let zone = w.querySelector(':scope > .sbp-cal-zone');
     if (!reglages.calOuvert) { if (zone) zone.remove(); return; }
     if (!zone) {
@@ -53692,7 +54087,7 @@
       });
       h.appendChild(lien);
       h.appendChild(medInterNsfw('widget'));
-      h.style.cursor = 'pointer';
+      h.style.cursor = '';
       const btn = el('button', 'sbp-med-btn');
       btn.type = 'button';
       btn.setAttribute('data-eco-ui', '');
@@ -53704,7 +54099,7 @@
       redessiner = true;
     }
     const btn = w.querySelector(':scope > .sbp-med-btn');
-    if (btn) { btn.setAttribute('aria-expanded', String(!!reglages.mediasOuvert)); btn.title = reglages.mediasOuvert ? 'Replier les derniers médias' : 'Dérouler les derniers médias'; }
+    if (btn) direOuvert(btn, !!reglages.mediasOuvert, reglages.mediasOuvert ? 'Replier les derniers médias' : 'Dérouler les derniers médias');
     let z = w.querySelector(':scope > .sbp-med-widget');
     if (!reglages.mediasOuvert) { if (z) z.remove(); return; }
     if (!z || redessiner) {
@@ -54114,6 +54509,7 @@
   function medPageRacine() {
     if (location.pathname.replace(/\/+$/, '') !== '/medias') return null;
     const t = document.querySelector('#app label.nsfw-toggle');
+    if (t && t.parentElement) t.parentElement.setAttribute('data-sbp-nsfw-boite', '');
     return t ? t.closest('.container') : null;
   }
   function majPageMedias() {
@@ -54438,9 +54834,9 @@
       '.sbp-med-inter input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}',
       '.sbp-med-inter-txt{font:700 9px/1.4 sans-serif;padding:0 4px;border-radius:3px;background:rgb(222,143,215);color:#3b0f36;letter-spacing:.3px}',
 
-      '.sbp-med-inter-txt,#app div:has(> label.nsfw-toggle) > img{transition:filter calc(.2s * var(--eco-kr,1)),opacity calc(.2s * var(--eco-kr,1)),background-color calc(.2s * var(--eco-kr,1)),color calc(.2s * var(--eco-kr,1))}',
+      '.sbp-med-inter-txt,[data-sbp-nsfw-boite] > img{transition:filter calc(.2s * var(--eco-kr,1)),opacity calc(.2s * var(--eco-kr,1)),background-color calc(.2s * var(--eco-kr,1)),color calc(.2s * var(--eco-kr,1))}',
       'html[data-sbp-nsfw-off] .sbp-med-inter-txt{background:var(--border-color,#888);color:var(--text-color,#222);filter:grayscale(1);opacity:.55}',
-      'html[data-sbp-nsfw-off] #app div:has(> label.nsfw-toggle) > img{filter:grayscale(1);opacity:.45}',
+      'html[data-sbp-nsfw-off] [data-sbp-nsfw-boite] > img{filter:grayscale(1);opacity:.45}',
       '.sbp-med-pagine>.sbp-med-rang{max-height:none;overflow:visible}',
       '.sbp-med-outils{display:flex;justify-content:flex-end;margin:0 2px 6px}',
       '.sbp-med-outils .sbp-medp-seg>button{padding:2px 8px;font-size:11px}',
@@ -54492,7 +54888,7 @@
       for (let i = 0; i < ms.length; i++) {
         const t = ms[i].target;
         const e = t.nodeType === 1 ? t : t.parentElement;
-        if (e && e.closest && e.closest('[data-sbp-fav], [data-sbp-cal], [data-sbp-medias], [data-sbp-medp]')) continue;
+        if (e && e.closest && e.closest('[data-sbp-fav], [data-sbp-cal], [data-sbp-medias], [data-sbp-medp], [data-ot-cadre]')) continue;
         prevu = true;
         requestAnimationFrame(passe);
         return;
@@ -54532,7 +54928,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "outils", nom: "Outils+", version: "0.21", desc: "Barre d'outils de l'éditeur : Uploads, Éditeur / Tegaki (retouche d'images et de vidéos, dessin à calques), Vocaroo, Sondage, Oekaki ; ordre des boutons (Collection comprise), boutons cachés, raccourcis Smileys et RB.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "outils", nom: "Outils+", version: "0.23", desc: "Barre d'outils de l'éditeur : Uploads, Éditeur / Tegaki (retouche d'images et de vidéos, dessin à calques), Vocaroo, Sondage, Oekaki ; ordre des boutons (Collection comprise), boutons cachés, raccourcis Smileys et RB.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("outils");
 (function () {
   'use strict';
@@ -54742,7 +55138,8 @@
     T.onPointerDown = function (e) { try { T.updatePosOffset(); } catch (x) {  } return appui.apply(this, arguments); };
 
     const retailler = T.resizeCanvas;
-    T.resizeCanvas = function () { const r = retailler.apply(this, arguments); try { appliquerFond(); } catch (x) {  } return r; };
+    T.resizeCanvas = function () { const r = retailler.apply(this, arguments); try { selVider(); appliquerFond(); } catch (x) {  } return r; };
+    brancherSelection(T);
     return tegaki;
   }
   function zoneDeBarre(tb) {
@@ -54808,6 +55205,7 @@
     ajouterFond(bg);
     ajouterImageTegaki(bg);
     ajouterBaguette(bg);
+    ajouterSelection(bg);
 
     [['#tegaki-undo-btn', '<path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>', 'Annuler (Ctrl + Z)'], ['#tegaki-redo-btn', '<path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/>', 'Rétablir (Ctrl + Y)']].forEach(function (x) {
       const f = bg.querySelector(x[0]);
@@ -55041,12 +55439,14 @@
     img.onload = function () { if (tegakiVisible()) commencerPose(T, img, url, blob); else URL.revokeObjectURL(url); };
     img.src = url;
   }
-  function commencerPose(T, img, url, blob) {
+
+  function commencerPose(T, img, url, blob, o) {
     finirPose(false);
     const W = T.canvas.width, H = T.canvas.height, nw = img.naturalWidth || W, nh = img.naturalHeight || H;
     const e0 = Math.min(1, W / nw, H / nh);
     const p = poseTg = { img: img, url: url, blob: blob, l: nw * e0, h: nh * e0, e0: e0, nw: nw, nh: nh, T: T };
     p.x = (W - p.l) / 2; p.y = (H - p.h) / 2;
+    if (o) Object.assign(p, o);
     const voile = p.voile = document.createElement('div');
     voile.className = 'ot-tgi-voile';
     img.alt = '';
@@ -55131,16 +55531,13 @@
     const st = document.createElement('style');
     st.textContent = '#tegaki .ot-bag{display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:0;border:0;-webkit-appearance:none;appearance:none;background:transparent;color:inherit;font:inherit;cursor:pointer}#tegaki .ot-bag:hover{background:rgba(127,127,127,.18)}' +
       '#tegaki .ot-bag[aria-expanded=true]{opacity:1;background:var(--tg-acc);color:var(--tg-acc-txt)}' +
-      '#tegaki .ot-bag-menu{position:absolute;z-index:80;width:230px;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--tg-line);background:var(--container-color,#1e1e23);color:inherit;font-size:12.5px;line-height:1.4;text-align:left;box-shadow:0 8px 24px rgba(0,0,0,.4);animation:otBagOuvre calc(.16s * var(--eco-kr,1)) ease}' +
-      '#tegaki .ot-bag-menu[hidden],#tegaki .ot-bag-menu [hidden]{display:none}#tegaki .ot-bag-menu b{display:block;font-size:13px}' +
-      '#tegaki .ot-bag-quoi{opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#tegaki .ot-bag-dit{margin-top:8px;font-variant-numeric:tabular-nums}#tegaki .ot-bag-dit:empty{display:none}' +
-      '#tegaki .ot-bag-choix{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}#tegaki .ot-bag-choix button{flex:1 1 0;min-height:32px;padding:4px 10px;border:1px solid var(--tg-line);border-radius:7px;background:none;color:inherit;font:inherit;cursor:pointer}' +
-      '#tegaki .ot-bag-choix button:hover{background:rgba(127,127,127,.18)}#tegaki .ot-bag-choix button[aria-pressed=true]{background:var(--tg-acc);color:var(--tg-acc-txt)}#tegaki .ot-bag-choix button:disabled{opacity:.5;cursor:progress}#tegaki .ot-bag-choix [data-remettre]{flex-basis:100%}' +
+      '#tegaki .ot-bag-quoi{opacity:.75;overflow:hidden;text-overflow:ellipsis;max-width:220px}#tegaki .ot-bag-dit{font-variant-numeric:tabular-nums;white-space:normal}#tegaki .ot-bag-dit:empty{display:none}#tegaki .ot-bag-menu [data-fermer]{margin-left:auto}' +
+      '#tegaki[data-ot-fond] .ot-sel-barre:not(.ot-bag-menu){display:none}#tegaki[data-ot-fond] .tegaki-tool-active{background:transparent!important;color:inherit!important;box-shadow:inset 0 0 0 1px var(--tg-line)}' +
       '#tegaki .ot-bag-voile{position:absolute;inset:0;z-index:65;overflow:hidden;cursor:progress;touch-action:none;pointer-events:auto}' +
       '#tegaki .ot-bag-voile::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(127,170,255,.4) 50%,transparent 65%);animation:otBagPasse calc(1.5s * var(--eco-kr,1)) linear infinite}' +
       '#tegaki .ot-tgi-arrive{animation:otBagArrive calc(.35s * var(--eco-kr,1)) ease}' +
-      '@keyframes otBagOuvre{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@keyframes otBagPasse{from{transform:translateX(-100%)}to{transform:translateX(100%)}}@keyframes otBagArrive{from{filter:brightness(1.6)}to{filter:none}}' +
-      '@media (prefers-reduced-motion:reduce){#tegaki .ot-bag-menu,#tegaki .ot-bag-voile::after,#tegaki .ot-tgi-arrive{animation:none}}';
+      '@keyframes otBagPasse{from{transform:translateX(-100%)}to{transform:translateX(100%)}}@keyframes otBagArrive{from{filter:brightness(1.6)}to{filter:none}}' +
+      '@media (prefers-reduced-motion:reduce){#tegaki .ot-bag-voile::after,#tegaki .ot-tgi-arrive{animation:none}}';
     bg.appendChild(st);
     const b = document.createElement('button');
     b.type = 'button';
@@ -55152,44 +55549,73 @@
     b.innerHTML = ICONE_FOND_TG;
     grille.appendChild(b);
     const m = document.createElement('div');
-    m.className = 'ot-bag-menu';
+    m.className = 'ot-sel-barre ot-bag-menu';
     m.hidden = true;
     m.setAttribute('data-ot-baguette', '');
     m.setAttribute('role', 'group');
     m.setAttribute('aria-label', 'Enlever le fond');
-    m.innerHTML = '<b>Fond</b><div class="ot-bag-quoi"></div><div class="ot-bag-choix"><button type="button" data-q>Enlever le fond</button><button type="button" data-remettre hidden>Remettre le fond</button></div><div class="ot-bag-dit" role="status"></div>';
-    bg.appendChild(m);
+    m.innerHTML = '<b>Fond</b><span class="ot-bag-quoi"></span><span class="ot-sel-grp"><button type="button" class="ot-sel-b" data-q>Enlever le fond</button><button type="button" class="ot-sel-b" data-remettre title="Revenir à l\'image avec son fond (ce que tu as dessiné depuis reste)" hidden>Remettre le fond</button></span><span class="ot-bag-dit" role="status"></span><button type="button" class="ot-sel-b" data-fermer title="Fermer (Échap)" aria-label="Fermer">✕</button>';
+    bg.querySelector('#tegaki-menu-cnt').appendChild(m);
     const g = baguette = { bouton: b, menu: m, quoi: m.querySelector('.ot-bag-quoi'), dit: m.querySelector('.ot-bag-dit'), remettre: m.querySelector('[data-remettre]'), choix: Array.from(m.querySelectorAll('[data-q]')), enCours: false };
+    m.querySelector('[data-fermer]').addEventListener('click', fermerBaguette);
     g.choix.forEach(function (x) { x.title = ecoDetourage.titre; x.addEventListener('click', passerBaguette); });
-    g.remettre.addEventListener('click', function () { if (poseTg && poseTg.img0) { changerImagePose(poseTg, poseTg.img0, poseTg.url0, ''); peindreBaguette(); } });
+    g.remettre.addEventListener('click', function () { if (poseTg && poseTg.img0) { changerImagePose(poseTg, poseTg.img0, poseTg.url0, ''); peindreBaguette(); } else if (!poseTg) remettreFond(); });
     b.addEventListener('click', function () { if (m.hidden) ouvrirBaguette(); else fermerBaguette(); });
     ['pointerdown', 'mousedown', 'wheel'].forEach(function (n) { m.addEventListener(n, function (e) { e.stopPropagation(); }); });
-    bg.addEventListener('pointerdown', function (e) { if (!g.enCours && !e.target.closest('[data-ot-baguette]')) fermerBaguette(); }, true);
+    grille.addEventListener('click', function (e) { if (!e.target.closest('[data-ot-baguette]') && e.target.closest('.tegaki-tool-btn')) fermerBaguette(); });
+  }
+
+  function fondEnleve(c) {
+    const L = tegaki.TegakiHistory.undoStack;
+    let depuis = false;
+    for (let i = L.length - 1; c && i >= 0; i--) {
+      if (L[i].layerId !== c.id) continue;
+      if (L[i].ecoFond === undefined) { depuis = true; continue; }
+      return L[i].ecoFond && L[i].imageDataBefore.width === c.canvas.width && L[i].imageDataBefore.height === c.canvas.height ? { a: L[i], depuis: depuis } : null;
+    }
+    return null;
+  }
+
+  function remettreFond() {
+    const T = tegaki.Tegaki, H = tegaki.TegakiHistory, c = T.activeLayer, f = fondEnleve(c);
+    if (!f || baguette.enCours) return;
+    if (H.undoStack[H.undoStack.length - 1] === f.a) H.undo();
+    else {
+      const a = new tegaki.TegakiHistoryActions.Draw(c.id), im = c.ctx.getImageData(0, 0, c.canvas.width, c.canvas.height);
+      a.ecoFond = 0;
+      a.addCanvasState(c.imageData, 0);
+      const m = new Uint32Array(im.data.buffer), av = new Uint32Array(f.a.imageDataBefore.data.buffer), ap = new Uint32Array(f.a.imageDataAfter.data.buffer);
+      for (let i = 0; i < m.length; i++) if (m[i] === ap[i]) m[i] = av[i];
+      c.ctx.putImageData(im, 0, 0);
+      tegaki.TegakiLayers.syncLayerImageData(c);
+      a.addCanvasState(c.imageData, 1);
+      H.push(a);
+      tegaki.TegakiUI.updateLayerPreview(c);
+    }
+    peindreBaguette('Fond remis.');
   }
   function peindreBaguette(texte) {
     const g = baguette, T = tegaki.Tegaki, p = poseTg;
     if (!g) return;
     g.quoi.textContent = p ? 'De l\'image à poser' : 'Du calque « ' + ((T.activeLayer && T.activeLayer.name) || 'actif') + ' »';
-    g.choix.forEach(function (x) { x.disabled = g.enCours; x.hidden = !!(p && p.fondQ) && !g.enCours; });
-    g.remettre.hidden = !(p && p.fondQ) || g.enCours;
+    const f = p ? null : fondEnleve(T.activeLayer);
+
+    g.choix.forEach(function (x) { x.disabled = g.enCours; x.hidden = !g.enCours && !!(p ? p.fondQ : f && !f.depuis); });
+    g.remettre.hidden = !(p ? p.fondQ : f) || g.enCours;
     g.dit.textContent = texte || '';
   }
   function ouvrirBaguette() {
-    const g = baguette, bg = tegaki.Tegaki.bg;
+    const g = baguette;
+    (poseTg ? poseTg.barre : tegaki.Tegaki.bg.querySelector('#tegaki-menu-cnt')).appendChild(g.menu);
+    tegaki.Tegaki.bg.setAttribute('data-ot-fond', '');
     g.menu.hidden = false;
     g.bouton.setAttribute('aria-expanded', 'true');
     if (!g.enCours) peindreBaguette();
-
-    const z = bg.getBoundingClientRect(), b = g.bouton.getBoundingClientRect(), m = g.menu.getBoundingClientRect();
-    const cote = b.right + 8 + m.width <= z.right && b.left - z.left < 80;
-    let x = cote ? b.right + 8 : b.left + b.width / 2 - m.width / 2, y = cote ? b.top : b.bottom + 8;
-    x = Math.max(z.left + 6, Math.min(z.right - m.width - 6, x));
-    g.menu.style.left = (x - z.left - bg.clientLeft + bg.scrollLeft) + 'px';
-    g.menu.style.top = (y - z.top - bg.clientTop + bg.scrollTop) + 'px';
   }
   function fermerBaguette() {
     if (!baguette || baguette.enCours) return;
     baguette.menu.hidden = true;
+    if (tegaki.Tegaki.bg) tegaki.Tegaki.bg.removeAttribute('data-ot-fond');
     baguette.bouton.setAttribute('aria-expanded', 'false');
   }
   function changerImagePose(p, img, url, q) {
@@ -55232,6 +55658,7 @@
         URL.revokeObjectURL(url);
         if (T.layers.indexOf(c) === -1 || c.canvas.width !== img.naturalWidth || c.canvas.height !== img.naturalHeight) { fin('Le calque a changé entre-temps : recommence.'); return; }
         const a = new tegaki.TegakiHistoryActions.Draw(c.id);
+        a.ecoFond = 1;
         a.addCanvasState(c.imageData, 0);
         c.ctx.save();
         c.ctx.globalAlpha = 1;
@@ -55242,10 +55669,370 @@
         a.addCanvasState(c.imageData, 1);
         tegaki.TegakiHistory.push(a);
         tegaki.TegakiUI.updateLayerPreview(c);
-        fin('Fond enlevé. ↶ pour revenir.');
+        fin('Fond enlevé.');
       });
     }).catch(function (e) { fin(e && e.annule ? '' : ecoDetourage.message(e)); });
   }
+
+  const ICONE_BAGUETTE_TG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 14.500 9.500"/><path d="m12.500 7.500 4 4"/><path d="M17 2.500v3M15.500 4h3M21 8.500v3M19.500 10h3M9.500 3v2.400M8.300 4.200h2.400"/></svg>';
+  const ICONE_LASSO_TG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 15.300C4.600 14.200 3 12.500 3 10.500 3 6.900 7 4 12 4s9 2.900 9 6.500-4 6.500-9 6.500c-.7 0-1.400-.1-2-.2"/><circle cx="8" cy="16" r="2"/><path d="M8 18c0 1.600-.8 2.700-2.500 3"/></svg>';
+  let selTg = null;
+  let selBarre = null;
+  let selMode = 'neuf', selTouche = '', selDernier = null, selSvg = null, selImage = 0;
+  function selOutil() { const T = tegaki && tegaki.Tegaki; return T && T.tool && /^(wand|lasso)$/.test(T.tool.name) ? T.tool.name : ''; }
+  function selReglages() {
+    const r = reglagesTegaki().baguette || {};
+    return { tol: r.tol >= 0 && r.tol <= 100 ? +r.tol : 15, voisine: r.voisine !== false, tout: r.tout === true };
+  }
+  function selRegler(k, v) { const r = selReglages(); r[k] = v; ecrireTegaki('baguette', r); }
+
+  function selZone(d, w, h, x, y, tol, voisine) {
+    const m = new Uint8Array(w * h), p0 = (y * w + x) * 4, s = tol * 2.55 + .01, a0 = d[p0 + 3], k0 = a0 / 255;
+    const r0 = d[p0] * k0, g0 = d[p0 + 1] * k0, b0 = d[p0 + 2] * k0;
+    const bon = function (i) {
+      const p = i * 4, a = d[p + 3], k = a / 255;
+      return Math.abs(a - a0) <= s && Math.abs(d[p] * k - r0) <= s && Math.abs(d[p + 1] * k - g0) <= s && Math.abs(d[p + 2] * k - b0) <= s;
+    };
+    if (!voisine) { for (let i = 0; i < m.length; i++) if (bon(i)) m[i] = 1; return m; }
+    const pile = new Int32Array(w * h);
+    let n = 1;
+    pile[0] = y * w + x; m[pile[0]] = 1;
+    while (n) {
+      const i = pile[--n], c = i % w;
+      if (c > 0 && !m[i - 1] && bon(i - 1)) { m[i - 1] = 1; pile[n++] = i - 1; }
+      if (c < w - 1 && !m[i + 1] && bon(i + 1)) { m[i + 1] = 1; pile[n++] = i + 1; }
+      if (i >= w && !m[i - w] && bon(i - w)) { m[i - w] = 1; pile[n++] = i - w; }
+      if (i < m.length - w && !m[i + w] && bon(i + w)) { m[i + w] = 1; pile[n++] = i + w; }
+    }
+    return m;
+  }
+
+  function selDeToile(c) {
+    const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data, m = new Uint8Array(c.width * c.height);
+    for (let i = 0; i < m.length; i++) if (d[i * 4 + 3] > 127) m[i] = 1;
+    return m;
+  }
+  function selToile(w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; }
+  function selMasqueToile(s) {
+    const c = selToile(s.w, s.h), x = c.getContext('2d'), im = x.createImageData(s.w, s.h);
+    for (let i = 0; i < s.masque.length; i++) if (s.masque[i]) im.data[i * 4 + 3] = 255;
+    x.putImageData(im, 0, 0);
+    return c;
+  }
+  function selCombiner(avant, m, mode) {
+    if (mode === 'neuf' || (!avant && mode === 'plus')) return m;
+    const r = avant ? avant.slice() : new Uint8Array(m.length);
+    for (let i = 0; i < r.length; i++) if (m[i]) r[i] = mode === 'plus' ? 1 : 0;
+    return r;
+  }
+  function selPoser(m) {
+    const T = tegaki.Tegaki, w = T.baseWidth, h = T.baseHeight;
+    let n = 0, x1 = w, y1 = h, x2 = 0, y2 = 0;
+    if (m) for (let y = 0, i = 0; y < h; y++) for (let x = 0; x < w; x++, i++) if (m[i]) { n++; if (x < x1) x1 = x; if (x >= x2) x2 = x + 1; if (y < y1) y1 = y; y2 = y + 1; }
+    selTg = n ? { masque: m, w: w, h: h, n: n, x1: x1, y1: y1, x2: x2, y2: y2 } : null;
+    selContour();
+    selPeindre();
+  }
+  function selVider() { selDernier = null; if (selTg) selPoser(null); }
+
+  function selTrace(s) {
+    const w = s.w, h = s.h, m = s.masque, vu = new Uint8Array(w * h), l = [];
+    const en = function (x, y) { return x >= 0 && y >= 0 && x < w && y < h && m[y * w + x] === 1; };
+    let coins = 0;
+    for (let y0 = s.y1; y0 < s.y2; y0++) for (let x0 = s.x1; x0 < s.x2; x0++) {
+      if (!en(x0, y0) || en(x0, y0 - 1) || vu[y0 * w + x0]) continue;
+      let x = x0, y = y0, d = 0;
+      l.push('M' + x + ' ' + y);
+      do {
+        if (d === 0) { vu[y * w + x] = 1; x++; } else if (d === 1) y++; else if (d === 2) x--; else y--;
+        const dr = d === 0 ? en(x, y) : d === 1 ? en(x - 1, y) : d === 2 ? en(x - 1, y - 1) : en(x, y - 1);
+        const ga = d === 0 ? en(x, y - 1) : d === 1 ? en(x, y) : d === 2 ? en(x - 1, y) : en(x - 1, y - 1);
+        const nd = !dr ? (d + 1) % 4 : ga ? (d + 3) % 4 : d;
+        if (nd !== d) { l.push((d % 2 ? 'V' + y : 'H' + x)); coins++; d = nd; }
+      } while (x !== x0 || y !== y0 || d !== 0);
+      l.push('Z');
+    }
+    return { d: l.join(''), coins: coins };
+  }
+  function selCadre() {
+    const T = tegaki.Tegaki;
+    if (!selSvg || selSvg.parentElement !== T.layersCnt) {
+      if (selSvg) selSvg.remove();
+      const ns = 'http://www.w3.org/2000/svg';
+      selSvg = document.createElementNS(ns, 'svg');
+      selSvg.setAttribute('class', 'ot-sel-trait');
+      selSvg.setAttribute('preserveAspectRatio', 'none');
+      selSvg.setAttribute('aria-hidden', 'true');
+      ['ot-sel-blanc', 'ot-sel-noir'].forEach(function (c) { const p = document.createElementNS(ns, 'path'); p.setAttribute('class', c); selSvg.appendChild(p); });
+      T.layersCnt.appendChild(selSvg);
+    }
+    selSvg.setAttribute('viewBox', '0 0 ' + T.baseWidth + ' ' + T.baseHeight);
+    return selSvg;
+  }
+  function selContour(libre) {
+    if (!selTg && !libre) { if (selSvg) selSvg.remove(); selSvg = null; return; }
+    const t = selTg ? selTrace(selTg) : { d: '', coins: 0 }, s = selCadre();
+    s.toggleAttribute('data-fixe', t.coins > 12000);
+    s.childNodes.forEach(function (p) { p.setAttribute('d', t.d + (libre || '')); });
+    s._base = t.d;
+  }
+  function selSource() { const T = tegaki.Tegaki; return selReglages().tout ? T.flatten().getContext('2d').getImageData(0, 0, T.baseWidth, T.baseHeight).data : T.activeLayer.imageData.data; }
+  function selBaguette(rejouer) {
+    const T = tegaki.Tegaki, r = selReglages(), n = selDernier;
+    if (!n || !T.activeLayer) return;
+    if (rejouer !== true) n.source = null;
+    if (!n.source) n.source = selSource().slice();
+    selPoser(selCombiner(n.avant, selZone(n.source, T.baseWidth, T.baseHeight, n.x, n.y, r.tol, r.voisine), n.mode));
+    if (!selTg) selDire(n.mode === 'moins' ? 'Plus rien de sélectionné' : '');
+  }
+  function selModeDe(e) { return e.altKey ? 'moins' : e.shiftKey ? 'plus' : selMode; }
+
+  function selAppui(e, x, y) {
+    const T = tegaki.Tegaki, w = T.baseWidth, h = T.baseHeight, mode = selModeDe(e), avant = selTg ? selTg.masque : null;
+    if (T.bg.contains(document.activeElement)) document.activeElement.blur();
+    if (selOutil() === 'wand') {
+      if (x < 0 || y < 0 || x >= w || y >= h) { if (mode === 'neuf') selVider(); return; }
+      selDernier = { x: x, y: y, mode: mode, avant: avant };
+      selBaguette();
+      return;
+    }
+    selDernier = null;
+    const toile = e.currentTarget && e.currentTarget.setPointerCapture ? e.currentTarget : e.target, pts = [[x, y]], id = e.pointerId;
+    if (mode === 'neuf') selVider();
+    try { toile.setPointerCapture(id); } catch (z) {  }
+    let prevu = 0;
+    const bouge = function (ev) {
+      if (ev.pointerId !== id) return;
+      (ev.getCoalescedEvents && ev.getCoalescedEvents().length ? ev.getCoalescedEvents() : [ev]).forEach(function (c) {
+        const p = [T.getPointerPos(c, 0), T.getPointerPos(c, 1)], a = pts[pts.length - 1];
+        if (p[0] !== a[0] || p[1] !== a[1]) pts.push(p);
+      });
+      if (!prevu) prevu = requestAnimationFrame(function () {
+        prevu = 0;
+        const s = selCadre(), d = (s._base || '') + 'M' + pts.map(function (p) { return (p[0] + .5) + ' ' + (p[1] + .5); }).join('L');
+        s.childNodes.forEach(function (p) { p.setAttribute('d', d); });
+      });
+    };
+    const fin = function (ev) {
+      if (ev.pointerId !== id) return;
+      ['pointermove', 'pointerup', 'pointercancel'].forEach(function (n) { toile.removeEventListener(n, n === 'pointermove' ? bouge : fin); });
+      if (prevu) cancelAnimationFrame(prevu);
+      if (!T.bg || T.baseWidth !== w || T.baseHeight !== h) return;
+      const xs = pts.map(function (p) { return p[0]; }), ys = pts.map(function (p) { return p[1]; });
+      const petit = pts.length < 3 || (Math.max.apply(null, xs) - Math.min.apply(null, xs) < 2 && Math.max.apply(null, ys) - Math.min.apply(null, ys) < 2);
+      if (ev.type === 'pointercancel' || petit) { selContour(); selPeindre(); return; }
+      const c = selToile(w, h), g = c.getContext('2d');
+      g.beginPath();
+      pts.forEach(function (p, i) { g[i ? 'lineTo' : 'moveTo'](p[0] + .5, p[1] + .5); });
+      g.closePath();
+      g.fill();
+      selPoser(selCombiner(avant, selDeToile(c), mode));
+    };
+    toile.addEventListener('pointermove', bouge);
+    toile.addEventListener('pointerup', fin);
+    toile.addEventListener('pointercancel', fin);
+  }
+
+  function selBorner(x, y, w, h) {
+    const T = tegaki.Tegaki, s = selTg, a = tegaki.TegakiHistory.pendingAction;
+    if (!s || !T.isPainting || !a || !a.imageDataBefore || s.w !== T.baseWidth || s.h !== T.baseHeight) return;
+    const av = new Uint32Array(a.imageDataBefore.data.buffer), ap = new Uint32Array(T.activeLayer.imageData.data.buffer);
+    x = Math.floor(x); y = Math.floor(y);
+    const x1 = Math.max(0, x), y1 = Math.max(0, y), x2 = Math.min(s.w, x + Math.ceil(w) + 1), y2 = Math.min(s.h, y + Math.ceil(h) + 1);
+    for (let j = y1; j < y2; j++) for (let i = j * s.w + x1, f = j * s.w + x2; i < f; i++) if (!s.masque[i]) ap[i] = av[i];
+  }
+  function selCalque() {
+    const T = tegaki.Tegaki, c = T.activeLayer;
+    if (!selTg) return null;
+    if (!c) { selDire('Choisis d\'abord un calque.'); return null; }
+    if (!c.visible) { selDire('Ce calque est masqué.'); return null; }
+    return c;
+  }
+
+  function selExtraire(c) {
+    const s = selTg, w = s.x2 - s.x1, h = s.y2 - s.y1, t = selToile(w, h), g = t.getContext('2d'), im = c.ctx.getImageData(s.x1, s.y1, w, h);
+    let plein = false;
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const p = (y * w + x) * 4;
+      if (!s.masque[(y + s.y1) * s.w + x + s.x1]) im.data[p] = im.data[p + 1] = im.data[p + 2] = im.data[p + 3] = 0;
+      else if (im.data[p + 3]) plein = true;
+    }
+    g.putImageData(im, 0, 0);
+    return plein ? t : null;
+  }
+
+  function selChanger(c, faire, historique) {
+    const H = tegaki.TegakiHistory, a = new tegaki.TegakiHistoryActions.Draw(c.id), d = c.imageData.data, m = selTg.masque;
+    a.addCanvasState(c.imageData, 0);
+    for (let i = 0; i < m.length; i++) if (m[i]) faire(d, i * 4);
+    c.ctx.putImageData(c.imageData, 0, 0);
+    if (historique !== false) { a.addCanvasState(c.imageData, 1); H.push(a); }
+    tegaki.TegakiUI.updateLayerPreview(c);
+    return a.imageDataBefore;
+  }
+  function selVidePixel(d, p) { d[p] = d[p + 1] = d[p + 2] = d[p + 3] = 0; }
+  let selOccupe = false;
+  function selDeplacer(copie) {
+    const c = selCalque(), T = tegaki.Tegaki;
+    if (!c || selOccupe) return;
+    if (copie && T.layers.length >= T.maxLayers) { selDire('Trop de calques (' + T.maxLayers + ' au plus).'); return; }
+    const t = selExtraire(c), s = selTg;
+    if (!t) { selDire('Rien à cet endroit sur « ' + c.name + ' ».'); return; }
+    selOccupe = true;
+    t.toBlob(function (b) {
+      const url = b && URL.createObjectURL(b), img = new Image();
+      if (!b) { selOccupe = false; return; }
+      img.src = url;
+      img.decode().then(function () {
+        selOccupe = false;
+        if (!tegakiVisible() || selTg !== s || T.activeLayer !== c) { URL.revokeObjectURL(url); return; }
+        finirPose(false);
+        const avant = copie ? null : selChanger(c, selVidePixel, false);
+        commencerPose(T, img, url, b, { x: s.x1, y: s.y1, sel: s, calque: copie ? null : c, avant: avant });
+      }, function () { selOccupe = false; URL.revokeObjectURL(url); });
+    }, 'image/png');
+  }
+  function selAction(quoi) {
+    const T = tegaki.Tegaki;
+    if (quoi === 'rien') { selVider(); return; }
+    if (quoi === 'inverser') {
+      if (!selTg) return;
+      const m = selTg.masque.map(function (v) { return v ? 0 : 1; });
+      selDernier = null;
+      selPoser(m);
+      if (!selTg) selDire('Tout était sélectionné : plus rien.');
+      return;
+    }
+    if (quoi === 'deplacer' || quoi === 'dupliquer') { selDeplacer(quoi === 'dupliquer'); return; }
+    const c = selCalque();
+    if (!c) return;
+    if (quoi === 'effacer') { if (selExtraire(c)) selChanger(c, selVidePixel); else selDire('Rien à cet endroit sur « ' + c.name + ' ».'); }
+    if (quoi === 'remplir') {
+      const v = parseInt(T.toolColor.slice(1), 16);
+      selChanger(c, function (d, p) { d[p] = v >> 16; d[p + 1] = v >> 8 & 255; d[p + 2] = v & 255; d[p + 3] = 255; });
+    }
+  }
+  function selDire(t) { if (selBarre) { selBarre.info.textContent = t; selBarre.info.toggleAttribute('data-dit', !!t); } }
+
+  function selSuivre(p) {
+    const s = p.sel, c = selToile(s.w, s.h), g = c.getContext('2d');
+    g.imageSmoothingEnabled = false;
+    g.drawImage(selMasqueToile(s), s.x1, s.y1, s.x2 - s.x1, s.y2 - s.y1, p.x, p.y, p.l, p.h);
+    selPoser(selDeToile(c));
+  }
+  function ajouterSelection(bg) {
+    const st = document.createElement('style');
+    st.textContent = '#tegaki :is(#tegaki-tool-btn-wand,#tegaki-tool-btn-lasso){display:flex;align-items:center;justify-content:center}' +
+      '#tegaki:is([data-ot-sel=wand],[data-ot-sel=lasso]) #tegaki-cursor-layer{cursor:crosshair}#tegaki:is([data-ot-sel=wand],[data-ot-sel=lasso]) #tegaki-toolmode-bar{display:none}' +
+      '#tegaki .ot-sel-trait{position:absolute;inset:0;width:100%;height:100%;z-index:50;overflow:visible;pointer-events:none}#tegaki[data-ot-pose] .ot-sel-trait{display:none}' +
+      '#tegaki .ot-sel-trait path{fill:none;stroke-width:1.2px;vector-effect:non-scaling-stroke}#tegaki .ot-sel-blanc{stroke:#fff}#tegaki .ot-sel-noir{stroke:#111;stroke-dasharray:5 5}' +
+      '#tegaki .ot-sel-barre{order:3;flex:1 0 100%;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:6px 4px 5px;border-top:1px solid var(--tg-line);font-size:12px;white-space:nowrap}#tegaki .ot-sel-barre[hidden],#tegaki .ot-sel-barre [hidden],#tegaki .ot-sel-puce[hidden]{display:none}' +
+      '#tegaki .ot-sel-grp{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}' +
+      '#tegaki .ot-sel-b{-webkit-appearance:none;appearance:none;box-sizing:border-box;min-height:26px;padding:3px 9px;border:1px solid var(--tg-line);border-radius:6px;background:none;color:inherit;font:inherit;cursor:pointer}' +
+      '#tegaki .ot-sel-b:hover:not(:disabled){background:rgba(127,127,127,.18)}#tegaki .ot-sel-b[aria-pressed=true]{background:var(--tg-acc);color:var(--tg-acc-txt);border-color:var(--tg-acc)}#tegaki .ot-sel-b:disabled{opacity:.4;cursor:default}#tegaki .ot-sel-b:focus-visible{outline:2px solid var(--ot-vif,currentColor);outline-offset:1px}' +
+      '#tegaki .ot-sel-barre label{display:inline-flex;align-items:center;gap:6px;margin:0}#tegaki .ot-sel-barre input{width:110px;margin:0}#tegaki .ot-sel-barre output{min-width:34px;font-variant-numeric:tabular-nums}' +
+      '#tegaki .ot-sel-info{opacity:.7;font-variant-numeric:tabular-nums;white-space:normal}#tegaki .ot-sel-info[data-dit]{opacity:1}' +
+      '#tegaki .ot-sel-puce{grid-area:2/2/3/3;align-self:end;justify-self:center;z-index:40;display:flex;align-items:center;gap:8px;margin-bottom:10px;padding:4px 5px 4px 11px;border-radius:9px;border:1px solid var(--tg-line);background:var(--container-color,#1e1e23);font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.35)}#tegaki[data-ot-pose] .ot-sel-puce{display:none}' +
+      '@media (pointer:coarse){#tegaki .ot-sel-b{min-height:34px}}' +
+      ANIM_CD + '#tegaki .ot-sel-trait:not([data-fixe]) .ot-sel-noir{animation:otSelMarche calc(.7s * var(--eco-kr,1)) linear infinite}' +
+      ANIM_CD + '#tegaki :is(.ot-sel-barre,.ot-sel-puce){animation:otSelArrive calc(.18s * var(--eco-kr,1)) ease}' + ANIM_CD + '#tegaki .ot-sel-b{transition:background-color calc(.15s * var(--eco-kr,1)),color calc(.15s * var(--eco-kr,1))}' +
+      '@keyframes otSelMarche{to{stroke-dashoffset:-10}}@keyframes otSelArrive{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}';
+    bg.appendChild(st);
+    [['wand', ICONE_BAGUETTE_TG], ['lasso', ICONE_LASSO_TG]].forEach(function (x) { const b = bg.querySelector('#tegaki-tool-btn-' + x[0]); if (b) b.innerHTML = x[1]; });
+    const el = document.createElement('div');
+    el.className = 'ot-sel-barre';
+    el.hidden = true;
+    const b = function (attr, texte, titre) { return '<button type="button" class="ot-sel-b" ' + attr + ' title="' + titre + '">' + texte + '</button>'; };
+    el.innerHTML = '<span class="ot-sel-grp" role="group" aria-label="Sélection">' + b('data-mode="neuf"', 'Nouvelle', 'Chaque geste remplace la sélection') + b('data-mode="plus"', 'Ajouter', 'Ajouter à la sélection (ou Maj)') + b('data-mode="moins"', 'Retirer', 'Retirer de la sélection (ou Alt)') + '</span>' +
+      '<label data-wand title="Écart de couleur accepté. Se règle aussi après le clic.">Tolérance<input type="range" min="0" max="100"><output></output></label>' +
+      '<span class="ot-sel-grp" data-wand>' + b('data-r="voisine"', 'Zone d\'un seul tenant', 'Désactivé : prend cette couleur partout dans le dessin') + b('data-r="tout"', 'Tous les calques', 'Lit les couleurs de tout le dessin, pas seulement du calque actif') + '</span>' +
+      '<span class="ot-sel-grp" role="group" aria-label="Avec la sélection">' + b('data-a="deplacer"', 'Déplacer', 'Déplacer ou agrandir ces pixels du calque actif') + b('data-a="dupliquer"', 'Dupliquer', 'Copier sur un nouveau calque') + b('data-a="remplir"', 'Remplir', 'Remplir avec la couleur actuelle') + b('data-a="effacer"', 'Effacer', 'Effacer du calque actif (Suppr)') + b('data-a="inverser"', 'Inverser', 'Sélectionner tout le reste') + b('data-a="rien"', 'Désélectionner', 'Enlever la sélection (Échap)') + '</span>' +
+      '<span class="ot-sel-info" role="status"></span>';
+    bg.querySelector('#tegaki-menu-cnt').appendChild(el);
+    const puce = document.createElement('div');
+    puce.className = 'ot-sel-puce';
+    puce.hidden = true;
+    puce.innerHTML = '<span>Tu dessines dans la sélection</span>' + b('data-a="rien"', 'Désélectionner', 'Enlever la sélection (Échap)');
+    bg.appendChild(puce);
+    const g = selBarre = { bg: bg, el: el, puce: puce, info: el.querySelector('.ot-sel-info'), tol: el.querySelector('input'), dit: el.querySelector('output') };
+    [el, puce].forEach(function (z) {
+      z.addEventListener('click', function (e) {
+        const x = e.target.closest('button');
+        if (!x) return;
+        const m = x.getAttribute('data-mode'), r = x.getAttribute('data-r'), a = x.getAttribute('data-a');
+        if (e.detail) x.blur();
+        if (m) { selMode = m; selPeindre(); }
+        if (r) { selRegler(r, !selReglages()[r]); if (selDernier) selBaguette(r === 'voisine'); selPeindre(); }
+        if (a) selAction(a);
+      });
+    });
+    g.tol.addEventListener('input', function () {
+      selRegler('tol', +g.tol.value);
+      g.dit.textContent = g.tol.value + ' %';
+      if (selDernier && !selImage) selImage = requestAnimationFrame(function () { selImage = 0; selBaguette(true); });
+    });
+    selPeindre();
+  }
+  function selPeindre() {
+    const g = selBarre, o = selOutil(), T = tegaki && tegaki.Tegaki;
+    if (!g || !T || T.bg !== g.bg) return;
+    const r = selReglages(), mode = selTouche || selMode;
+    if (o) g.bg.setAttribute('data-ot-sel', o); else g.bg.removeAttribute('data-ot-sel');
+    g.el.hidden = !o;
+    g.puce.hidden = !!o || !selTg;
+    g.el.querySelectorAll('[data-wand]').forEach(function (x) { x.hidden = o !== 'wand'; });
+    g.el.querySelectorAll('[data-mode]').forEach(function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-mode') === mode)); });
+    g.el.querySelectorAll('[data-r]').forEach(function (x) { x.setAttribute('aria-pressed', String(r[x.getAttribute('data-r')])); });
+    g.el.querySelectorAll('[data-a]').forEach(function (x) { x.disabled = !selTg; });
+    g.tol.value = r.tol;
+    g.dit.textContent = r.tol + ' %';
+    g.info.removeAttribute('data-dit');
+    g.info.textContent = selTg ? (selTg.x2 - selTg.x1) + ' × ' + (selTg.y2 - selTg.y1) + ' px' : o === 'wand' ? 'Clique sur une couleur du dessin.' : 'Entoure une partie du dessin.';
+  }
+
+  function brancherSelection(T) {
+    T.ecoSelection = selAppui;
+    T.ecoBorner = selBorner;
+    const change = T.onToolChanged, detruire = T.destroy, H = tegaki.TegakiHistory, annuler = H.undo, refaire = H.redo;
+    const suivreFond = function () { if (baguette && !baguette.menu.hidden && !baguette.enCours) peindreBaguette(); };
+    const histo = T.onHistoryChange, choisir = tegaki.TegakiLayers.setActiveLayer;
+    T.onHistoryChange = function () { const r = histo.apply(this, arguments); suivreFond(); return r; };
+    tegaki.TegakiLayers.setActiveLayer = function () { const r = choisir.apply(this, arguments); suivreFond(); return r; };
+    T.onToolChanged = function () { fermerBaguette(); const r = change.apply(this, arguments); selDernier = null; selPeindre(); return r; };
+    T.destroy = function () { selTg = null; selDernier = null; if (selSvg) selSvg.remove(); selSvg = null; selBarre = null; return detruire.apply(this, arguments); };
+
+    H.undo = function () { if (poseTg && poseTg.calque) { finirPose(false); return; } selDernier = null; return annuler.apply(this, arguments); };
+    H.redo = function () { if (poseTg && poseTg.calque) return; selDernier = null; return refaire.apply(this, arguments); };
+  }
+  function selEcrit(e) { const a = (e.composedPath && e.composedPath()[0]) || e.target; return !!a && (a.isContentEditable || /^(TEXTAREA|SELECT)$/.test(a.nodeName) || (a.nodeName === 'INPUT' && !/^(range|checkbox|radio|button|submit|file|color)$/.test(a.type))); }
+  function selClavier(e) {
+    if (!tegaki || poseTg || !tegakiVisible() || selEcrit(e)) return;
+    const o = selOutil(), k = e.key;
+    if (k === 'Shift' || k === 'Alt') {
+      if (!o) return;
+      if (k === 'Alt') e.preventDefault();
+      const t = e.type === 'keydown' ? (e.altKey || k === 'Alt' ? 'moins' : 'plus') : '';
+      if (t !== selTouche) { selTouche = t; selPeindre(); }
+      return;
+    }
+    if (e.type !== 'keydown' || e.altKey) return;
+    if (document.querySelector('dialog[open]')) return;
+    if (selTg && /^(Delete|Backspace|Escape)$/.test(k) && !e.ctrlKey && !e.metaKey) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      selAction(k === 'Escape' ? 'rien' : 'effacer');
+      return;
+    }
+    if (o && (e.ctrlKey || e.metaKey) && !e.shiftKey && String(k).toLowerCase() === 'a') {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      selDernier = null;
+      selPoser(new Uint8Array(tegaki.Tegaki.baseWidth * tegaki.Tegaki.baseHeight).fill(1));
+    }
+  }
+  window.addEventListener('keydown', selClavier, true);
+  window.addEventListener('keyup', selClavier, true);
+  window.addEventListener('blur', function () { if (selTouche) { selTouche = ''; selPeindre(); } });
   function echellePose(p) { return Math.sqrt(p.l * p.h / (p.nw * p.nh)) / p.e0; }
 
   function tirerPose(p, g, droit, centre) {
@@ -55309,7 +56096,29 @@
     if (p.T.bg) p.T.bg.removeAttribute('data-ot-pose');
     fermerBaguette();
     const T = p.T, n = T.layers ? T.layers.length : 0;
-    if (poser && T.bg && T.bg.isConnected) {
+
+    if (p.sel && Math.abs(p.l - p.nw) < .5 && Math.abs(p.h - p.nh) < .5) { p.x = Math.round(p.x); p.y = Math.round(p.y); p.l = p.nw; p.h = p.nh; }
+    const sien = p.calque && T.layers && T.layers.indexOf(p.calque) !== -1 ? p.calque : null;
+    if (sien) {
+      if (poser) {
+        const a = new tegaki.TegakiHistoryActions.Draw(sien.id);
+        a.imageDataBefore = p.avant;
+        sien.ctx.save();
+        sien.ctx.globalAlpha = p.opacite.value / 100;
+        sien.ctx.globalCompositeOperation = 'source-over';
+        sien.ctx.imageSmoothingEnabled = true;
+        sien.ctx.imageSmoothingQuality = 'high';
+        sien.ctx.drawImage(p.img, p.x, p.y, p.l, p.h);
+        sien.ctx.restore();
+        tegaki.TegakiLayers.syncLayerImageData(sien);
+        a.addCanvasState(sien.imageData, 1);
+        tegaki.TegakiHistory.push(a);
+      } else {
+        sien.ctx.putImageData(p.avant, 0, 0);
+        tegaki.TegakiLayers.syncLayerImageData(sien, p.avant);
+      }
+      tegaki.TegakiUI.updateLayerPreview(sien);
+    } else if (poser && T.bg && T.bg.isConnected) {
       T.addLayer();
       const c = T.activeLayer;
       if (c && T.layers.length === n + 1) {
@@ -55329,6 +56138,7 @@
         if (+p.opacite.value < 100) T.setSelectedLayersAlpha(p.opacite.value / 100);
       }
     }
+    if (p.sel && poser && T.bg) selSuivre(p);
     URL.revokeObjectURL(p.url);
     if (p.url0) URL.revokeObjectURL(p.url0);
   }
@@ -55477,6 +56287,7 @@
     '[data-ot-cadre] .ot-cd-onglet{position:relative;padding:7px 16px;font-weight:600;opacity:.72}',
     '[data-ot-cadre] .ot-cd-onglet:hover{opacity:1}',
     '[data-ot-cadre] .ot-cd-onglet[aria-selected=true]{opacity:1;color:var(--ot-sur)}',
+    '[data-ot-cadre] .ot-cd-onglet>*{pointer-events:none}[data-ot-cadre] .ot-cd-onglet.ot-vise{opacity:1;box-shadow:inset 0 0 0 2px var(--ot-vif);border-radius:8px}[data-ot-cadre] .ot-cd-onglet.ot-non{opacity:.35}',
     '[data-ot-cadre] .ot-cd-onglet[data-travail]::after{content:"";position:absolute;top:6px;right:7px;width:6px;height:6px;border-radius:50%;background:var(--ot-vif)}',
     '[data-ot-cadre] .ot-cd-b{padding:6px 11px;border:1px solid var(--ot-trait);border-radius:8px;min-height:32px}',
     '[data-ot-cadre] .ot-cd-b:hover{background:rgba(127,127,127,.14)}',
@@ -55557,6 +56368,32 @@
     const c = cadre = { el: el, barre: null, zone: null, onglet: '', onglets: el.querySelectorAll('.ot-cd-onglet'), pilule: q('.ot-cd-pilule'), passe: q('.ot-cd-passe'),
       plein: q('[data-r=plein]'), vueEd: q('.ot-cd-vue[data-v=ed]'), vueTg: q('.ot-cd-vue[data-v=tg]'), vide: q('.ot-cd-vide'), place: q('.ot-cd-place'), lien: q('.ot-cd-lien') };
     c.onglets.forEach(function (b) { b.addEventListener('click', function () { if (b.getAttribute('data-v') !== c.onglet) allerOnglet(b.getAttribute('data-v'), true); }); });
+
+    c.onglets.forEach(function (b) {
+      const v = b.getAttribute('data-v');
+      let attente = 0, oubli = 0;
+      const fin = function () { clearTimeout(attente); clearTimeout(oubli); attente = 0; b.classList.remove('ot-vise', 'ot-non'); };
+      ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(function (n) {
+        b.addEventListener(n, function (e) {
+          if (!depotTg(e)) return;
+          if (n === 'dragleave') { if (!b.contains(e.relatedTarget)) fin(); return; }
+          e.preventDefault();
+          const g = genreDepot(e), bon = v === 'tg' ? g.image : g.editeur;
+          if (n === 'drop') {
+            fin();
+            if (!bon) return;
+            if (v === 'tg') { deposerDansTegaki(c.barre, e.dataTransfer); return; }
+            if (c.onglet !== 'ed') allerOnglet('ed', true);
+            deposerDansEditeur(e.dataTransfer);
+            return;
+          }
+          e.dataTransfer.dropEffect = bon ? 'copy' : 'none';
+          b.classList.toggle('ot-vise', !!bon); b.classList.toggle('ot-non', !bon);
+          clearTimeout(oubli); oubli = setTimeout(fin, 900);
+          if (bon && v !== c.onglet && !attente) attente = setTimeout(function () { attente = 0; if (cadreVisible() && v !== c.onglet) allerOnglet(v, true); }, 280);
+        });
+      });
+    });
     c.passe.addEventListener('click', function () { if (c.passe.getAttribute('aria-disabled') === 'true') return; if (c.onglet === 'tg') finirDansEditeur(); else dessinerDessus(); });
     c.plein.addEventListener('click', function () {
       tegakiPlein = !tegakiPlein;
@@ -55790,8 +56627,9 @@
     const ecrire = function () {
       const c = trouver();
       const n = c && c.querySelector('.mp-att-note');
-      if (n) { n.textContent = note; c.title = titre || note; }
-      if (bande) { bande.lastChild.textContent = note; bande.title = titre || note; }
+      const mettre = function (x, t, b) { if (x.textContent !== note) x.textContent = note; if (b.title !== t) b.title = t; };
+      if (n) mettre(n, (titre || note) + '\nGlisse l\'aperçu pour le placer où tu veux dans ton message', c);
+      if (bande) mettre(bande.lastChild, titre || note, bande);
     };
     const oterBande = function () { if (bande) { bande.remove(); bande = null; } };
     return {
@@ -55822,6 +56660,7 @@
           bande = document.createElement('div');
           bande.className = 'ot-cd-apercu';
           bande.innerHTML = '<div></div><small></small>';
+          bande.addEventListener('dragstart', function (e) { e.preventDefault(); });
         }
         const vue = onglet === 'tg' ? cadre.vueTg : cadre.vueEd;
         if (bande.parentElement !== vue) vue.appendChild(bande);
@@ -55836,7 +56675,7 @@
         oterBande();
         const c = trouver();
         if (!c) return false;
-        if (envoi && (!aNous || texte == null)) { c.removeAttribute('data-mp-apercu'); c.title = 'Envoi en cours…'; if (!aNous || envoi === 'garder') return true; }
+        if (envoi && (!aNous || texte == null)) { c.removeAttribute('data-mp-apercu'); c.title = 'Envoi en cours…\nGlisse la case pour choisir où le média arrivera'; if (!aNous || envoi === 'garder') return true; }
         return aNous ? signalerAttente(zone, { action: 'fin', id: id, texte: texte || '' }) : false;
       }
     };
@@ -55856,11 +56695,8 @@
     const W = T.canvas.width, H = T.canvas.height, k = Math.min(1, 250 / H, h.l / W), r = Math.min(2, window.devicePixelRatio || 1);
     const w = Math.max(1, Math.round(W * k)), hh = Math.max(1, Math.round(H * k)), t = a.toile;
     if (t.parentElement !== h.el) h.el.replaceChildren(t);
-    t.width = Math.round(w * r);
-    t.height = Math.round(hh * r);
-    t.style.width = w + 'px';
-    t.style.height = hh + 'px';
-    const c = t.getContext('2d');
+    const lT = Math.round(w * r), hT = Math.round(hh * r), c = t.getContext('2d');
+    if (t.width !== lT || t.height !== hT) { t.width = lT; t.height = hT; t.style.width = w + 'px'; t.style.height = hh + 'px'; } else c.clearRect(0, 0, lT, hT);
     c.imageSmoothingQuality = 'high';
     c.drawImage(T.canvas, 0, 0, t.width, t.height);
     T.layers.forEach(function (l) { if (!l.visible) return; c.globalAlpha = l.alpha; c.drawImage(l.canvas, 0, 0, t.width, t.height); });
@@ -56132,6 +56968,8 @@ var TegakiStrings = {
   eraser: 'Gomme',
   bucket: 'Pot de peinture',
   tone: 'Trame',
+  wand: 'Baguette magique',
+  lasso: 'Lasso',
 
   gapless: 'Sans pause',
   play: 'Lecture',
@@ -56563,6 +57401,7 @@ class TegakiBrush extends TegakiTool {
   }
 
   writeImageData(x, y, w, h) {
+    if (Tegaki.ecoBorner) Tegaki.ecoBorner(x, y, w, h);
     Tegaki.activeLayer.ctx.putImageData(Tegaki.activeLayer.imageData, 0, 0, x, y, w, h);
   }
 
@@ -57058,6 +57897,8 @@ class TegakiBucket extends TegakiTool {
 
     this.fill(Tegaki.activeLayer.imageData, x, y, this.rgb, this.alpha);
 
+    if (Tegaki.ecoBorner) Tegaki.ecoBorner(0, 0, Tegaki.baseWidth, Tegaki.baseHeight);
+
     Tegaki.activeLayer.ctx.putImageData(Tegaki.activeLayer.imageData, 0, 0);
   }
 
@@ -57292,6 +58133,43 @@ class TegakiPipette extends TegakiTool {
   setSize() {}
 
   setAlpha() {}
+}
+
+class TegakiSelection extends TegakiTool {
+  constructor() {
+    super();
+    this.useSize = false;
+    this.useAlpha = false;
+    this.useFlow = false;
+    this.noCursor = true;
+    this.ecoSelection = true;
+  }
+
+  set() {
+    Tegaki.onToolChanged(this);
+  }
+
+  setSize() {}
+
+  setAlpha() {}
+}
+
+class TegakiWand extends TegakiSelection {
+  constructor() {
+    super();
+    this.id = 20;
+    this.name = 'wand';
+    this.keybind = 'w';
+  }
+}
+
+class TegakiLasso extends TegakiSelection {
+  constructor() {
+    super();
+    this.id = 21;
+    this.name = 'lasso';
+    this.keybind = 'l';
+  }
 }
 
 class TegakiBlur extends TegakiBrush {
@@ -58302,6 +59180,21 @@ TegakiHistoryActions.SetLayerName.prototype.redo = function() {
   this.exec(1);
 };
 
+function toucheDe(id, def) { try { const t = JSON.parse(document.documentElement.getAttribute('data-eco-touches') || '{}'); return typeof t[id] === 'string' ? t[id] : def; } catch (e) { return def; } }
+function combiDe(e) { const k = String(e.key || '').toLowerCase(); return (e.ctrlKey || e.metaKey ? 'ctrl+' : '') + (e.shiftKey && /^[a-z]$/.test(k) ? 'shift+' : '') + k; }
+function motsDe(c) { return c.replace(/^ctrl\+/, /Mac/i.test(navigator.platform || '') ? '⌘ + ' : 'Ctrl + ').replace('shift+', 'Maj + ').replace(/.$/, function (x) { return x.toUpperCase(); }); }
+var ECO_TAILLES = [['t.plus', 'f', 'setToolSizeUp'], ['t.moins', 'd', 'setToolSizeDown']];
+
+var ECO_ACTIONS_TG = [['t.zoomplus', 'v', 'ecoZoomPlus', '#tegaki-zoomin-btn', 'Zoom avant'], ['t.zoommoins', 'c', 'ecoZoomMoins', '#tegaki-zoomout-btn', 'Zoom arrière'], ['t.calque', 'n', 'addLayer', '#tegaki-layer-add', 'Nouveau calque']];
+function ecoTitrerOutils() {
+  if (!Tegaki.bg) return;
+  ECO_ACTIONS_TG.forEach(function (x) { var b = Tegaki.bg.querySelector(x[3]), c = motsDe(toucheDe(x[0], x[1])); if (b) b.title = x[4] + (c ? ' (' + c + ')' : ''); });
+  Tegaki.bg.querySelectorAll('#tegaki-tools-grid [data-tool]').forEach(function (b) { var n = b.getAttribute('data-tool'), o = Tegaki.tools[n], t = o && o.keybind ? motsDe(toucheDe('t.' + n, o.keybind)) : ''; if (o) b.title = TegakiStrings[n] + (t ? ' (' + t + ')' : ''); });
+  var taille = Tegaki.bg.querySelector('[data-eco-taille]');
+  if (taille) taille.title = ECO_TAILLES.map(function (x) { var c = toucheDe(x[0], x[1]); return c ? (x[0] === 't.plus' ? 'Plus gros : ' : 'Plus petit : ') + motsDe(c) : ''; }).filter(Boolean).join(', ');
+}
+document.addEventListener('eco-touches', ecoTitrerOutils);
+
 var TegakiKeybinds = {
   keyMap: {},
 
@@ -58336,7 +59229,7 @@ var TegakiKeybinds = {
 
     mods = [];
 
-    if (e.ctrlKey) {
+    if (e.ctrlKey || e.metaKey) {
       mods.push('ctrl');
     }
 
@@ -58352,7 +59245,13 @@ var TegakiKeybinds = {
 
     fn = TegakiKeybinds.keyMap[keys];
 
-    if (fn && !e.altKey && !e.metaKey) {
+    if (!e.ctrlKey && !e.metaKey) {
+      var combi = combiDe(e), outil = Object.keys(Tegaki.tools).filter(function (n) { return Tegaki.tools[n].keybind && toucheDe('t.' + n, Tegaki.tools[n].keybind) === combi; })[0];
+      var taille = ECO_TAILLES.concat(ECO_ACTIONS_TG).filter(function (x) { return toucheDe(x[0], x[1]) === combi; })[0];
+      fn = outil ? [Tegaki.tools[outil], 'set'] : taille ? [Tegaki, taille[2]] : null;
+    }
+
+    if (fn && !e.altKey) {
       e.preventDefault();
       e.stopPropagation();
       fn[0][fn[1]]();
@@ -58881,7 +59780,9 @@ var Tegaki = {
     TegakiTone,
     TegakiPipette,
     TegakiBlur,
-    TegakiEraser
+    TegakiEraser,
+    TegakiWand,
+    TegakiLasso
   ],
 
   tools: {},
@@ -59414,6 +60315,9 @@ var Tegaki = {
     TegakiUI.updateColorPalette();
   },
 
+  ecoZoomPlus: function() { $T.id('tegaki-zoomin-btn').click(); },
+  ecoZoomMoins: function() { $T.id('tegaki-zoomout-btn').click(); },
+
   setToolSizeUp: function() {
     Tegaki.setToolSize(Tegaki.tool.size + 1);
   },
@@ -59775,7 +60679,7 @@ var Tegaki = {
       return;
     }
 
-    if (e.ctrlKey) {
+    if (e.ctrlKey || e.metaKey) {
       Tegaki.toggleSelectedLayer(id);
     }
     else {
@@ -60225,6 +61129,12 @@ var Tegaki = {
 
     x = Tegaki.getPointerPos(e, 0);
     y = Tegaki.getPointerPos(e, 1);
+
+    if (e.button === 0 && Tegaki.tool.ecoSelection) {
+      e.preventDefault();
+      Tegaki.ecoSelection(e, x, y);
+      return;
+    }
 
     if (e.button === 2 || e.altKey) {
       e.preventDefault();
@@ -61224,7 +62134,8 @@ var TegakiUI = {
       lbl = TegakiStrings[name];
 
       if (Tegaki.tools[name].keybind) {
-        lbl += ' (' + Tegaki.tools[name].keybind.toUpperCase() + ')';
+        const t = motsDe(toucheDe('t.' + name, Tegaki.tools[name].keybind));
+        if (t) lbl += ' (' + t + ')';
       }
 
       el.setAttribute('title', lbl);
@@ -61314,7 +62225,8 @@ var TegakiUI = {
     row.id = 'tegaki-layers-ctrl';
 
     el = $T.el('span');
-    el.title = TegakiStrings.addLayer;
+    el.title = 'Nouveau calque' + (motsDe(toucheDe('t.calque', 'n')) ? ' (' + motsDe(toucheDe('t.calque', 'n')) + ')' : '');
+    el.id = 'tegaki-layer-add';
     el.className = 'tegaki-ui-btn tegaki-icon tegaki-plus';
     $T.on(el, 'click', Tegaki.onLayerAddClick);
     row.appendChild(el);
@@ -61366,7 +62278,8 @@ var TegakiUI = {
     el.min = 1;
     el.max = Tegaki.maxSize;
     el.type = 'range';
-    el.title = TegakiKeybinds.getCaption('toolSize');
+    el.title = 'Plus gros : ' + motsDe(toucheDe('t.plus', 'f')) + ', Plus petit : ' + motsDe(toucheDe('t.moins', 'd'));
+    el.setAttribute('data-eco-taille', '');
     $T.on(el, 'input', Tegaki.onToolSizeChange);
     row.appendChild(el);
 
@@ -61450,6 +62363,7 @@ var TegakiUI = {
     btn = $T.el('div');
     btn.className = 'tegaki-ui-btn tegaki-icon tegaki-plus';
     btn.id = 'tegaki-zoomin-btn';
+    btn.title = 'Zoom avant' + (motsDe(toucheDe('t.zoomplus', 'v')) ? ' (' + motsDe(toucheDe('t.zoomplus', 'v')) + ')' : '');
     btn.setAttribute('data-in', 1);
     $T.on(btn, 'click', Tegaki.onZoomChange);
     ctrl.appendChild(btn);
@@ -61457,6 +62371,7 @@ var TegakiUI = {
     btn = $T.el('div');
     btn.className = 'tegaki-ui-btn tegaki-icon tegaki-minus';
     btn.id = 'tegaki-zoomout-btn';
+    btn.title = 'Zoom arrière' + (motsDe(toucheDe('t.zoommoins', 'c')) ? ' (' + motsDe(toucheDe('t.zoommoins', 'c')) + ')' : '');
     btn.setAttribute('data-out', 1);
     $T.on(btn, 'click', Tegaki.onZoomChange);
     ctrl.appendChild(btn);
@@ -62593,15 +63508,19 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
 })();
   } });
 
-  ECO_MODULES.push({ id: "uploads", groupe: "outils", nom: "Uploads+", version: "1.187", desc: "Envoi sur Noelshack et autres hébergeurs, éditeur GIF.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "uploads", groupe: "outils", nom: "Uploads+", version: "1.189", desc: "Envoi sur Noelshack et autres hébergeurs, éditeur GIF.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("uploads");
+
+    function toucheDe(id, def) { try { const t = JSON.parse(document.documentElement.getAttribute('data-eco-touches') || '{}'); return typeof t[id] === 'string' ? t[id] : def; } catch (e) { return def; } }
+    function combiDe(e) { const k = String(e.key || '').toLowerCase(); return (e.ctrlKey || e.metaKey ? 'ctrl+' : '') + (e.shiftKey && /^[a-z]$/.test(k) ? 'shift+' : '') + k; }
+    function motsDe(c) { return c.replace(/^ctrl\+/, /Mac/i.test(navigator.platform || '') ? '⌘ + ' : 'Ctrl + ').replace('shift+', 'Maj + ').replace(/.$/, function (x) { return x.toUpperCase(); }); }
     const ecoDlg = function () { return typeof ecoDialogue === 'object' ? ecoDialogue : window.__ecoDialogue; };
 (function () {
   'use strict';
 
   const SEL_ZONES = 'textarea, input.input-mp, input.signature-input';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -67543,17 +68462,23 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         if (q) notes.push('tourné ' + q + '°');
         if (opts.flip || opts.flop) notes.push('miroir');
 
-        let e = opts.echelle > 0 && opts.echelle < 0.999 ? opts.echelle : 1;
+        if (!W || !H) return null;
+        let kx = opts.echelle > 0 ? opts.echelle : 1, ky = opts.echelleY > 0 ? opts.echelleY : kx;
+        if (q === 90 || q === 270) { const t = kx; kx = ky; ky = t; }
+        let Lv = Math.max(1, Math.round(W * kx)), Hv = Math.max(1, Math.round(H * ky)), e = 1;
+        const change = Lv !== W || Hv !== H;
 
-        if (noelshack && W && H && Math.min(W * e, H * e) < COTE_MIN) e = COTE_MIN / Math.min(W, H);
+        if (noelshack && Math.min(Lv, Hv) < COTE_MIN) e = COTE_MIN / Math.min(Lv, Hv);
 
-        const gif800 = format === 'gif' && noelshack && W && H && Math.max(W, H) * e > NOELSHACK_COTE_MAX;
-        if (gif800) e = NOELSHACK_COTE_MAX / Math.max(W, H);
-        if (e === 1 || !W || !H) return null;
-        const L2 = Math.max(1, Math.round(W * e)), H2 = Math.max(1, Math.round(H * e));
-        if (L2 === W && H2 === H) return null;
+        const gif800 = format === 'gif' && noelshack && Math.max(Lv, Hv) * e > NOELSHACK_COTE_MAX;
+        if (gif800) e = NOELSHACK_COTE_MAX / Math.max(Lv, Hv);
         const agrandi = e > 1;
-        return redim(L2, H2, agrandi ? 'agrandie à 128 px (Noelshack)' : gif800 ? 'GIF à 800 px au plus (Noelshack)' : 'taille ' + Math.round(e * 100) + ' %').then(function () { notes.push(agrandi ? 'agrandie à ' + L2 + '×' + H2 + ' (Noelshack : 128 px min)' : gif800 ? 'GIF à ' + L2 + '×' + H2 + ' (Noelshack : 800 px de côté max)' : 'taille ' + Math.round(e * 100) + ' %'); });
+        Lv = Math.max(1, Math.round(Lv * e)); Hv = Math.max(1, Math.round(Hv * e));
+        if (Lv === W && Hv === H) return null;
+        return redim(Lv, Hv, agrandi ? 'agrandie à 128 px (Noelshack)' : gif800 ? 'GIF à 800 px au plus (Noelshack)' : 'taille').then(function () {
+          if (change && !agrandi && !gif800) notes.push('taille ' + Lv + '×' + Hv);
+          else notes.push(agrandi ? 'agrandie à ' + Lv + '×' + Hv + ' (Noelshack : 128 px min)' : 'GIF à ' + Lv + '×' + Hv + ' (Noelshack : 800 px de côté max)');
+        });
       });
 
       ch = ch.then(function () {
@@ -67867,7 +68792,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       fond.setAttribute('data-up-gif-reglage', '');
 
       const stylePoignees = document.createElement('style');
-      stylePoignees.textContent = '[data-up-gif-reglage] [data-up-poignee]{opacity:.45;transition:opacity calc(.12s * var(--eco-kr,1))}' +
+      stylePoignees.textContent = '[data-up-gif-reglage] [data-up-poignee]:not([data-up-point]){opacity:.45;transition:opacity calc(.12s * var(--eco-kr,1))}' +
         '[data-up-gif-reglage] [data-up-poignee]:hover,[data-up-gif-reglage] [data-up-poignee]:active{opacity:1}';
       fond.appendChild(stylePoignees);
       const boite = el('div', 'width:min(540px,100%);max-height:100%;overflow:auto;box-sizing:border-box;padding:10px 12px 12px;border-radius:10px;background:#2A2C31;border:1px solid #444850;' +
@@ -68084,8 +69009,13 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
 
       const temps = el('div', 'font-variant-numeric:tabular-nums;opacity:.8;min-width:112px;cursor:text;border-bottom:1px dotted rgba(127,127,127,.6);');
       temps.title = 'Clic : taper la position (ex. 4,25 ou 0:04,25)\n← / → : image par image · Maj+← / → : 1 s';
-      const bDebut = bouton('⇤ Début ici', 'Le GIF commence à la tête de lecture (touche I)');
-      const bFin = bouton('Fin ici ⇥', 'Le GIF s\'arrête à la tête de lecture (touche O)');
+      const bDebut = bouton('⇤ Début ici', '');
+      const bFin = bouton('Fin ici ⇥', '');
+      const titrerExtrait = function () {
+        [[bDebut, 'Le GIF commence à la tête de lecture', 'e.debut', 'i'], [bFin, 'Le GIF s\'arrête à la tête de lecture', 'e.fin', 'o']].forEach(function (x) { const t = motsDe(toucheDe(x[2], x[3])); x[0].title = x[1] + (t ? ' (touche ' + t + ')' : ''); });
+      };
+      titrerExtrait();
+      document.addEventListener('eco-touches', titrerExtrait);
       const extrait = el('div', 'flex:1;min-width:150px;text-align:right;font-variant-numeric:tabular-nums;opacity:.8;cursor:text;');
       extrait.title = 'Clic : taper le début, la fin ou la durée';
 
@@ -68499,6 +69429,13 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       const auFocus = function () { try { boite.focus({ preventScroll: true }); } catch (e) {  } };
 
       let crop = { mode: 'libre', x: 0, y: 0, w: 0, h: 0 };
+
+      let ex = 1, ey = 1;
+      if (rep && modeImage && rep.echelle > 0) { ex = rep.echelle; ey = rep.echelleY > 0 ? rep.echelleY : ex; }
+      let tailleOuverte = false;
+      let vueP = 0, vueDx = 0, vueDy = 0;
+      function lv() { return l0 * ex; }
+      function hv() { return h0 * ey; }
       let traceBouge = false;
 
       function reprendreCrop() {
@@ -68591,7 +69528,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       function ratioCrop() {
         const r = RATIOS.find(function (x) { return x[0] === crop.mode; });
         const v = r ? r[2] : 0;
-        return v && (rot === 90 || rot === 270) ? 1 / v : v;
+        return (v && (rot === 90 || rot === 270) ? 1 / v : v) * ey / ex;
       }
 
       function cadreMax() {
@@ -68616,6 +69553,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       }
 
       const cropBox = el('div', 'position:absolute;display:none;z-index:2;cursor:move;outline:1px dashed rgba(255,255,255,.9);box-shadow:0 0 0 9999px rgba(0,0,0,.55);touch-action:none;');
+      cropBox.setAttribute('data-up-crop-cadre', '');
       const poigneesCrop = {};
       const CURSEURS = { nw: 'nwse', se: 'nwse', ne: 'nesw', sw: 'nesw', n: 'ns', s: 'ns', e: 'ew', w: 'ew' };
       ['nw', 'n', 'ne', 'e', 'se', 's', 'sw', 'w'].forEach(function (k) {
@@ -68648,7 +69586,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       const bAnnulerH = el('button', 'background:none;border:none;color:inherit;font:inherit;font-size:13px;width:24px;height:22px;padding:0;cursor:pointer;border-radius:11px;', '↶');
       const bRetablirH = el('button', 'background:none;border:none;color:inherit;font:inherit;font-size:13px;width:24px;height:22px;padding:0;cursor:pointer;border-radius:11px;', '↷');
       bAnnulerH.type = bRetablirH.type = 'button';
-      bAnnulerH.title = 'Annuler (Ctrl+Z) : recadrage, rotation, miroirs, taille';
+      bAnnulerH.title = 'Annuler (Ctrl+Z) : cadre, taille, rotation, calques, textes';
       bRetablirH.title = 'Rétablir (Ctrl+Y ou Ctrl+Maj+Z)';
       bAnnulerH.setAttribute('data-up-annuler', '');
       bRetablirH.setAttribute('data-up-retablir', '');
@@ -68663,11 +69601,12 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
 
       ['pointerdown', 'click', 'dblclick'].forEach(function (t) { coinVue.addEventListener(t, function (e) { e.stopPropagation(); }); });
       function vueTourne() { return rot === 90 || rot === 270; }
-      function tailleCadreVue() { const q = vueTourne(); return { w: vueCw || Math.round((q ? h0 : l0) * vueE), h: vueCh || Math.round((q ? l0 : h0) * vueE) }; }
+      function tailleCadreVue() { const q = vueTourne(); return { w: vueCw || Math.round((q ? hv() : lv()) * vueE), h: vueCh || Math.round((q ? lv() : hv()) * vueE) }; }
 
       function borneVue() {
+        if (tailleOuverte) return;
         const q = vueTourne(), C = tailleCadreVue();
-        const mx = Math.max(0, ((q ? h0 : l0) * vueE * vueZ - C.w) / 2), my = Math.max(0, ((q ? l0 : h0) * vueE * vueZ - C.h) / 2);
+        const mx = Math.max(0, ((q ? hv() : lv()) * vueE * vueZ - C.w) / 2), my = Math.max(0, ((q ? lv() : hv()) * vueE * vueZ - C.h) / 2);
         vueX = Math.max(-mx, Math.min(mx, vueX));
         vueY = Math.max(-my, Math.min(my, vueY));
       }
@@ -68680,13 +69619,13 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       function poserVue() {
         if (!vueE || !l0) return;
         const E = vueE * vueZ;
-        toile.style.width = video.style.width = Math.round(l0 * E) + 'px';
-        toile.style.height = video.style.height = Math.round(h0 * E) + 'px';
+        toile.style.width = video.style.width = Math.round(lv() * E) + 'px';
+        toile.style.height = video.style.height = Math.round(hv() * E) + 'px';
         borneVue();
         scene.style.transform = (vueX || vueY ? 'translate(' + vueX.toFixed(1) + 'px,' + vueY.toFixed(1) + 'px) ' : '') +
           'rotate(' + rot + 'deg) scale(' + (flop ? -1 : 1) + ',' + (flip ? -1 : 1) + ')';
         poserRedr(imgApercu); poserRedr(toileImgGif);
-        cadre.toggleAttribute('data-up-zoome', vueZ > 1.01);
+        cadre.toggleAttribute('data-up-zoome', vueZ > 1.01 && !tailleOuverte);
         majPastilleZoom();
       }
 
@@ -68698,23 +69637,33 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           return (50 + x / l0 * 100).toFixed(3) + '% ' + (50 + y / h0 * 100).toFixed(3) + '%';
         }).join(',');
       }
+      function etire(x, y) { return 'scale(' + x + ',' + y + ') rotate(' + redr + 'deg) scale(' + (1 / kRedr() / x).toFixed(5) + ',' + (1 / kRedr() / y).toFixed(5) + ')'; }
       function poserRedr(m) {
         if (!m) return;
         if (modeImage && redr && l0) {
           m.style.transformOrigin = '50% 50%';
-          m.style.transform = 'rotate(' + redr + 'deg) scale(' + (1 / kRedr()).toFixed(5) + ')';
+          m.style.transform = etire(ex, ey);
           m.style.clipPath = 'polygon(' + decoupeRedr(redr) + ')';
         } else if (m.style.transform) { m.style.transform = ''; m.style.clipPath = ''; }
       }
 
       function cibleVue() {
+        if (tailleOuverte && vueE && l0) {
+
+          const q = vueTourne(), C = tailleCadreVue(), c = cropActif() ? crop : { x: 0, y: 0, w: l0, h: h0 }, e = echelleEcran();
+          const ow = q ? c.h : c.w, oh = q ? c.w : c.h;
+          if (!gTaille || !vueP) vueP = Math.min(C.w * .78 / (ow * Math.max(1, e.x)), C.h * .78 / (oh * Math.max(1, e.y)), Math.max(2, 440 / oh));
+          const dx = (c.x + c.w / 2 - l0 / 2) * ex * (flop ? -1 : 1), dy = (c.y + c.h / 2 - h0 / 2) * ey * (flip ? -1 : 1);
+          const ra = rot * Math.PI / 180, co = Math.round(Math.cos(ra)), si = Math.round(Math.sin(ra));
+          return { z: vueP / vueE, x: -(dx * co - dy * si) * vueP + vueDx, y: -(dx * si + dy * co) * vueP + vueDy };
+        }
         if (!cropActif() || !vueE || !l0) return { z: 1, x: 0, y: 0 };
         const q = vueTourne(), C = tailleCadreVue();
-        const cw = (q ? crop.h : crop.w) * vueE, ch = (q ? crop.w : crop.h) * vueE;
+        const cw = (q ? crop.h * ey : crop.w * ex) * vueE, ch = (q ? crop.w * ex : crop.h * ey) * vueE;
         let z = Math.min(ZOOM_MAX, Math.max(1, Math.min(C.w * ZOOM_REMPLI / Math.max(1, cw), C.h * ZOOM_REMPLI / Math.max(1, ch))));
         if (z < 1.08) z = 1;
 
-        let dx = crop.x + crop.w / 2 - l0 / 2, dy = crop.y + crop.h / 2 - h0 / 2;
+        let dx = (crop.x + crop.w / 2 - l0 / 2) * ex, dy = (crop.y + crop.h / 2 - h0 / 2) * ey;
         if (flop) dx = -dx;
         if (flip) dy = -dy;
         const ra = rot * Math.PI / 180, co = Math.round(Math.cos(ra)), si = Math.round(Math.sin(ra));
@@ -68760,14 +69709,14 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       function majPastilleZoom() {
         const c = cropActif() && vueE ? cibleVue() : null;
         const zoome = vueZ > 1.01;
-        pastilleZoom.style.display = zoome || (c && c.z > 1.01) ? '' : 'none';
+        pastilleZoom.style.display = !tailleOuverte && (zoome || (c && c.z > 1.01)) ? '' : 'none';
         pastilleZoom.textContent = zoome ? '🔍 ×' + String(Math.round(vueZ * 10) / 10).replace('.', ',') : '🔍';
         pastilleZoom.title = zoome ? 'Voir l\'image entière (double-clic sur l\'aperçu)\nMolette : zoom' : 'Zoomer sur le cadre (double-clic sur l\'aperçu)\n' + (page ? 'Ctrl + molette : zoom' : 'Molette : zoom');
       }
       pastilleZoom.addEventListener('click', function () { basculerZoom(); auFocus(); });
 
       cadre.addEventListener('wheel', function (e) {
-        if (!vueE || !l0 || !total || !(modeImage || modeCrop() || vueZ > 1.01)) return;
+        if (!vueE || !l0 || !total || tailleOuverte || !(modeImage || modeCrop() || vueZ > 1.01)) return;
         if (e.target !== zoneCalques && zoneCalques.contains(e.target)) return;
         if (coinVue.contains(e.target)) return;
         if (page && !e.ctrlKey && !e.metaKey && vueZ <= 1.01) return;
@@ -68783,7 +69732,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         poserVue(); apresVue();
       }, { passive: false });
       cadre.addEventListener('dblclick', function (e) {
-        if (!vueE || !l0 || !(modeImage || modeCrop())) return;
+        if (!vueE || !l0 || tailleOuverte || !(modeImage || modeCrop())) return;
         if (e.target !== zoneCalques && zoneCalques.contains(e.target)) return;
         e.preventDefault();
         basculerZoom();
@@ -68794,7 +69743,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       cadre.addEventListener('pointerdown', function (e) {
         if (e.pointerType !== 'touch') return;
         doigtsVue.set(e.pointerId, { x: e.clientX, y: e.clientY });
-        if (doigtsVue.size === 2 && vueE && l0) {
+        if (doigtsVue.size === 2 && vueE && l0 && !tailleOuverte) {
           const p = Array.from(doigtsVue.values());
           pinceVue = { d: Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) || 1, z: vueZ, x: vueX, y: vueY, mx: (p[0].x + p[1].x) / 2, my: (p[0].y + p[1].y) / 2 };
           if (gCrop) { const av = gCrop.avant; gCrop = null; if (av) Object.assign(crop, av); placerCrop(); }
@@ -68869,13 +69818,15 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       }
 
       const histo = [];
-      let histoI = -1, histoMinuteur = 0;
-      function etatHisto() { return { crop: Object.assign({}, crop), rot: rot, flip: flip, flop: flop, ech: echelleIdx, redr: typeof redr === 'number' ? redr : 0 }; }
-      function cleHisto(s) { return [s.crop.mode, Math.round(s.crop.x), Math.round(s.crop.y), Math.round(s.crop.w), Math.round(s.crop.h), s.rot, s.flip, s.flop, s.ech, s.redr || 0].join('|'); }
-      function noterHisto() { clearTimeout(histoMinuteur); histoMinuteur = setTimeout(noterHistoMaintenant, 300); }
+      let histoI = -1, histoMinuteur = 0, histoAttend = false;
+      function etatHisto() { return { crop: Object.assign({}, crop), rot: rot, flip: flip, flop: flop, ex: ex, ey: ey, redr: typeof redr === 'number' ? redr : 0, couches: etatCouches() }; }
+      function cleHisto(s) { return [s.crop.mode, Math.round(s.crop.x), Math.round(s.crop.y), Math.round(s.crop.w), Math.round(s.crop.h), s.rot, s.flip, s.flop, s.ex.toFixed(4), s.ey.toFixed(4), s.redr || 0, cleCouches2(s.couches)].join('|'); }
+      function noterHisto(ms) { clearTimeout(histoMinuteur); histoAttend = true; histoMinuteur = setTimeout(noterHistoMaintenant, ms || 300); }
+      function corrigerHisto() { if (!histoAttend && histoI >= 0) histo[histoI] = etatHisto(); }
       function noterHistoMaintenant() {
         clearTimeout(histoMinuteur);
-        if (fini || !l0 || !total || gCrop) return;
+        if (fini || !l0 || !total || gCrop || gTaille || gesteCouche) return;
+        histoAttend = false;
         const s = etatHisto();
         if (histoI >= 0 && cleHisto(histo[histoI]) === cleHisto(s)) return;
         histo.length = histoI + 1;
@@ -68893,7 +69844,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         });
       }
       function allerHisto(sens) {
-        if (gCrop) return;
+        if (gCrop || gTaille || gesteCouche) return;
         noterHistoMaintenant();
         const j = histoI + sens;
         if (j < 0 || j >= histo.length) return;
@@ -68903,7 +69854,8 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         rot = s.rot; flip = s.flip; flop = s.flop;
         if (modeImage && (s.redr || 0) !== redr) { redr = s.redr || 0; cRedr.input.value = Math.round(redr * 10); cRedr.maj(false); majRegle(); }
         texteBandes = '';
-        if (modeImage && s.ech !== echelleIdx) { cEchelle.input.value = s.ech; cEchelle.maj(false); }
+        if (modeImage) { ex = s.ex; ey = s.ey; poserVue(); }
+        remettreCouches(s.couches);
         peindreRetouches();
         if (total) rafraichir();
         viserCadre(true);
@@ -68938,8 +69890,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         if (rot === 90) { const t = x; x = y; y = -t; } else if (rot === 180) { x = -x; y = -y; } else if (rot === 270) { const t = x; x = -y; y = t; }
         if (flop) x = -x;
         if (flip) y = -y;
-        const k = l0 / Math.max(1, toile.offsetWidth);
-        return { x: x * k, y: y * k };
+        return { x: x * l0 / Math.max(1, toile.offsetWidth), y: y * h0 / Math.max(1, toile.offsetHeight) };
       }
 
       function pointSource(cx, cy) {
@@ -69009,7 +69960,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       });
 
       cadre.addEventListener('pointerdown', function (e) {
-        if (!modeCrop() || !total || !l0 || e.button > 0 || gCrop || pinceVue) return;
+        if (!modeCrop() || tailleOuverte || !total || !l0 || e.button > 0 || gCrop || pinceVue) return;
         e.preventDefault();
         const p = pointSource(e.clientX, e.clientY);
         gCrop = { trace: true, ax: p.x, ay: p.y, x: e.clientX, y: e.clientY, bouge: false, avant: Object.assign({}, crop) };
@@ -69127,6 +70078,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
 
         mirH: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3v18" stroke-dasharray="2 2.5"/><path d="M9 7L3 17h6z"/><path d="M15 7l6 10h-6z" fill="currentColor"/></svg>',
         mirV: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 12h18" stroke-dasharray="2 2.5"/><path d="M7 9L17 3v6z"/><path d="M7 15l10 6v-6z" fill="currentColor"/></svg>',
+        taille: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg>',
         redr: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 19h18"/><path d="M5 19l12-9"/><path d="M12 19a7 7 0 0 0-2.2-5.1"/></svg>'
       };
       const outils = [];
@@ -69157,11 +70109,207 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         outilOuvert = id;
         outils.forEach(function (o) { o.enveloppe.style.display = o.id === id ? '' : 'none'; });
         tiroir.style.display = id ? '' : 'none';
+        try { ouvrirTaille(id === 'taille'); } catch (e) {  }
         majBarreOutils();
         try { if (boite.hasAttribute('data-up-plein') && total) rafraichir(); } catch (e) {  }
         montrerHud();
       }
       outilBarre('crop', 'Cadrer', ICO_OUTIL.crop, ligneCrop, 'Recadrer : formats, ⌖ Sujet / Auto');
+
+      const TAILLE_MIN = 0.1, TAILLE_MAX = 2, TAILLE_COTE = 4000;
+      const POINTS_TAILLE = { nw: [-1, -1], n: [0, -1], ne: [1, -1], e: [1, 0], se: [1, 1], s: [0, 1], sw: [-1, 1], w: [-1, 0] };
+      const styleTaille = document.createElement('style');
+      styleTaille.textContent = '[data-up-taille-cadre]{position:absolute;z-index:5;pointer-events:none;outline:1px solid rgba(255,255,255,.85);box-shadow:0 0 0 1px rgba(0,0,0,.6)}' +
+        '[data-up-taille-origine]{position:absolute;z-index:4;pointer-events:none;border:1px dashed rgba(255,255,255,.6);box-sizing:border-box;opacity:0;transition:opacity calc(.18s * var(--eco-kr,1)) ease}' +
+        '[data-up-taille-origine][data-vu]{opacity:1}' +
+        '[data-up-point]{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;pointer-events:auto;touch-action:none;animation:upPoint calc(.2s * var(--eco-kr,1)) cubic-bezier(.3,1.5,.6,1) backwards}' +
+        '[data-up-point]::before{content:"";position:absolute;inset:5.5px;border-radius:50%;background:#fff;border:1.5px solid #17171c;box-sizing:border-box;box-shadow:0 0 0 1px rgba(255,255,255,.55);transition:transform calc(.12s * var(--eco-kr,1)) ease}' +
+        '[data-up-point]:hover::before,[data-up-point][data-tenu]::before{background:' + OR + ';border-color:#fff;box-shadow:0 0 0 1px #17171c;transform:scale(1.2)}' +
+        '@media (pointer:coarse){[data-up-point]{width:36px;height:36px;margin:-18px 0 0 -18px}[data-up-point]::before{inset:10px}}' +
+        '[data-court-l] :is([data-up-point=n],[data-up-point=s]),[data-court-h] :is([data-up-point=e],[data-up-point=w]){display:none}' +
+        '[data-up-point][data-up-poignee]{opacity:1}[data-petit]>[data-up-point]{transform:translate(calc(var(--px) * 9px),calc(var(--py) * 9px))}' +
+        '[data-up-taille-px]{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);z-index:6;padding:2px 9px;border-radius:10px;background:rgba(24,25,28,.86);color:#E8E8E8;font-size:11px;line-height:17px;white-space:nowrap;font-variant-numeric:tabular-nums;pointer-events:none;opacity:0;transition:opacity calc(.15s * var(--eco-kr,1)) ease}' +
+        '[data-up-taille-px][data-vu]{opacity:1}' +
+        '[data-up-mode-taille] [data-up-crop-cadre]{pointer-events:none!important;outline:none!important;box-shadow:0 0 0 9999px #1B1C1F!important}' +
+        '[data-up-mode-taille] [data-up-crop-cadre]>*{display:none!important}' +
+        '[data-up-cadenas] svg{display:block;transition:transform calc(.18s * var(--eco-kr,1)) cubic-bezier(.3,1.5,.6,1)}[data-up-cadenas][aria-pressed=true] svg{transform:scale(1.12)}' +
+        '@media (max-width:480px){[data-up-gif-reglage] [data-up-dock]{gap:0!important;flex-wrap:nowrap!important}[data-up-gif-reglage] [data-up-dock]>button{min-width:0!important;flex:1 1 auto;padding-left:3px!important;padding-right:3px!important}}' +
+        '@keyframes upPoint{from{opacity:0;scale:.3}}' +
+        '@media (prefers-reduced-motion:reduce){[data-up-point]{animation:none}}';
+      fond.appendChild(styleTaille);
+      const cadreTaille = el('div', 'display:none;'), origineTaille = el('div', 'display:none;'), pxTaille = el('div', '');
+      cadreTaille.setAttribute('data-up-taille-cadre', '');
+      origineTaille.setAttribute('data-up-taille-origine', '');
+      pxTaille.setAttribute('data-up-taille-px', '');
+      Object.keys(POINTS_TAILLE).forEach(function (k) {
+        const p = el('div', 'left:' + (POINTS_TAILLE[k][0] + 1) * 50 + '%;top:' + (POINTS_TAILLE[k][1] + 1) * 50 + '%;cursor:' + CURSEURS[k] + '-resize;');
+        p.setAttribute('data-up-point', k);
+        cadreTaille.appendChild(p);
+      });
+      [origineTaille, cadreTaille, pxTaille].forEach(function (x) { cadre.appendChild(x); });
+      let cadenas = !!reglages.tailleCadenas;
+      const ligneTaille = el('div', 'display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;');
+      ligneTaille.appendChild(el('span', ''));
+      const champTaille = function (nom) {
+        const c = el('input', 'width:58px;height:26px;box-sizing:border-box;font:inherit;font-size:12px;text-align:center;color:inherit;background:rgba(0,0,0,.25);border:1px solid #5A5F66;border-radius:6px;padding:0 4px;outline:none;font-variant-numeric:tabular-nums;');
+        c.type = 'text'; c.inputMode = 'numeric'; c.maxLength = 5; c.autocomplete = 'off'; c.spellcheck = false;
+        c.title = nom + ' en pixels · ↑ ↓ : 1 px (Maj : 10)';
+        c.setAttribute('aria-label', nom + ' en pixels');
+        c.setAttribute('data-up-taille-champ', nom === 'Largeur' ? 'l' : 'h');
+        const poser = function (v) {
+          c._ecrit = c.value;
+          if (!(v > 0) || !total) { majTaille(); return; }
+          const sr = sortieRetouchee(), larg = c === champL, e = echelleEcran();
+          const k = v / (larg ? sr.l : sr.h);
+          if (cadenas) { const r = k / (larg ? e.x : e.y); poserTaille(e.x * r, e.y * r, true); } else poserTaille(larg ? k : e.x, larg ? e.y : k);
+          finTaille();
+        };
+        c.addEventListener('focus', function () { c.style.borderColor = OR; c.select(); });
+        c.addEventListener('blur', function () { c.style.borderColor = '#5A5F66'; if (c.value !== c._ecrit) poser(parseInt(c.value, 10)); });
+        c.addEventListener('keydown', function (e) {
+          if (e.ctrlKey || e.metaKey || e.altKey) return;
+          if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); poser(parseInt(c.value, 10)); c.select(); }
+          else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); c.value = c._ecrit; auFocus(); }
+          else if (e.key === 'ArrowUp' || e.key === 'ArrowDown') { e.preventDefault(); e.stopPropagation(); poser((parseInt(c.value, 10) || 0) + (e.key === 'ArrowUp' ? 1 : -1) * (e.shiftKey ? 10 : 1)); }
+        });
+        return c;
+      };
+      const champL = champTaille('Largeur'), champH = champTaille('Hauteur');
+      const bCadenas = bouton('', '', 'padding:4px 7px;');
+      bCadenas.setAttribute('data-up-cadenas', '');
+      const peindreCadenas = function () {
+        bCadenas.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2" fill="' + (cadenas ? 'currentColor' : 'none') + '"/><path d="M8 11V7.5a4 4 0 0 1 ' + (cadenas ? '8 0V11' : '7.6-1.7') + '"/></svg>';
+        bCadenas.title = cadenas ? 'Proportions gardées · clic : largeur et hauteur libres' : 'Largeur et hauteur libres · clic : garder les proportions';
+        bCadenas.setAttribute('aria-label', 'Garder les proportions');
+        bCadenas.setAttribute('aria-pressed', String(cadenas));
+        peindreChoix(bCadenas, cadenas);
+      };
+      bCadenas.addEventListener('click', function () { cadenas = !cadenas; reglages.tailleCadenas = cadenas; enregistrerReglages(); peindreCadenas(); auFocus(); });
+      const bTailleRaz = bouton('Taille d\'origine', 'Revenir à la taille et à la forme d\'origine');
+      bTailleRaz.setAttribute('data-up-taille-raz', '');
+      bTailleRaz.addEventListener('click', function () { poserTaille(1, 1); finTaille(); auFocus(); });
+      const infoTaille = el('span', 'font-size:10.5px;opacity:.65;font-variant-numeric:tabular-nums;');
+      infoTaille.setAttribute('data-up-taille-info', '');
+      [champL, el('span', 'opacity:.6;', '×'), champH, bCadenas, bTailleRaz, infoTaille].forEach(function (x) { ligneTaille.appendChild(x); });
+
+      function echelleEcran() { const q = rot === 90 || rot === 270; return { x: q ? ey : ex, y: q ? ex : ey }; }
+      function borneTaille(k, cote) { return Math.max(Math.min(1, Math.max(TAILLE_MIN, 8 / cote)), Math.min(Math.max(1, Math.min(TAILLE_MAX, TAILLE_COTE / cote)), k)); }
+
+      function poserTaille(kx, ky, prop) {
+        const sr = sortieRetouchee(), av = echelleEcran();
+        if (prop) {
+          let r = kx / av.x;
+          r *= borneTaille(av.x * r, sr.l) / (av.x * r); r *= borneTaille(av.y * r, sr.h) / (av.y * r);
+          if (Math.abs(borneTaille(av.x * r, sr.l) / (av.x * r) - 1) > 1e-6) return;
+          kx = av.x * r; ky = av.y * r;
+        } else { kx = borneTaille(kx, sr.l); ky = borneTaille(ky, sr.h); }
+        const rx = kx / av.x, ry = ky / av.y, g = Math.sqrt(rx * ry);
+        if (Math.abs(rx - 1) < 1e-9 && Math.abs(ry - 1) < 1e-9) return;
+        const q = rot === 90 || rot === 270, A = q ? hv() / lv() : lv() / hv(), z = zoneCalquesRect();
+        calques.forEach(function (c) {
+          const h = c.w * A / c.ar;
+          c.x -= c.w * (g / rx - 1) / 2; c.y -= h * (g / ry - 1) / 2; c.w *= g / rx;
+        });
+        textes.forEach(function (t) {
+          t.x -= t.el.offsetWidth / (z.w || 1) * (g / rx - 1) / 2; t.y -= t.el.offsetHeight / (z.h || 1) * (g / ry - 1) / 2; t.taille *= g / ry;
+        });
+        if (ratioCrop() && Math.abs(rx / ry - 1) > 0.002) crop.mode = 'libre';
+        ex = q ? ky : kx; ey = q ? kx : ky;
+        poserVue(); apresVue(); majTaille();
+      }
+      function finTaille() { peindreRetouches(); if (total) rafraichir(); viserCadre(true); }
+      function majTaille() {
+        if (!modeImage || !l0) return;
+        const sr = sortieRetouchee(), e = echelleEcran(), ts = tailleImageSortie();
+        const L = Math.max(1, Math.round(sr.l * e.x)), H = Math.max(1, Math.round(sr.h * e.y));
+        [[champL, L], [champH, H]].forEach(function (x) { if (document.activeElement !== x[0] || x[0].value === x[0]._ecrit) x[0].value = String(x[1]); x[0]._ecrit = String(x[1]); });
+        const t = texteTaille();
+        infoTaille.textContent = (t || 'taille d\'origine') + (ts.agrandie ? ' · Noelshack : 128 px au moins' : ts.reduite ? ' · GIF Noelshack : 800 px au plus' : '');
+        bTailleRaz.style.display = t ? '' : 'none';
+        pxTaille.textContent = L + ' × ' + H + (t ? ' · ' + t : '');
+        majBarreOutils();
+      }
+      function texteTaille() {
+        const e = echelleEcran();
+        if (Math.abs(ex - 1) < 1e-6 && Math.abs(ey - 1) < 1e-6) return '';
+        const a = Math.round(e.x * 100), b = Math.round(e.y * 100);
+        return a === b ? a + ' %' : a + ' % × ' + b + ' %';
+      }
+      function placerTaille() {
+        cadreTaille.style.display = origineTaille.style.display = tailleOuverte && l0 ? '' : 'none';
+        if (!tailleOuverte || !l0) return;
+        const z = zoneCalquesRect(), R = regionGif(), w = R.w * z.w, h = R.h * z.h, s = cadreTaille.style;
+        s.left = z.l + R.x * z.w + 'px'; s.top = z.t + R.y * z.h + 'px'; s.width = w + 'px'; s.height = h + 'px';
+        cadreTaille.toggleAttribute('data-court-l', w < 60);
+        cadreTaille.toggleAttribute('data-court-h', h < 60);
+
+        const e = echelleEcran(), C = tailleCadreVue(), o = origineTaille.style, ow = w / e.x, oh = h / e.y;
+        o.left = (C.w - ow) / 2 + 'px'; o.top = (C.h - oh) / 2 + 'px'; o.width = ow + 'px'; o.height = oh + 'px';
+        origineTaille.toggleAttribute('data-vu', !!texteTaille());
+      }
+
+      function ouvrirTaille(oui) {
+        if (oui === tailleOuverte || !modeImage) return;
+        gTaille = null;
+        tailleOuverte = oui;
+        vueDx = vueDy = 0;
+        cadre.toggleAttribute('data-up-mode-taille', oui);
+        pxTaille.removeAttribute('data-vu');
+        if (!total || fini) return;
+        const p = vueE * vueZ, x = vueX, y = vueY;
+        rafraichir();
+        if (vueE) { vueZ = p / vueE; vueX = x; vueY = y; }
+        cadre.style.cursor = oui ? 'default' : modeCrop() ? 'crosshair' : 'default';
+        viserCadre(true); placerTaille(); majTaille();
+      }
+      let gTaille = null;
+      cadreTaille.addEventListener('pointerdown', function (e) {
+        const k = e.target.getAttribute('data-up-point');
+        if (!k || e.button > 0 || gTaille) return;
+        e.preventDefault(); e.stopPropagation();
+        if (vueAnim) allerVue(cibleVue(), false);
+        const ec = echelleEcran(), z = zoneCalquesRect(), R = regionGif();
+        gTaille = { id: e.pointerId, p: e.target, f: POINTS_TAILLE[k], x: e.clientX, y: e.clientY, w: R.w * z.w, h: R.h * z.h, kx: ec.x, ky: ec.y };
+        e.target.setAttribute('data-tenu', '');
+        pxTaille.setAttribute('data-vu', '');
+        try { e.target.setPointerCapture(e.pointerId); } catch (x) {  }
+      });
+      cadreTaille.addEventListener('pointermove', function (e) {
+        const g = gTaille;
+        if (!g || e.pointerId !== g.id) return;
+        const sx = g.f[0], sy = g.f[1], centre = e.ctrlKey || e.metaKey, n = centre ? 2 : 1;
+        let rx = Math.max(0.01, 1 + (e.clientX - g.x) * sx * n / g.w), ry = Math.max(0.01, 1 + (e.clientY - g.y) * sy * n / g.h);
+        const droit = e.shiftKey || cadenas;
+        if (droit) rx = ry = !sx ? ry : !sy ? rx : Math.max(rx, ry);
+        let kx = g.kx * rx, ky = g.ky * ry;
+
+        const pres = function (k, k0, c) { return Math.abs(k - 1) * c / k0 < 5; };
+        if (droit) { if (pres(kx, g.kx, g.w)) { ky /= kx; kx = 1; } } else { if (sx && pres(kx, g.kx, g.w)) kx = 1; if (sy && pres(ky, g.ky, g.h)) ky = 1; }
+        if (droit) {
+          const c = echelleEcran();
+          if (Math.abs(c.x / c.y / (g.kx / g.ky) - 1) > 1e-6) poserTaille(g.kx, g.ky);
+          poserTaille(kx, ky, true);
+        } else poserTaille(kx, ky);
+        const c = echelleEcran();
+        vueDx = centre ? 0 : sx * (g.w * c.x / g.kx - g.w) / 2;
+        vueDy = centre ? 0 : sy * (g.h * c.y / g.ky - g.h) / 2;
+        const v = cibleVue();
+        vueX = v.x; vueY = v.y;
+        poserVue(); apresVue();
+      });
+      const lacherTaille = function (e) {
+        if (!gTaille || e.pointerId !== gTaille.id) return;
+        gTaille.p.removeAttribute('data-tenu');
+        gTaille = null;
+        vueP = 0; vueDx = vueDy = 0;
+        pxTaille.removeAttribute('data-vu');
+        finTaille();
+      };
+      cadreTaille.addEventListener('pointerup', lacherTaille);
+      cadreTaille.addEventListener('pointercancel', lacherTaille);
+      cadreTaille.addEventListener('click', function (e) { e.stopPropagation(); });
+      peindreCadenas();
+      if (modeImage) outilBarre('taille', 'Taille', ICO_OUTIL.taille, ligneTaille, 'Taille et forme : tire les points autour de l\'image (Maj : proportions, Ctrl : depuis le centre)');
 
       const actionsBarre = [];
       function actionBarre(id, nom, icone, titre, faire, actif) {
@@ -69322,7 +70470,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           const vu = o.id === 'fond' ? fondPossible() : o.id !== 'lect' || lectVue();
           o.b.style.display = vu ? 'grid' : 'none';
           if (!vu && outilOuvert === o.id) { outilOuvert = ''; o.enveloppe.style.display = 'none'; tiroir.style.display = 'none'; }
-          const change = o.id === 'fond' ? !!detoure : o.id === 'crop' ? cropActif() : o.id === 'redr' ? !!redr : lecture !== 'normale' || !!tours;
+          const change = o.id === 'fond' ? !!detoure : o.id === 'crop' ? cropActif() : o.id === 'redr' ? !!redr : o.id === 'taille' ? !!texteTaille() : lecture !== 'normale' || !!tours;
           o.lb.style.color = change ? OR : '';
           o.b.style.background = outilOuvert === o.id ? 'rgba(255,255,255,.14)' : 'transparent';
         });
@@ -69368,22 +70516,6 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       majBarreOutils();
       montrerHud(3000);
 
-      let echelleIdx = 100;
-      if (rep && modeImage && rep.echelle > 0 && rep.echelle <= 1) echelleIdx = Math.max(10, Math.min(100, Math.round(rep.echelle * 100)));
-      function echelleImage() { return Math.max(0.1, Math.min(1, echelleIdx / 100)); }
-      function texteEchelle(i) {
-        let d = '';
-        try { const sr = sortieRetouchee(); if (sr.l && sr.h) d = ' · ' + Math.max(1, Math.round(sr.l * i / 100)) + '×' + Math.max(1, Math.round(sr.h * i / 100)); } catch (e) { d = ''; }
-        return i + ' %' + d;
-      }
-      const cEchelle = curseur('Taille', 10, 100, echelleIdx, 100, texteEchelle,
-        function (i) { echelleIdx = i; if (total) rafraichir(); noterHisto(); });
-      cEchelle.input.title = 'Taille de l\'image envoyée (redimensionnée par ezgif) · double-clic : 100 %';
-
-      function majTexteEchelle() {
-        const v = cEchelle.input.parentNode.children[2];
-        if (v) v.textContent = texteEchelle(echelleIdx) + (echelleIdx === 100 ? ' (défaut)' : '');
-      }
       let qualiteJpg = Math.max(40, Math.min(100, Math.round((reglages.imageQualite || 100) / 5) * 5));
       if (rep && rep.format === 'jpg' && rep.qualite >= 40 && rep.qualite <= 100) qualiteJpg = Math.round(rep.qualite / 5) * 5;
       const cQualite = curseur('Qualité', 8, 20, qualiteJpg / 5, 20,
@@ -69865,10 +70997,12 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           if (c.angle) c.el.style.clipPath = ''; else rogner(c.el, e, R, z, sel);
           c.el.style.outline = sel ? '1px dashed #fff' : 'none';
           c.el.style.boxShadow = sel ? '0 0 0 1px rgba(0,0,0,.6)' : 'none';
+          if (sel) courtCouche(c.el);
           c.poignees.forEach(function (p) { p.style.display = sel ? '' : 'none'; });
         });
         try { placerTextes(); } catch (e) {  }
         placerPanneau();
+        try { placerTaille(); } catch (e) {  }
       }
 
       function majCalquesTemps(t) {
@@ -69878,12 +71012,126 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           c.el.style.pointerEvents = dedans || c === calqueSel ? 'auto' : 'none';
         });
       }
-      function choisirCalque(c) { calqueSel = c; if (c && texteSel) { texteSel = null; try { placerTextes(); peindreTextes(); } catch (e) {  } } placerCalques(); peindreCalques(); }
-      function calqueModifie() { placerCalques(); peindreCalques(); if (total) rafraichir(); }
+
+      const PROPS_CALQUE = ['nom', 'nomFichier', 'blob', 'url', 'r', 'ar', 'x', 'y', 'w', 't1', 't2', 'vu', 'rot', 'flip', 'flop', 'angle', 'lecture', 'z', 'cle', 'fond0', 'fondQ'];
+      const PROPS_TEXTE = ['texte', 'police', 'taille', 'couleur', 'contour', 'couleurContour', 'op', 'align', 'sens', 'espace', 'angle', 'x', 'y', 't1', 't2', 'vu', 'z'];
+      const urlsCouches = new Set();
+      let gesteCouche = false, flechesCouche = false;
+      function etatCouches() {
+        const lire = function (L, props) { return L.map(function (c) { const p = {}; props.forEach(function (n) { p[n] = c[n]; }); return { c: c, p: p }; }); };
+        try { return { i: lire(calques, PROPS_CALQUE), t: lire(textes, PROPS_TEXTE) }; } catch (e) { return { i: [], t: [] }; }
+      }
+      function cleCouches2(s) {
+        return s.i.concat(s.t).map(function (o) {
+          return o.c.id + ':' + Object.keys(o.p).map(function (n) { const v = o.p[n]; return n === 'blob' || n === 'fond0' ? '' : typeof v === 'number' ? Math.round(v * 1e5) / 1e5 : v == null ? '' : v; }).join('~');
+        }).join('|') + '/' + s.i.length;
+      }
+      function remettreCouches(s) {
+        const remettre = function (L, etat, creer) {
+          const gardees = etat.map(function (o) { return o.c; });
+          L.forEach(function (c) { if (gardees.indexOf(c) < 0) c.el.remove(); });
+          L.length = 0;
+          etat.forEach(function (o) {
+            const c = o.c, url0 = c.url, lect0 = c.lecture;
+            Object.assign(c, o.p);
+            L.push(c);
+            if (!c.el.isConnected) zoneCalques.appendChild(c.el);
+            if (creer && (c.url !== url0 || c.lecture !== lect0)) { c.img.src = c.url; apercuLecture(c); }
+          });
+        };
+        remettre(calques, s.i, true);
+        remettre(textes, s.t, false);
+        if (calqueSel && calques.indexOf(calqueSel) < 0) calqueSel = null;
+        if (texteSel && textes.indexOf(texteSel) < 0) texteSel = null;
+        placerCalques(); peindreCalques(); peindreTextes(); demanderRendus();
+      }
+      function coucheChoisie() { try { return calqueSel || texteSel; } catch (e) { return null; } }
+      function estTexteCouche(x) { return textes.indexOf(x) >= 0; }
+      function coucheModifiee(x) { if (estTexteCouche(x)) texteModifie(); else { calqueModifie(); try { peindreTextes(); } catch (e) {  } } }
+      function retirerCouche(x) {
+        const tx = estTexteCouche(x), L = tx ? textes : calques, i = L.indexOf(x);
+        if (i < 0) return;
+        L.splice(i, 1);
+        x.el.remove();
+        if (calqueSel === x) calqueSel = null;
+        if (texteSel === x) texteSel = null;
+        if (tx) texteModifie(); else calqueModifie();
+      }
+
+      function dupliquerCouche(x) {
+        const tx = estTexteCouche(x), z = zoneCalquesRect(), c = {};
+        (tx ? PROPS_TEXTE : PROPS_CALQUE).forEach(function (n) { c[n] = x[n]; });
+        c.id = tx ? ++idTexte : ++idCalque;
+        if (!tx) c.anime = x.anime;
+        c.x += 14 / (z.w || 1); c.y += 14 / (z.h || 1);
+        c.z = x.z + 0.5;
+        (tx ? textes : calques).push(c);
+        couchesTriees().forEach(function (y, i) { y.z = i + 1; ordreCouches = Math.max(ordreCouches, i + 1); });
+        if (tx) { creerElTexte(c); choisirTexte(c); } else { creerElCalque(c); if (c.lecture !== 'normale') apercuLecture(c); choisirCalque(c); }
+        coucheModifiee(c);
+        try { (tx ? majTextesTemps : majCalquesTemps)(video.currentTime); } catch (e) {  }
+        c.el.animate && dureeZoom() && c.el.animate([{ opacity: 0, scale: .9 }, { opacity: 1, scale: 1 }], { duration: dureeZoom() * .6, easing: 'ease-out' });
+      }
+
+      let minuteurFleche = null;
+      function pousserCouche(x, dx, dy) {
+        const R = regionGif(), z = zoneCalquesRect();
+        const e = estTexteCouche(x) ? effectifTexte(x, z, R) : effectif(x, z, R);
+        x.x = borne(e.x + dx * R.w / Math.max(1, (plan && plan.L) || 480), e.w, R.x, R.w);
+        x.y = borne(e.y + dy * R.h / Math.max(1, (plan && plan.H) || 480), e.h, R.y, R.h);
+        placerCalques();
+        clearTimeout(minuteurFleche);
+        minuteurFleche = setTimeout(function () { if (!fini) coucheModifiee(x); }, 400);
+      }
+      function toucheCouche(e) {
+        const x = coucheChoisie(), t = e.target;
+        if (!x || !calquesPossibles() || e.altKey || (t && (t.isContentEditable || (t.closest && t.closest('input, select, textarea'))))) return null;
+        if (e.ctrlKey || e.metaKey) return e.key.toLowerCase() === 'd' && !e.shiftKey ? function () { if (!e.repeat) dupliquerCouche(x); } : null;
+        if (e.key === 'Delete' || e.key === 'Backspace') return function () { if (!e.repeat) retirerCouche(x); };
+        const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key], n = e.shiftKey ? 10 : 1;
+        return d && flechesCouche && x.vu ? function () { pousserCouche(x, d[0] * n, d[1] * n); } : null;
+      }
+
+      const reperes = ['x', 'y'].map(function (a) {
+        const r = el('div', 'position:absolute;z-index:5;pointer-events:none;opacity:0;background:' + OR + ';box-shadow:0 0 0 .5px rgba(0,0,0,.6);transition:opacity calc(.12s * var(--eco-kr,1)) ease;' + (a === 'x' ? 'width:1.5px;margin-left:-.75px;' : 'height:1.5px;margin-top:-.75px;'));
+        r.setAttribute('data-up-repere', a);
+        cadre.appendChild(r);
+        return r;
+      });
+      function cacherReperes() { reperes.forEach(function (r) { r.style.opacity = '0'; }); }
+      function aimanter(x, y, w, h, R, sans) {
+        const z = zoneCalquesRect();
+        const un = function (v, t, r0, rt, px) {
+          let m = null;
+          if (!sans) [[r0 + rt / 2 - t / 2, r0 + rt / 2], [r0, r0], [r0 + rt - t, r0 + rt]].forEach(function (c) { const d = Math.abs(c[0] - v) * px; if (d < 6 && (!m || d < m[2])) m = [c[0], c[1], d]; });
+          return m;
+        };
+        const ax = un(x, w, R.x, R.w, z.w), ay = un(y, h, R.y, R.h, z.h);
+        const sx = reperes[0].style, sy = reperes[1].style;
+        sx.opacity = ax ? '1' : '0'; sy.opacity = ay ? '1' : '0';
+        if (ax) { sx.left = z.l + ax[1] * z.w + 'px'; sx.top = z.t + R.y * z.h + 'px'; sx.height = R.h * z.h + 'px'; }
+        if (ay) { sy.top = z.t + ay[1] * z.h + 'px'; sy.left = z.l + R.x * z.w + 'px'; sy.width = R.w * z.w + 'px'; }
+        return { x: ax ? ax[0] : x, y: ay ? ay[0] : y };
+      }
+
+      function pointCouche(k) {
+        const f = POINTS_TAILLE[k], p = el('div', 'left:' + (f[0] + 1) * 50 + '%;top:' + (f[1] + 1) * 50 + '%;cursor:' + CURSEURS[k] + '-resize;--px:' + f[0] + ';--py:' + f[1] + ';');
+        p.setAttribute('data-up-point', k);
+        p.dataset.upPoignee = '';
+        return p;
+      }
+      function courtCouche(d) {
+        const w = d.offsetWidth, h = d.offsetHeight;
+        d.toggleAttribute('data-court-l', w < 60); d.toggleAttribute('data-court-h', h < 60); d.toggleAttribute('data-petit', w < 60 || h < 60);
+      }
+      function choisirCalque(c) { calqueSel = c; if (c) flechesCouche = true; if (c && texteSel) { texteSel = null; try { placerTextes(); peindreTextes(); } catch (e) {  } } placerCalques(); peindreCalques(); }
+      function calqueModifie() { placerCalques(); peindreCalques(); if (total) rafraichir(); noterHisto(); }
 
       const CURSEUR_ROTATION = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"><g fill="none" stroke-linecap="round"><path d="M5 11a6 6 0 1 0 2-4.5" stroke="#000" stroke-width="3.6"/><path d="M5 11a6 6 0 1 0 2-4.5" stroke="#fff" stroke-width="1.6"/></g><path d="M4 3.5l4.2 3.4-4.6 1.9z" fill="#fff" stroke="#000" stroke-width="1"/></svg>') + '") 11 11, alias';
 
       function manipCouche(oui) {
+        gesteCouche = oui;
+        if (oui) flechesCouche = true; else cacherReperes();
         [panneau, menuCouches].forEach(function (x) {
           try {
             if (!x || (x === panneau && x.dataset.dansMenu)) return;
@@ -69905,16 +71153,13 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         d.appendChild(im);
         c.poignees = [];
         ['nw', 'n', 'ne', 'e', 'se', 's', 'sw', 'w'].forEach(function (k) {
-          const vert = k.indexOf('n') !== -1 ? 'top:-1px;' : k.indexOf('s') !== -1 ? 'bottom:-1px;' : 'top:50%;margin-top:-6px;';
-          const hor = k.indexOf('w') !== -1 ? 'left:-1px;' : k.indexOf('e') !== -1 ? 'right:-1px;' : 'left:50%;margin-left:-6px;';
-          const p = el('div', 'position:absolute;width:12px;height:12px;background:#fff;border:1px solid #000;border-radius:2px;box-sizing:border-box;' + vert + hor + 'cursor:' + CURSEURS[k] + '-resize;');
+          const p = pointCouche(k);
           p.dataset.coinCalque = k;
-          p.dataset.upPoignee = '';
           d.appendChild(p);
           c.poignees.push(p);
         });
 
-        d.title = c.nom + ' : glisser pour déplacer · poignées : taille (Maj sur un coin : proportions gardées) · molette : taille';
+        d.title = c.nom + ' : glisser pour déplacer · points : taille (Maj : proportions, Ctrl : depuis le centre) · molette : taille';
         c.el = d;
         let g = null;
         d.addEventListener('pointerdown', function (e) {
@@ -69948,17 +71193,24 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           if (!g.k) {
 
             const R = { x: g.rx1 / g.zw, y: g.ry1 / g.zh, w: (g.rx2 - g.rx1) / g.zw, h: (g.ry2 - g.ry1) / g.zh };
-            c.x = borne((X0 + dx) / g.zw, W0 / g.zw, R.x, R.w);
-            c.y = borne((Y0 + dy) / g.zh, H0 / g.zh, R.y, R.h);
+            if (!g.bouge && Math.abs(dx) + Math.abs(dy) < 3) return;
+            g.bouge = true;
+            const ai = aimanter((X0 + dx) / g.zw, (Y0 + dy) / g.zh, W0 / g.zw, H0 / g.zh, R, e.ctrlKey || e.metaKey || !!c.angle);
+            c.x = borne(ai.x, W0 / g.zw, R.x, R.w);
+            c.y = borne(ai.y, H0 / g.zh, R.y, R.h);
           } else {
 
             const M = 8, k = g.k, an = (c.angle || 0) * Math.PI / 180, cs = Math.cos(an), sn = Math.sin(an);
-            const ldx = dx * cs + dy * sn, ldy = -dx * sn + dy * cs;
+            const centre = e.ctrlKey || e.metaKey, nc = centre ? 2 : 1;
+            const ldx = (dx * cs + dy * sn) * nc, ldy = (-dx * sn + dy * cs) * nc;
             let x1 = 0, y1 = 0, x2 = W0, y2 = H0;
             if (k.indexOf('w') !== -1) x1 = Math.min(x2 - M, x1 + ldx);
             if (k.indexOf('e') !== -1) x2 = Math.max(x1 + M, x2 + ldx);
             if (k.indexOf('n') !== -1) y1 = Math.min(y2 - M, y1 + ldy);
             if (k.indexOf('s') !== -1) y2 = Math.max(y1 + M, y2 + ldy);
+            if (k.length === 1 && e.shiftKey) {
+              if (k === 'w' || k === 'e') { const H = (x2 - x1) / g.car; y1 = (H0 - H) / 2; y2 = (H0 + H) / 2; } else { const W = (y2 - y1) * g.car; x1 = (W0 - W) / 2; x2 = (W0 + W) / 2; }
+            }
             if (k.length === 2 && e.shiftKey) {
               let W = x2 - x1, H = y2 - y1;
               if (W / H > g.car) W = H * g.car; else H = W / g.car;
@@ -69966,7 +71218,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
               if (k.indexOf('n') !== -1) y1 = y2 - H; else y2 = y1 + H;
             }
             const W = x2 - x1, H = y2 - y1;
-            const ox = (x1 + x2) / 2 - W0 / 2, oy = (y1 + y2) / 2 - H0 / 2;
+            const ox = centre ? 0 : (x1 + x2) / 2 - W0 / 2, oy = centre ? 0 : (y1 + y2) / 2 - H0 / 2;
             const scx = X0 + W0 / 2 + ox * cs - oy * sn, scy = Y0 + H0 / 2 + ox * sn + oy * cs;
             if (W / g.zw <= 3) {
               c.x = (scx - W / 2) / g.zw; c.y = (scy - H / 2) / g.zh; c.w = W / g.zw; c.ar = W / H;
@@ -70000,6 +71252,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         if (!calquesPossibles()) { direDepot('✗ calques : GIF seulement', true); return; }
         if (!blob || !TYPES_CALQUE.test(blob.type || '')) { direDepot('✗ « ' + (nom || 'fichier') + ' » : image PNG, JPG, GIF ou WebP seulement', true); return; }
         const url2 = URL.createObjectURL(blob);
+        urlsCouches.add(url2);
         const im = new Image();
         im.onload = function () {
           if (fini) { URL.revokeObjectURL(url2); return; }
@@ -70209,9 +71462,8 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
             ecoDetourage.faire(source.blob, dit).then(function (b) {
               c.fondEtape = '';
               if (fini || calques.indexOf(c) < 0) return;
-              if (c.fond0) URL.revokeObjectURL(c.url);
               c.fond0 = source; c.fondQ = q;
-              c.blob = b; c.url = URL.createObjectURL(b); c.nomFichier = c.nom + '.png'; c.cle = c.id + ':fond:' + b.size + ':' + Date.now();
+              c.blob = b; c.url = URL.createObjectURL(b); urlsCouches.add(c.url); c.nomFichier = c.nom + '.png'; c.cle = c.id + ':fond:' + b.size + ':' + Date.now();
               c.img.src = c.url;
               calqueModifie(); montre();
             }).catch(function (e) { c.fondEtape = ''; c.fondErreur = e && e.annule ? '' : ecoDetourage.message(e); montre(); });
@@ -70219,7 +71471,6 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           };
           if (!c.fond0) { const bf = petit('Enlever', 'Enlever le fond du calque\n' + ecoDetourage.titre, function () { enleve('auto'); }); bf.disabled = !!c.fondEtape; lf.appendChild(bf); }
           if (c.fond0 && !c.fondEtape) lf.appendChild(petit('✕', 'Remettre le fond', function () {
-            URL.revokeObjectURL(c.url);
             Object.assign(c, c.fond0, { fond0: null, fondQ: '', cle: c.id + ':' + c.fond0.blob.size + ':' + Date.now() });
             c.img.src = c.url;
           }));
@@ -70693,7 +71944,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           if (w1 !== w0 || h1 !== h0) { t.x -= (w1 - w0) / 2 / (z.w || 1); t.y -= (h1 - h0) / 2 / (z.h || 1); }
           change = true;
         });
-        if (change) texteModifie(true);
+        if (change) texteModifie('rendu');
         else demanderRendus();
         return true;
       });
@@ -70715,6 +71966,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           const sel = t === texteSel;
           t.el.style.outline = sel ? '1px dashed #fff' : 'none';
           t.el.style.boxShadow = sel ? '0 0 0 1px rgba(0,0,0,.6)' : 'none';
+          if (sel) courtCouche(t.el);
           t.poignees.forEach(function (p) { p.style.display = sel ? '' : 'none'; });
           t.el.style.transform = t.angle ? 'rotate(' + t.angle + 'deg)' : '';
           if (t.angle) t.el.style.clipPath = ''; else rogner(t.el, e, R, z, sel);
@@ -70728,12 +71980,13 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           t.el.style.pointerEvents = dedans || t === texteSel ? 'auto' : 'none';
         });
       }
-      function choisirTexte(t) { texteSel = t; if (t && calqueSel) { calqueSel = null; placerCalques(); peindreCalques(); } placerTextes(); peindreTextes(); }
+      function choisirTexte(t) { texteSel = t; if (t) flechesCouche = true; if (t && calqueSel) { calqueSel = null; placerCalques(); peindreCalques(); } placerTextes(); peindreTextes(); }
       let minuteurTexte = null;
       function texteModifie(vite) {
         placerTextes();
         if (!vite) { peindreTextes(); try { peindreCalques(); } catch (e) {  } }
         demanderRendus();
+        if (vite === 'rendu') corrigerHisto(); else noterHisto(vite ? 700 : 0);
         clearTimeout(minuteurTexte);
         minuteurTexte = setTimeout(function () { if (!fini && total) rafraichir(); }, vite ? 700 : 0);
       }
@@ -70743,15 +71996,12 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         d.appendChild(t.txt);
         t.poignees = [];
         ['nw', 'n', 'ne', 'e', 'se', 's', 'sw', 'w'].forEach(function (k) {
-          const vert = k.indexOf('n') !== -1 ? 'top:-1px;' : k.indexOf('s') !== -1 ? 'bottom:-1px;' : 'top:50%;margin-top:-6px;';
-          const hor = k.indexOf('w') !== -1 ? 'left:-1px;' : k.indexOf('e') !== -1 ? 'right:-1px;' : 'left:50%;margin-left:-6px;';
-          const pg = el('div', 'position:absolute;width:12px;height:12px;background:#fff;border:1px solid #000;border-radius:2px;box-sizing:border-box;' + vert + hor + 'cursor:' + CURSEURS[k] + '-resize;');
+          const pg = pointCouche(k);
           pg.dataset.coinTexte = k;
-          pg.dataset.upPoignee = '';
           d.appendChild(pg);
           t.poignees.push(pg);
         });
-        d.title = 'Glisser pour déplacer · poignées ou molette : taille du texte · double-clic : modifier';
+        d.title = 'Glisser pour déplacer · points ou molette : taille du texte (Ctrl : depuis le centre) · double-clic : modifier';
         t.el = d;
         let g = null;
         d.addEventListener('pointerdown', function (e) {
@@ -70782,14 +72032,18 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
             return;
           }
           if (!g.k) {
-            t.x = borne(g.cx + dx / g.zw, g.w0 / g.zw, g.R.x, g.R.w);
-            t.y = borne(g.cy + dy / g.zh, g.h0 / g.zh, g.R.y, g.R.h);
+            if (!g.bouge && Math.abs(dx) + Math.abs(dy) < 3) return;
+            g.bouge = true;
+            const ai = aimanter(g.cx + dx / g.zw, g.cy + dy / g.zh, g.w0 / g.zw, g.h0 / g.zh, g.R, e.ctrlKey || e.metaKey || !!t.angle);
+            t.x = borne(ai.x, g.w0 / g.zw, g.R.x, g.R.w);
+            t.y = borne(ai.y, g.h0 / g.zh, g.R.y, g.R.h);
             placerTextes();
             return;
           }
 
           if (t.angle) { const an = t.angle * Math.PI / 180, cs = Math.cos(an), sn = Math.sin(an); const ldx = dx * cs + dy * sn, ldy = -dx * sn + dy * cs; dx = ldx; dy = ldy; }
-          const k = g.k;
+          const k = g.k, centre = e.ctrlKey || e.metaKey;
+          if (centre) { dx *= 2; dy *= 2; }
           let ratio = 1;
           if (k === 'e') ratio = (g.w0 + dx) / g.w0;
           else if (k === 'w') ratio = (g.w0 - dx) / g.w0;
@@ -70801,7 +72055,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           const w1 = d.offsetWidth, h1 = d.offsetHeight;
           t.x = k.indexOf('w') !== -1 ? g.cx + (g.w0 - w1) / g.zw : k.indexOf('e') !== -1 ? g.cx : g.cx + (g.w0 - w1) / 2 / g.zw;
           t.y = k.indexOf('n') !== -1 ? g.cy + (g.h0 - h1) / g.zh : k.indexOf('s') !== -1 ? g.cy : g.cy + (g.h0 - h1) / 2 / g.zh;
-          if (t.angle) { t.x = g.cx + (g.w0 - w1) / 2 / g.zw; t.y = g.cy + (g.h0 - h1) / 2 / g.zh; }
+          if (t.angle || centre) { t.x = g.cx + (g.w0 - w1) / 2 / g.zw; t.y = g.cy + (g.h0 - h1) / 2 / g.zh; }
           placerTextes();
         });
         const fin = function () {
@@ -71044,8 +72298,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           const bMonte = pti('▲', 'Monter d\'une couche', function () { deplacerCouche(x, 1); placerCalques(); if (estTexte) texteModifie(); else { calqueModifie(); try { peindreTextes(); } catch (e) {  } } }, iC === nC - 1);
           const bDesc = pti('▼', 'Descendre d\'une couche', function () { deplacerCouche(x, -1); placerCalques(); if (estTexte) texteModifie(); else { calqueModifie(); try { peindreTextes(); } catch (e) {  } } }, iC === 0);
           const bSuppr = pti('✕', estTexte ? 'Retirer ce texte' : 'Retirer ce calque', function () {
-            if (estTexte) { textes.splice(textes.indexOf(x), 1); x.el.remove(); if (texteSel === x) texteSel = null; texteModifie(); }
-            else { calques.splice(calques.indexOf(x), 1); x.el.remove(); URL.revokeObjectURL(x.url); if (calqueSel === x) calqueSel = null; calqueModifie(); }
+            retirerCouche(x);
           }, false, 'color:#fff;background:#B83A3A;border-color:#D25555;');
           [ic, nm, duree, bMonte, bDesc, bVu, bSuppr].forEach(function (y) { l.appendChild(y); });
           l.title = 'Clic : réglages · maintenir et glisser : changer l\'ordre (le haut de la liste passe au-dessus)';
@@ -71079,6 +72332,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
             ordre.forEach(function (y, i) { y.z = ordre.length - i; });
             ordreCouches = Math.max(ordreCouches, ordre.length);
             placerCalques(); peindreCalques(); try { peindreTextes(); } catch (y) {  }
+            noterHisto();
             if (total) rafraichir();
           };
           l.addEventListener('pointerdown', function (e) {
@@ -71125,9 +72379,14 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         l.appendChild(mini('▲', 'Monter d\'une couche (calques et textes)', function () { deplacerCouche(x, 1); placerCalques(); }, i === toutes.length - 1));
         l.appendChild(mini('▼', 'Descendre d\'une couche (calques et textes)', function () { deplacerCouche(x, -1); placerCalques(); }, i === 0));
         }
+        const bDup = bouton('⧉ Dupliquer', 'Copie juste au-dessus (Ctrl+D)', 'padding:1px 6px;font-size:11px;line-height:15px;');
+        bDup.setAttribute('data-up-dupliquer', '');
+        bDup.addEventListener('click', function (e) { e.stopPropagation(); dupliquerCouche(x); auFocus(); });
+        if (!modeImage || !listeOuverte) l.appendChild(sep());
+        l.appendChild(bDup);
         if (!estTexte && Math.abs(x.ar / x.r - 1) >= 0.01) {
           if (listeOuverte) l.appendChild(sep());
-          l.appendChild(mini('⧉', 'Proportions d\'origine (l\'image n\'est plus étirée)', function () {
+          l.appendChild(mini('Proportions d\'origine', 'L\'image n\'est plus étirée', function () {
             const z = zoneCalquesRect();
             const hA = x.w * z.w / x.ar / (z.h || 1), hB = x.w * z.w / x.r / (z.h || 1);
             x.y -= (hB - hA) / 2; x.ar = x.r; bornerCalque(x);
@@ -71136,8 +72395,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         if (!listeOuverte) {
         l.appendChild(sep());
         const bSup = mini('✕', estTexte ? 'Retirer ce texte' : 'Retirer ce calque', function () {
-          if (estTexte) { textes.splice(textes.indexOf(x), 1); x.el.remove(); if (texteSel === x) texteSel = null; }
-          else { calques.splice(calques.indexOf(x), 1); x.el.remove(); URL.revokeObjectURL(x.url); if (calqueSel === x) calqueSel = null; }
+          retirerCouche(x);
         });
         bSup.style.cssText += 'color:#fff;background:#B83A3A;border-color:#D25555;';
         l.appendChild(bSup);
@@ -71342,7 +72600,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         try { majBarreOutils(); } catch (e) {  }
         const w = sortieVideo();
         boutonsCrop.forEach(function (bt, i) { peindreChoix(bt, crop.mode === RATIOS[i][0]); });
-        cadre.style.cursor = modeCrop() ? 'crosshair' : modeImage ? 'default' : 'pointer';
+        cadre.style.cursor = tailleOuverte ? 'default' : modeCrop() ? 'crosshair' : modeImage ? 'default' : 'pointer';
         ligneLect.style.display = modeImage && !reglagesGifImg() ? 'none' : 'flex';
         try { majBarreOutils(); } catch (e) {  }
         placerCrop();
@@ -71405,7 +72663,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           if (!lossyAuto && LOSSY[lossyIdx]) t.push('compression ' + LOSSY[lossyIdx]);
           if (lossyAuto && prioAuto === 'res') t.push('priorité Net');
         }
-        if (modeImage && echelleIdx < 100) t.push('taille ' + echelleIdx + ' %');
+        if (modeImage && texteTaille()) t.push('taille ' + texteTaille());
         if (modeImage && formatSortie === 'jpg' && qualiteJpg < 100) t.push('qualité ' + qualiteJpg + ' %');
         const nC = calquesActifs() ? calques.filter(function (c) { return c.vu; }).length : 0;
         if (nC) t.push(nC + (nC > 1 ? ' calques' : ' calque'));
@@ -71441,7 +72699,6 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
             c[1].title = c[0] === 'noelshack' ? 'Visible par tous · 4 Mo max (réduite par ezgif au-delà) · 128×128 au moins' : HOTES[c[0]].info + ' · visible avec le module, un lien pour les autres';
           });
         }
-        cEchelle.input.parentNode.style.display = modeImage ? 'flex' : 'none';
         cQualite.input.parentNode.style.display = modeImage && formatSortie === 'jpg' ? 'flex' : 'none';
         [[bFGif, 'gif'], [bFWebm, 'webm'], [bFMp4, 'mp4'], [bFPng, 'png'], [bFJpg, 'jpg']].forEach(function (c) {
           const oui = formatSortie === c[1];
@@ -71767,7 +73024,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       bReel.setAttribute('data-up-msg-reel', '');
       bReel.addEventListener('click', function () { msgReel = !msgReel; msgCle = ''; majApercuMsg(); auFocus(); });
       ligneVueMsg.appendChild(bReel);
-      const ligneTailleMsg = el('div', 'display:flex;align-items:center;gap:4px;flex-wrap:wrap;');
+      const ligneTailleMsg = el('div', 'display:flex;align-items:center;gap:3px;flex-wrap:wrap;');
       ligneTailleMsg.appendChild(el('span', 'width:58px;flex-shrink:0;font-size:11px;color:' + TXT + ';opacity:.75;', 'Taille'));
       const TAILLES_MSG = [[0, 'Vignette', 'Vignette du forum (taille du site)'], [1, 'P', 'Petit : 25 % de la largeur du post (plus grand côté)'], [2, 'M', 'Moyen : 50 % de la largeur du post'], [3, 'G', 'Grand : 75 % de la largeur du post'], [4, 'O', 'Originale : taille réelle, sans dépasser le post']];
       const boutonsTailleMsg = TAILLES_MSG.map(function (t) {
@@ -71778,7 +73035,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         return b;
       });
 
-      const champPx = el('input', 'all:unset;box-sizing:border-box;width:46px;height:22px;border-radius:6px;background:rgba(127,127,127,.2);text-align:center;font:600 11px/22px system-ui,sans-serif;color:' + TXT + ';cursor:ns-resize;');
+      const champPx = el('input', 'all:unset;box-sizing:border-box;width:42px;height:22px;border-radius:6px;background:rgba(127,127,127,.2);text-align:center;font:600 11px/22px system-ui,sans-serif;color:' + TXT + ';cursor:ns-resize;');
       champPx.type = 'text'; champPx.inputMode = 'numeric'; champPx.maxLength = 4;
       champPx.autocomplete = 'off'; champPx.spellcheck = false;
       champPx.placeholder = 'px';
@@ -71868,8 +73125,6 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       }
 
       function mediaMsgLocal(W, H) {
-        const sr = sortieRetouchee();
-        const kSrc = W / Math.max(1, sr.l) * kRedr();
         const boiteM = el('span', 'position:relative;display:inline-block;vertical-align:bottom;overflow:hidden;width:' + W + 'px;height:' + H + 'px;');
         const src = toileImgGif.style.display === 'block' ? null : imgApercu;
         let m;
@@ -71884,15 +73139,43 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           m.src = url;
         } else if (src) { m = el('img', 'position:absolute;left:50%;top:50%;max-width:none;max-height:none;transform-origin:0 0;'); m.src = url; m.alt = ''; m.draggable = false; }
         else { m = el('canvas', 'position:absolute;left:50%;top:50%;transform-origin:0 0;'); m.width = toileImgGif.width; m.height = toileImgGif.height; try { m.getContext('2d').drawImage(toileImgGif, 0, 0); } catch (e) {  } }
-        m.style.width = (l0 * kSrc) + 'px';
-        m.style.height = (h0 * kSrc) + 'px';
-        const ccx = cropActif() ? crop.x + crop.w / 2 : l0 / 2, ccy = cropActif() ? crop.y + crop.h / 2 : h0 / 2;
-        m.style.transform = 'rotate(' + rot + 'deg) scale(' + (flop ? -1 : 1) + ',' + (flip ? -1 : 1) + ') translate(' + (-ccx * kSrc) + 'px,' + (-ccy * kSrc) + 'px)' +
-          (modeImage && redr ? ' translate(' + (l0 * kSrc / 2) + 'px,' + (h0 * kSrc / 2) + 'px) rotate(' + redr + 'deg) scale(' + (1 / kRedr()).toFixed(5) + ') translate(' + (-l0 * kSrc / 2) + 'px,' + (-h0 * kSrc / 2) + 'px)' : '');
-        if (modeImage && redr) m.style.clipPath = 'polygon(' + decoupeRedr(redr) + ')';
+        m.style.setProperty('object-fit', 'fill', 'important');
+        cadrerLocal(m, W);
         boiteM.appendChild(m);
-        try { copieCouches(boiteM, W); } catch (e) {  }
+        let couches = null;
+        try { couches = copieCouches(boiteM, W); } catch (e) {  }
+        msgLocal = { boite: boiteM, m: m, couches: couches, cle: cleLocal() };
         return boiteM;
+      }
+
+      let msgLocal = null, msgPlace = null;
+      function cleLocal() { return [url, modeImage, toileImgGif.style.display === 'block', genreMsg(), hoteMsg(), vueMsg, tailleEnvoi].join('|'); }
+      function ajusterLocal() {
+        const g = msgLocal;
+        if (!g || !page || !msgOuvert || !msgPlace || !g.boite.isConnected || g.boite.parentElement !== porteVue || g.cle !== cleLocal()) return false;
+        if (!!g.couches !== !!(calquesPossibles() && zoneCalques.firstElementChild) || (g.couches && !g.couches.memes())) return false;
+        const genre = genreMsg(), t = tailleSortieMsg(), d0 = dimsMsg(t.L, t.H, genre, codeMsg(genre), msgPlace.postW, vueMsg === 'sans'), k = reductionMsg(d0, msgPlace.placeMedia);
+        const W = Math.max(1, Math.round(d0.w * k)), H = Math.max(1, Math.round(d0.h * k));
+        poserStyle(g.boite, 'width', W + 'px'); poserStyle(g.boite, 'height', H + 'px');
+        cadrerLocal(g.m, W);
+        if (g.couches) g.couches.placer(W);
+        msgCle = '';
+        return true;
+      }
+      function poserStyle(x, n, v) { if (x.style[n] !== v) x.style[n] = v; }
+      function codeMsg(genre) { return vueMsg === 'sans' ? 0 : marquableMsg() ? (genre === 'video' && !tailleEnvoi ? 2 : tailleEnvoi) : genre === 'video' ? 2 : 0; }
+      function tailleSortieMsg() { if (modeImage) { const t = tailleImageSortie(); return { L: t.L, H: t.H }; } const s = sortieRetouchee(); return { L: s.l, H: s.h }; }
+      function reductionMsg(d0, placeMedia) { return Math.min(1, placeMedia / d0.w, page ? Math.max(180, window.innerHeight * 0.5) / d0.h : 1); }
+      function cadrerLocal(m, W) {
+        const sr = sortieRetouchee();
+        const kSrc = W / Math.max(1, sr.l * echelleEcran().x) * kRedr();
+        const lM = lv() * kSrc, hM = hv() * kSrc;
+        m.style.width = lM + 'px';
+        m.style.height = hM + 'px';
+        const ccx = cropActif() ? crop.x + crop.w / 2 : l0 / 2, ccy = cropActif() ? crop.y + crop.h / 2 : h0 / 2;
+        m.style.transform = 'rotate(' + rot + 'deg) scale(' + (flop ? -1 : 1) + ',' + (flip ? -1 : 1) + ') translate(' + (-ccx * ex * kSrc) + 'px,' + (-ccy * ey * kSrc) + 'px)' +
+          (modeImage && redr ? ' translate(' + (lM / 2) + 'px,' + (hM / 2) + 'px) ' + etire(ex, ey) + ' translate(' + (-lM / 2) + 'px,' + (-hM / 2) + 'px)' : '');
+        m.style.clipPath = modeImage && redr ? 'polygon(' + decoupeRedr(redr) + ')' : '';
       }
 
       function hoteMsg() { return sortieVideo() ? hoteWebm : hoteGif; }
@@ -71953,17 +73236,34 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       }
       function suivreCouches() {
         if (!page || suiviCouches) return;
-        suiviCouches = requestAnimationFrame(function () { suiviCouches = 0; if (!fini) { try { majApercuMsg(); } catch (e) {  } } });
+        suiviCouches = requestAnimationFrame(function () { suiviCouches = 0; if (!fini) { try { if (!ajusterLocal()) majApercuMsg(); } catch (e) {  } } });
       }
       function copieCouches(boiteM, W) {
         if (!page || !calquesPossibles() || !zoneCalques.firstElementChild) return;
-        const z = zoneCalquesRect(), R = regionGif();
-        if (!z.w || !R.w) return;
-        const k = W / (R.w * z.w), c = zoneCalques.cloneNode(true);
+        const c = zoneCalques.cloneNode(true);
+
+        const O1 = zoneCalques.getElementsByTagName('*'), C1 = Array.from(c.querySelectorAll('*')), dePoignee = function (x) { return !!x.closest('[data-up-poignee]'); };
+        const paires = Array.from(O1).map(function (o, i) { return { o: o, c: C1[i], s: o.style ? o.style.cssText : '' }; }).filter(function (p) { return p.c && p.o.style && !dePoignee(p.o); });
+        const nb = O1.length, texte0 = zoneCalques.textContent;
         c.querySelectorAll('[data-up-poignee]').forEach(function (x) { x.remove(); });
-        [c].concat(Array.from(c.querySelectorAll('*'))).forEach(function (x) { x.style.outline = 'none'; x.style.pointerEvents = 'none'; Array.from(x.attributes).forEach(function (t) { if (/^data-/.test(t.name)) x.removeAttribute(t.name); }); });
-        c.style.cssText = 'position:absolute;left:0;top:0;pointer-events:none;width:' + z.w + 'px;height:' + z.h + 'px;transform-origin:0 0;transform:translate(' + (-R.x * z.w * k) + 'px,' + (-R.y * z.h * k) + 'px) scale(' + k + ');';
+        [c].concat(Array.from(c.querySelectorAll('*'))).forEach(function (x) { x.style.outline = 'none'; x.style.boxShadow = 'none'; x.style.pointerEvents = 'none'; Array.from(x.attributes).forEach(function (t) { if (/^data-/.test(t.name)) x.removeAttribute(t.name); }); });
+        const placer = function (l) {
+          const z = zoneCalquesRect(), R = regionGif();
+          if (!z.w || !R.w) return false;
+          const k = l / (R.w * z.w);
+          paires.forEach(function (p) {
+            const s = p.o.style.cssText;
+            if (s === p.s) return;
+            p.s = s;
+            p.c.style.cssText = s;
+            p.c.style.outline = 'none'; p.c.style.boxShadow = 'none'; p.c.style.pointerEvents = 'none';
+          });
+          c.style.cssText = 'position:absolute;left:0;top:0;pointer-events:none;width:' + z.w + 'px;height:' + z.h + 'px;transform-origin:0 0;transform:translate(' + (-R.x * z.w * k) + 'px,' + (-R.y * z.h * k) + 'px) scale(' + k + ');';
+          return true;
+        };
+        if (!placer(W)) return;
         boiteM.appendChild(c);
+        return { placer: placer, memes: function () { return O1.length === nb && zoneCalques.textContent === texte0 && paires.every(function (p) { return p.o.isConnected; }); } };
       }
       function figerApercu() {
         if (!porteVue || !page) return;
@@ -71988,9 +73288,8 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         const lienR = pret ? (resultatMedia && resultatLien === e.lien ? (resultatMedia.currentSrc || resultatMedia.src || e.lien) : e.lien) : '';
         const genre = genreMsg(), marq = marquableMsg();
         const vue = vueMsg;
-        const code = vue === 'sans' ? 0 : marq ? (genre === 'video' && !tailleEnvoi ? 2 : tailleEnvoi) : genre === 'video' ? 2 : 0;
-        const ts = modeImage ? tailleImageSortie() : null;
-        const L = pret && e.L ? e.L : ts ? ts.L : sortieRetouchee().l, H = pret && e.H ? e.H : ts ? ts.H : sortieRetouchee().h;
+        const code = codeMsg(genre), ts = tailleSortieMsg();
+        const L = pret && e.L ? e.L : ts.L, H = pret && e.H ? e.H : ts.H;
         const modele = postModele();
         const contenuModele = modele && modele.querySelector('.content');
 
@@ -72003,7 +73302,8 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         const largeurPost = dispo;
         const placeMedia = page ? dispo : msgReel ? 1e6 : Math.max(60, dispo - 125);
         let kMedia = 1, dVrai = null;
-        const cle = [lienR, genre, vue, code, L, H, postW, dispo, pret ? '' : [crop.mode, Math.round(crop.x), Math.round(crop.y), Math.round(crop.w), Math.round(crop.h), rot, flip, flop, echelleIdx, imgGifVue, redr].join(',') + (page ? cleCouches() : '')].join('|');
+        msgPlace = { postW: postW, placeMedia: placeMedia };
+        const cle = [lienR, genre, vue, code, L, H, postW, dispo, pret ? '' : [crop.mode, Math.round(crop.x), Math.round(crop.y), Math.round(crop.w), Math.round(crop.h), rot, flip, flop, ex, ey, imgGifVue, redr].join(',') + (page ? cleCouches() : '')].join('|');
 
         peindreChoix(bVueEco, vue === 'eco'); peindreChoix(bVueSans, vue === 'sans');
         ligneTailleMsg.style.display = marq ? 'flex' : 'none';
@@ -72059,7 +73359,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
 
           const d0 = dimsMsg(L, H, genre, code, postW, vue === 'sans');
           dVrai = d0;
-          kMedia = Math.min(1, placeMedia / d0.w, page ? Math.max(180, window.innerHeight * 0.5) / d0.h : 1);
+          kMedia = reductionMsg(d0, placeMedia);
           const d = { w: Math.max(1, Math.round(d0.w * kMedia)), h: Math.max(1, Math.round(d0.h * kMedia)) };
           let m;
           if (lienR) {
@@ -72403,11 +73703,14 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
 
       function tailleImageSortie() {
         const sr = sortieRetouchee();
-        let L = Math.max(1, Math.round(sr.l * echelleImage())), H = Math.max(1, Math.round(sr.h * echelleImage()));
-        let agrandie = false;
+        const e = echelleEcran();
+        let L = Math.max(1, Math.round(sr.l * e.x)), H = Math.max(1, Math.round(sr.h * e.y));
+        let agrandie = false, reduite = false;
 
         if (hoteGif === 'noelshack' && Math.min(L, H) < COTE_MIN) { const k = COTE_MIN / Math.min(L, H); L = Math.round(L * k); H = Math.round(H * k); agrandie = true; }
-        return { L: L, H: H, agrandie: agrandie };
+
+        if (hoteGif === 'noelshack' && formatSortie === 'gif' && Math.max(L, H) > NOELSHACK_COTE_MAX) { const k = NOELSHACK_COTE_MAX / Math.max(L, H); L = Math.max(1, Math.round(L * k)); H = Math.max(1, Math.round(H * k)); reduite = true; agrandie = false; }
+        return { L: L, H: H, agrandie: agrandie, reduite: reduite };
       }
       function majImageGif() {
         const une = modeImage && imageDeGif();
@@ -72476,9 +73779,10 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         if (toile.width !== 2) { toile.width = 2; toile.height = 2; }
         const largeurDispo = largeurApercu();
         const tourne = rot === 90 || rot === 270;
-        const e = echelleVue(largeurDispo / (tourne ? h0 : l0), hauteurApercu(340) / (tourne ? l0 : h0), tourne ? l0 : h0);
+        const lA = tailleOuverte ? l0 : lv(), hA = tailleOuverte ? h0 : hv();
+        const e = echelleVue(largeurDispo / (tourne ? hA : lA), hauteurApercu(340) / (tourne ? lA : hA), tourne ? lA : hA);
 
-        const plateauW = Math.round(largeurDispo), plateauH = Math.max(PLATEAU_MIN_H, Math.round((tourne ? l0 : h0) * e));
+        const plateauW = Math.round(largeurDispo), plateauH = Math.max(PLATEAU_MIN_H, Math.round((tourne ? lA : hA) * e));
         cadre.style.height = plateauH + 'px';
         cadre.style.width = plateauW + 'px';
         baseVue(e, plateauW, plateauH);
@@ -72486,7 +73790,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         if (vueAViser) { vueAViser = false; viserCadre(false); }
         placerCrop();
         try { majApercuMsg(); } catch (x) {  }
-        majTexteEchelle();
+        try { majTaille(); } catch (x) {  }
         const fait = preEd.cle === cleCourante() && !preEd.enCours && preEd.L;
         const L = fait ? preEd.L : ts.L, H = fait ? preEd.H : ts.H;
         badge.textContent = NOMF() + ' · ' + L + '×' + H + (animeImg && !imageDeGif() ? ' · animé' : '');
@@ -72500,7 +73804,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         const coupeGif = hoteGif === 'noelshack' && animeImg && !imageDeGif() && nImgs > NOELSHACK_MAX_IMAGES ? ' · ⚠ Noelshack ne garde que ' + NOELSHACK_MAX_IMAGES + ' images (' + (gifAnime() ? 'il y en aura ' : 'celle-ci en a ') + nImgs + (gifAnime() ? ' : raccourcis l\'extrait' : '') + ')' : '';
         const alertes = fait && preEd.alertes && preEd.alertes.length ? ' · ⚠ ' + preEd.alertes.join(' · ⚠ ') : '';
         const reduite = fait && preEd.L && preEd.L < ts.L - 1 ? ' (réduite par ezgif pour tenir dans ' + limiteImageTexte(hoteGif) + ')' : '';
-        info.textContent = NOMF() + ' fait par ezgif, sur ' + nomHoteGif() + ' : ' + L + '×' + H + anim + (ts.agrandie ? ' (agrandie : Noelshack demande 128×128 au moins)' : '') + reduite + (det ? ' · ' + det : '') + texteRetouches() + alertes + coupeGif +
+        info.textContent = NOMF() + ' fait par ezgif, sur ' + nomHoteGif() + ' : ' + L + '×' + H + anim + (ts.agrandie ? ' (agrandie : Noelshack demande 128×128 au moins)' : ts.reduite ? ' (Noelshack : 800 px au plus pour un GIF)' : '') + reduite + (det ? ' · ' + det : '') + texteRetouches() + alertes + coupeGif +
           (hoteGif === 'noelshack' ? ' · visible par tous (réduite par ezgif au-delà de 4 Mo)' : texteVisibilite(hoteGif, ' · visible avec le module, un simple lien pour ceux qui ne l\'ont pas'));
         afficherPoids();
         demanderPre();
@@ -72590,7 +73894,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       }
       let urlImageVid = '';
       function cleEdition(o) {
-        return JSON.stringify([o.detoure ? o.detoure._upCle : '', o.debut, o.fin, o.vitesse, o.tours, o.hote, o.format, o.hoteWebm, o.crop, o.rot, o.redr || 0, o.flip, o.flop, o.lecture, o.son, o.lossy, o.lossyAuto, o.priorite, o.webmCompr, o.equilibre, o.image, o.echelle, o.qualite, o.gifAnime, o.gifCalques, o.images, o.fige,
+        return JSON.stringify([o.detoure ? o.detoure._upCle : '', o.debut, o.fin, o.vitesse, o.tours, o.hote, o.format, o.hoteWebm, o.crop, o.rot, o.redr || 0, o.flip, o.flop, o.lecture, o.son, o.lossy, o.lossyAuto, o.priorite, o.webmCompr, o.equilibre, o.image, o.echelle, o.echelleY, o.qualite, o.gifAnime, o.gifCalques, o.images, o.fige,
           (o.calques || []).map(function (c) { return [c.cle, c.x, c.y, c.w, c.ar, c.t1, c.t2, c.rot, c.angle, c.flip, c.flop, c.lecture, c.z]; }),
           (o.textes || []).map(function (t) { return [t.texte, t.police, t.taille, t.couleur, t.contour, t.couleurContour, t.op, t.align, t.rendu, t.angle, t.x, t.y, t.wf, t.hf, t.t1, t.t2, t.z, t.compo ? JSON.stringify(t.compo) : '']; })]);
       }
@@ -73215,10 +74519,10 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         dessiner: function (dire) {
           const o = optionsCourantes();
           const base = detoure || f0;
-          if (!o.crop && !o.rot && !o.redr && !o.flip && !o.flop && o.echelle === 1 && !(o.calques || []).length && !(o.textes || []).length) return Promise.resolve(base);
+          if (!o.crop && !o.rot && !o.redr && !o.flip && !o.flop && o.echelle === 1 && o.echelleY === 1 && !(o.calques || []).length && !(o.textes || []).length) return Promise.resolve(base);
           if (!o.redr && !(o.calques || []).length && !(o.textes || []).length) return new Promise(function (oui, non) {
-            const cr = o.crop || { x: 0, y: 0, w: l0, h: h0 }, k = o.echelle || 1, q = (((o.rot || 0) % 360) + 360) % 360, couche = q === 90 || q === 270;
-            const w = Math.max(1, Math.round(cr.w * k)), h = Math.max(1, Math.round(cr.h * k)), t = document.createElement('canvas'), c = t.getContext('2d');
+            const cr = o.crop || { x: 0, y: 0, w: l0, h: h0 }, q = (((o.rot || 0) % 360) + 360) % 360, couche = q === 90 || q === 270;
+            const w = Math.max(1, Math.round(cr.w * o.echelle)), h = Math.max(1, Math.round(cr.h * o.echelleY)), t = document.createElement('canvas'), c = t.getContext('2d');
             t.width = couche ? h : w;
             t.height = couche ? w : h;
             c.imageSmoothingQuality = 'high';
@@ -73252,9 +74556,10 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         msgVideoGarde = null;
         arretSess();
         etatEditeurRapport = null;
-        calques.forEach(function (c) { URL.revokeObjectURL(c.url); if (c.fond0) URL.revokeObjectURL(c.fond0.url); });
+        urlsCouches.forEach(function (u) { URL.revokeObjectURL(u); });
         clearTimeout(minuteurPre);
         if (!valide) sess.annuler();
+        document.removeEventListener('eco-touches', titrerExtrait);
         document.removeEventListener('keydown', clavier, true);
         window.removeEventListener('resize', rafraichir);
         window.removeEventListener('resize', disposer);
@@ -73289,7 +74594,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           lossy: lossyNiveau(), lossyAuto: lossyAutoActif(), priorite: lossyAutoActif() ? prioAuto : '', webmCompr: sortieVideo() && webmCompr ? { debit: webmDebit, def: (function () { const L = defsPossibles(); return L.indexOf(webmDef) >= 0 ? webmDef : L[L.length - 1]; })() } : null,
           mode: modeGif, equilibre: rendu / 4, fpsEcran: fpsEffectif(), tailleCle: tailleManuelle,
 
-          image: modeImage, echelle: modeImage ? echelleImage() : 1, qualite: modeImage && formatSortie === 'jpg' ? qualiteJpg : 100, l0: l0, h0: h0,
+          image: modeImage, echelle: modeImage ? ex : 1, echelleY: modeImage ? ey : 1, qualite: modeImage && formatSortie === 'jpg' ? qualiteJpg : 100, l0: l0, h0: h0,
 
           gifAnime: gifAnime(), gifCalques: gifCalques(), images: gifAnime() && (figeGif || imageDeGif()) ? { de: imgDe, a: imgDe, n: delaisGif.length } : gifAnime() && (imgDe > 0 || imgA < delaisGif.length - 1) ? { de: imgDe, a: imgA, n: delaisGif.length } : null,
           detoure: modeImage ? detoure : null,
@@ -73331,10 +74636,21 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         const t = instantImage();
         const ga = gifAnimVid();
         return Object.assign(o, { frame: t, total: total, image: true, format: formatImgVid, hote: hoteGif, vitesse: ga ? vitesse : 1, tours: ga ? tours : 0, fige: false, maxImages: 0, lecture: ga ? lecture : 'normale', son: 'garder',
-          gifAnime: false, gifCalques: ga, images: null, echelle: 1, qualite: 100, webmCompr: null, lossy: 0, lossyAuto: true, priorite: ga && prioAuto === 'res' ? 'res' : '',
+          gifAnime: false, gifCalques: ga, images: null, echelle: 1, echelleY: 1, qualite: 100, webmCompr: null, lossy: 0, lossyAuto: true, priorite: ga && prioAuto === 'res' ? 'res' : '',
           calques: calquesA(t, o.calques).map(function (c) { return Object.assign({}, c, { t1: null, t2: null }); }),
           textes: calquesA(t, o.textes).map(function (x) { return Object.assign({}, x, { t1: null, t2: null }); }),
           nom: nomFinal().replace(/\.[a-z0-9]+$/i, '') + '.' + formatImgVid });
+      }
+
+      function toucheOutil(e) {
+        if (e.ctrlKey || e.metaKey || e.altKey || (e.target.closest && e.target.closest('input, select, textarea'))) return null;
+        const c = combiDe(e), est = function (id, def) { return c && toucheDe(id, def) === c; };
+        if (est('e.son', 'm') && !modeImage) return function () { bSon.click(); };
+        if (est('e.cadrer', 'c')) { const o = outils.find(function (x) { return x.id === 'crop'; }); return o ? function () { o.b.click(); } : null; }
+        if (est('e.taille', 'd') && modeImage) return function () { outils.find(function (x) { return x.id === 'taille'; }).b.click(); };
+        if (est('e.tourner', 'r')) return function () { bRotD.click(); };
+        if (est('e.texte', 't')) return function () { bTexte.click(); };
+        return null;
       }
       function clavier(e) {
         if (!fond.isConnected) return;
@@ -73368,6 +74684,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           if (attente) return;
           valider();
         }
+        else if (toucheCouche(e)) { e.preventDefault(); e.stopPropagation(); toucheCouche(e)(); }
         else if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && total && !(e.target.closest && e.target.closest('input, select, textarea')) && !e.ctrlKey && !e.metaKey && !e.altKey) {
 
           const sens = e.key === 'ArrowLeft' ? -1 : 1;
@@ -73380,17 +74697,20 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           e.preventDefault(); e.stopPropagation();
           pasVideo(sens, e.shiftKey);
         }
-        else if (!modeImage && !imageVid && total && /^[ioIO]$/.test(e.key) && !e.ctrlKey && !e.metaKey && !e.altKey && !(e.target.closest && e.target.closest('input, select, textarea'))) {
+        else if (!modeImage && !imageVid && total && [toucheDe('e.debut', 'i'), toucheDe('e.fin', 'o')].indexOf(combiDe(e)) !== -1 && !e.ctrlKey && !e.metaKey && !e.altKey && !(e.target.closest && e.target.closest('input, select, textarea'))) {
 
           e.preventDefault(); e.stopPropagation();
-          (e.key.toLowerCase() === 'i' ? bDebut : bFin).click();
+          (combiDe(e) === toucheDe('e.debut', 'i') ? bDebut : bFin).click();
         }
+        else if (toucheOutil(e)) { e.preventDefault(); e.stopPropagation(); if (!e.repeat) toucheOutil(e)(); }
         else if ((e.key === ' ' || e.code === 'Space') && !modeImage) {
 
           e.preventDefault(); e.stopPropagation();
           if (enLecture) pause(); else lire();
         }
       }
+
+      [piste, ligneLecture].forEach(function (x) { x.addEventListener('pointerdown', function () { flechesCouche = false; }, true); });
       croix.addEventListener('click', annuler);
       bAnnuler.addEventListener('click', annuler);
       bOk.addEventListener('click', valider);
@@ -73437,8 +74757,8 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
         corpsCal.appendChild(menuCouches);
         bCouches.style.display = 'none';
 
-        ligneTailleMsg.firstChild.textContent = 'Affichée';
-        [ligneTailleMsg, ligneVueMsg].forEach(function (x) { x.firstChild.style.cssText = 'width:76px;flex-shrink:0;opacity:.8;'; corpsReg.insertBefore(x, info); });
+        ligneTailleMsg.firstChild.textContent = 'Dans le message';
+        [ligneTailleMsg, ligneVueMsg].forEach(function (x) { x.firstChild.style.cssText = 'width:91px;flex-shrink:0;opacity:.8;white-space:nowrap;'; corpsReg.insertBefore(x, info); });
         ligneTailleMsg.title = 'Taille dans le message : l\'aperçu dans la zone d\'écriture la suit';
         bReel.remove();
         const bVoir = bouton('Voir l\'aperçu', 'Montrer l\'aperçu dans ton message (la zone d\'écriture est cachée en plein écran)', 'padding:2px 8px;font-size:11px;margin-left:auto;');
@@ -73540,7 +74860,6 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           total = 1; a = 0; b = 1;
           reprendreCrop();
           majBoutonOk();
-          cEchelle.maj();
           cQualite.maj();
           peindreFormat();
           rafraichir();
@@ -73655,6 +74974,63 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
       requestAnimationFrame(boucle);
     })();
   }
+
+  const DROITES = new WeakSet();
+  function orientationJpeg(b) {
+    const v = new DataView(b), n = v.byteLength;
+    if (n < 4 || v.getUint16(0) !== 0xFFD8) return 1;
+    for (let p = 2; p + 4 <= n;) {
+      const m = v.getUint16(p);
+      if (m === 0xFFFF) { p++; continue; }
+      if ((m & 0xFF00) !== 0xFF00 || m === 0xFFDA) return 1;
+      const t = v.getUint16(p + 2);
+      if (m === 0xFFE1 && p + 18 <= n && v.getUint32(p + 4) === 0x45786966) {
+        const d = p + 10, le = v.getUint16(d) === 0x4949, i = d + v.getUint32(d + 4, le);
+        if (i + 2 > n) return 1;
+        for (let k = 0, c = v.getUint16(i, le); k < c && i + 14 + k * 12 <= n; k++) {
+          if (v.getUint16(i + 2 + k * 12, le) === 0x0112) { const o = v.getUint16(i + 10 + k * 12, le); return o >= 1 && o <= 8 ? o : 1; }
+        }
+        return 1;
+      }
+      p += 2 + t;
+    }
+    return 1;
+  }
+  function redresserPhoto(f) {
+    if (!(f instanceof Blob) || !/^image\/(jpe?g|pjpeg)$/i.test(f.type) || DROITES.has(f)) return Promise.resolve(f);
+    return f.slice(0, 262144).arrayBuffer().then(orientationJpeg).then(function (o) {
+      if (o === 1) return f;
+      const url = URL.createObjectURL(f), im = new Image();
+      im.src = url;
+      return im.decode().then(function () {
+        const c = document.createElement('canvas');
+        c.width = im.naturalWidth; c.height = im.naturalHeight;
+        c.getContext('2d').drawImage(im, 0, 0);
+        return new Promise(function (ok) { c.toBlob(ok, 'image/jpeg', .95); });
+      }).then(function (b) {
+        URL.revokeObjectURL(url);
+        if (!b) return f;
+        const g = new File([b], f.name || 'photo.jpg', { type: 'image/jpeg', lastModified: f.lastModified || Date.now() });
+        Object.keys(f).forEach(function (k) { if (/^_up/.test(k)) g[k] = f[k]; });
+        try { console.info('[Uploads+] photo redressée (orientation ' + o + ') : ' + tailleLisible(g.size)); } catch (e) {  }
+        return g;
+      }, function () { URL.revokeObjectURL(url); return f; });
+    }).catch(function () { return f; }).then(function (g) { DROITES.add(g); return g; });
+  }
+
+  window.addEventListener('change', function (e) {
+    const i = e.target;
+    if (!(i instanceof HTMLInputElement) || i.type !== 'file' || !i.files || !i.files.length) return;
+    const l = Array.from(i.files);
+    if (!l.some(function (f) { return /^image\/(jpe?g|pjpeg)$/i.test(f.type) && !DROITES.has(f); })) return;
+    if (!Array.from(document.querySelectorAll(SEL_ZONES)).some(function (z) { return champFichierDuSite(z) === i; })) return;
+    e.stopImmediatePropagation();
+    Promise.all(l.map(redresserPhoto)).then(function (r) {
+      if (r.some(function (f, n) { return f !== l[n]; })) { const dt = new DataTransfer(); r.forEach(function (f) { dt.items.add(f); }); i.files = dt.files; }
+      Array.from(i.files).forEach(function (f) { DROITES.add(f); });
+      i.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+  }, true);
 
   function renommerEnvoi(f, nom) {
     if (!nom || !f || typeof f === 'string') return f;
@@ -73940,7 +75316,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
           erreur(new Error('Envoi annulé.'));
         }
       };
-      fichier.then(function (f) {
+      fichier.then(redresserPhoto).then(function (f) {
         if (fini) return;
         f = renommerEnvoi(f, options.nom);
         typeFichier = f.type || typeFichier;
@@ -74257,8 +75633,11 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
 
   function sonsPourVocaroo(e) {
     if (!document.documentElement.hasAttribute('data-vocaroo-plus-depot')) return false;
+
     const it = Array.from((e.dataTransfer && e.dataTransfer.items) || []).filter(function (i) { return i.kind === 'file'; });
-    return it.length > 0 && it.every(function (i) { return /^audio\//i.test(i.type || ''); });
+    if (it.length > 0 && it.every(function (i) { return /^(audio\/|(video|application)\/(x-)?ogg$)/i.test(i.type || ''); })) return true;
+    const f = Array.from((e.type === 'drop' && e.dataTransfer && e.dataTransfer.files) || []);
+    return f.length > 0 && f.every(function (x) { return !/^image\//i.test(x.type) && /\.(mp3|wav|ogg|oga|opus|m4a|m4b|aac|flac|wma|aiff?|amr|mid|midi)$/i.test(x.name || ''); });
   }
   ['dragenter', 'dragover'].forEach(function (type) {
     window.addEventListener(type, function (e) {
@@ -74384,7 +75763,7 @@ return { Tegaki: Tegaki, TegakiUI: TegakiUI, TegakiLayers: TegakiLayers, TegakiH
   window.addEventListener('drop', function (e) {
     const zone = zoneDuDepot(e.target);
     cacherVoile();
-    if (!zone || !depotPourNous(e) || document.documentElement.hasAttribute('data-vp-glisse')) return;
+    if (!zone || !depotPourNous(e) || sonsPourVocaroo(e) || document.documentElement.hasAttribute('data-vp-glisse')) return;
     const dt = e.dataTransfer;
 
     const lienPage = lienDepose(dt);
@@ -79267,7 +80646,8 @@ html[data-sdp-glisse],html[data-sdp-glisse] *{cursor:grabbing!important}
 .sdp-panneau .sdp-options label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
 .sdp-panneau .sdp-seg{display:inline-flex;border:1px solid var(--border-color,#ccc);border-radius:6px;overflow:hidden}
 .sdp-panneau .sdp-seg button{background:transparent;border:none;color:var(--text-color);padding:4px 9px;font-size:12px;cursor:pointer;height:auto}
-.sdp-panneau .sdp-seg button[aria-pressed=true]{background:var(--tag-selected-bg,rgba(127,127,127,.25));color:var(--link-color,inherit);font-weight:700}
+.sdp-panneau .sdp-seg button[aria-pressed=true]{background:var(--line-color,#550e3d);color:var(--eco-txt-ligne,#fff);font-weight:700}
+[data-theme=lemon] .sdp-panneau .sdp-seg button[aria-pressed=true]{color:#000}
 .sdp-panneau .sdp-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:flex-end}
 .sdp-panneau .sdp-btn{border-radius:6px;border:1px solid var(--border-color,#ccc);background:var(--tool-color,transparent);color:var(--text-color);padding:6px 12px;cursor:pointer;font-size:13px;height:auto}
 .sdp-panneau .sdp-btn.sdp-principal{background:var(--button-color,var(--link-color,#2b7));color:var(--button-text-color,#fff);border-color:transparent;font-weight:700}
@@ -80257,7 +81637,7 @@ html[data-sdp-glisse],html[data-sdp-glisse] *{cursor:grabbing!important}
 })();
   } });
 
-  ECO_MODULES.push({ id: "vocaroo", groupe: "outils", nom: "Vocaroo+", version: "0.23", desc: "Enregistrer ou envoyer un son sur Vocaroo depuis la barre d'outils, collections de Vocaroo (liste ou soundboard, lecteur avec la forme du son).", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "vocaroo", groupe: "outils", nom: "Vocaroo+", version: "0.24", desc: "Enregistrer ou envoyer un son sur Vocaroo depuis la barre d'outils, collections de Vocaroo (liste ou soundboard, lecteur avec la forme du son).", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("vocaroo");
     const ecoDlg = function () { return typeof ecoDialogue === 'object' ? ecoDialogue : window.__ecoDialogue; };
 (function () {
@@ -80550,8 +81930,8 @@ html[data-sdp-glisse],html[data-sdp-glisse] *{cursor:grabbing!important}
 @keyframes vp-aller{from{margin-left:0}to{margin-left:65%}}
 .vp-corps{display:flex;gap:8px;min-height:60px}
 [data-vp-barre][data-vp-etroit] .vp-corps{flex-direction:column}
-.vp-nav{flex:0 0 185px;display:flex;flex-direction:column;gap:2px;max-height:260px;overflow:auto;scrollbar-width:thin}
-[data-vp-barre][data-vp-moyen] .vp-nav{flex-basis:128px}
+.vp-nav{flex:0 0 212px;display:flex;flex-direction:column;gap:2px;max-height:260px;overflow:auto;scrollbar-width:thin}
+[data-vp-barre][data-vp-moyen] .vp-nav{flex-basis:156px}
 [data-vp-barre][data-vp-moyen] .vp-dossier{gap:5px;padding:0 4px 0 8px}
 [data-vp-barre][data-vp-etroit] .vp-nav{flex:none;flex-direction:row;overflow-x:auto;overflow-y:hidden;max-height:none}
 .vp-dossier{position:relative;flex:none;display:flex;align-items:center;gap:8px;height:28px;padding:0 6px 0 10px;border-radius:5px;cursor:pointer;white-space:nowrap;user-select:none;-webkit-user-select:none;background:none;text-align:left;width:100%;box-sizing:border-box;font-size:12px;opacity:.92;transition:background calc(.12s * var(--eco-kr,1)),opacity calc(.12s * var(--eco-kr,1))}
@@ -80872,6 +82252,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     return null;
   }
   function zoneDuSite(t) {
+    if (t && t.nodeType === 3) t = t.parentElement;
 
     const d = t && t.closest && t.closest('[data-mp-visuel-ed]');
     const k = d && !document.documentElement.hasAttribute('data-mp-glisse-interne') && d.getAttribute('data-mp-visuel-ed');
@@ -81233,6 +82614,12 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     return sp;
   }
 
+  let appuye = false, enAttente = [];
+  function finAppui() { appuye = false; const l = enAttente; enAttente = []; if (l.length) setTimeout(function () { l.forEach(function (f) { f(); }); }, 50); }
+  window.addEventListener('pointerdown', function (e) { if (enAttente.length) finAppui(); appuye = !!(e.target instanceof Element && e.target.closest('[data-vp-barre]')); }, true);
+  window.addEventListener('pointerup', finAppui, true);
+  window.addEventListener('dragend', finAppui, true);
+  function apresAppui(f) { if (appuye) enAttente.push(f); else f(); }
   let aRenommer = null;
   function champSurPlace(nomEl, valeur, max, fin) {
     if (!nomEl || !nomEl.isConnected) return;
@@ -81257,7 +82644,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       if (e.key === 'Enter') { e.preventDefault(); terminer(true); }
       if (e.key === 'Escape') { e.preventDefault(); terminer(false); }
     });
-    champ.addEventListener('blur', function () { terminer(true); });
+    champ.addEventListener('blur', function () { apresAppui(function () { terminer(true); }); });
   }
   function renommerDossier(barre, i) {
     const D = C.dossiers[i];
@@ -81669,7 +83056,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       if (e.key === 'Enter') { e.preventDefault(); valider(true); }
       if (e.key === 'Escape') { e.preventDefault(); valider(false); }
     });
-    champ.addEventListener('blur', function () { valider(true); });
+    champ.addEventListener('blur', function () { apresAppui(function () { valider(true); }); });
   }
 
   const nomsGlisses = new Map();
@@ -82396,11 +83783,20 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
   let glisseDossier = null;
   function typesDe(dt) { return Array.prototype.slice.call((dt && dt.types) || []); }
   function aDesFichiers(dt) { return typesDe(dt).indexOf('Files') !== -1; }
+
+  function typeSon(t) { return /^(audio\/|(video|application)\/(x-)?ogg$)/i.test(t || ''); }
+
+  function fichiersPeutEtreSons(dt, aussiJson) {
+    const items = Array.prototype.slice.call((dt && dt.items) || []).filter(function (i) { return i.kind === 'file'; });
+    return items.every(function (i) { return !i.type || i.type === 'application/x-moz-file' || typeSon(i.type) || (aussiJson && /^application\/json$/i.test(i.type)); });
+  }
+
+  function eltDe(t) { return t instanceof Element ? t : (t && t.parentElement) || null; }
   function fichiersSons(dt, aussiVideo, aussiJson) {
 
     const items = Array.prototype.slice.call((dt && dt.items) || []).filter(function (i) { return i.kind === 'file'; });
     if (!items.length) return 0;
-    return items.every(function (i) { return /^audio\//i.test(i.type) || (aussiVideo && /^video\//i.test(i.type)) || (aussiJson && /^application\/json$/i.test(i.type)); }) ? items.length : 0;
+    return items.every(function (i) { return typeSon(i.type) || (aussiVideo && /^video\//i.test(i.type)) || (aussiJson && /^application\/json$/i.test(i.type)); }) ? items.length : 0;
   }
   function liensDu(dt) {
     let t = '';
@@ -82454,6 +83850,15 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     v.style.height = Math.round(Math.max(rl.height, 56) + 4) + 'px';
     if (v.textContent !== texte) v.textContent = texte;
   }
+
+  function poserMarque(barre, c, m, texte) {
+    const a = m === 'avant' ? 'data-vp-dessus' : m === 'apres' ? 'data-vp-dessous' : 'data-vp-sur';
+    barre.querySelectorAll('[data-vp-sur],[data-vp-dessus],[data-vp-dessous]').forEach(function (x) {
+      ['data-vp-sur', 'data-vp-dessus', 'data-vp-dessous'].forEach(function (n) { if ((x !== c || !m || n !== a) && x.hasAttribute(n)) x.removeAttribute(n); });
+    });
+    if (c && m && !c.hasAttribute(a)) c.setAttribute(a, '');
+    voileListe(barre, texte || '');
+  }
   function effacerMarques(barre) { voileListe(barre, ''); barre.querySelectorAll('[data-vp-sur],[data-vp-dessus],[data-vp-dessous]').forEach(function (x) { x.removeAttribute('data-vp-sur'); x.removeAttribute('data-vp-dessus'); x.removeAttribute('data-vp-dessous'); }); }
 
   const survolOuvre = { cle: '', t: null };
@@ -82464,8 +83869,45 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     if (!milieu) return x < 0.5 ? 'avant' : 'apres';
     return x < 0.28 ? 'avant' : x > 0.72 ? 'apres' : 'centre';
   }
+
+  function plusProche(cases, e) {
+    let mieux = null, dm = Infinity;
+    Array.prototype.forEach.call(cases, function (c) {
+      const r = c.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      const dx = Math.max(r.left - e.clientX, 0, e.clientX - r.right), dy = Math.max(r.top - e.clientY, 0, e.clientY - r.bottom);
+      const k = dx * dx + dy * dy;
+      if (k < dm) { dm = k; mieux = c; }
+    });
+    return mieux ? { c: mieux, dist: Math.sqrt(dm) } : null;
+  }
+  function cibleVisee(barre, e) {
+    const t = eltDe(e.target);
+    const c = t && t.closest('[data-vp-cible]');
+    if (c && barre.contains(c) && c.getAttribute('data-vp-cible') !== 'liste') return c;
+    const nav = t && t.closest('.vp-nav');
+    if (nav) { const p = plusProche(nav.querySelectorAll('[data-vp-cible]'), e); return p && p.dist <= 12 ? p.c : null; }
+    const liste = t && t.closest('.vp-liste');
+    if (!liste) return null;
+    const p = plusProche(liste.querySelectorAll('[data-vp-cible="item"],[data-vp-cible="sous"]'), e);
+    return p && (p.dist <= 12 || e.clientY < p.c.getBoundingClientRect().top) ? p.c : liste;
+  }
+
+  let defileVu = 0;
+  function defilerBords(barre, e) {
+    const t = eltDe(e.target);
+    const z = t && t.closest('.vp-nav, .vp-liste');
+    const n = Date.now();
+    if (!z || !barre.contains(z) || n - defileVu < 40) return;
+    defileVu = n;
+    const r = z.getBoundingClientRect();
+    const pas = function (a, b, v) { return v < a + 24 ? -9 : v > b - 24 ? 9 : 0; };
+    if (z.scrollHeight > z.clientHeight + 1) { const p = pas(r.top, r.bottom, e.clientY); if (p) z.scrollTop += p; }
+    if (z.scrollWidth > z.clientWidth + 1) { const p = pas(r.left, r.right, e.clientX); if (p) z.scrollLeft += p; }
+  }
   function analyserDepot(barre, e) {
-    const c = e.target && e.target.closest ? e.target.closest('[data-vp-cible]') : null;
+    const c = cibleVisee(barre, e);
+    if (!c) return { rien: true };
     const type = c && c.getAttribute('data-vp-cible');
     const g = glisse.loc;
     const vertical = !(c && c.classList.contains('vp-tuile'));
@@ -82494,47 +83936,56 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     }
     if (type === 'dossier') return { c: c, marque: 'sur', dst: { d: Number(c.getAttribute('data-vp-d')), s: -1 }, pos: null };
     if (type === 'nouveau') return g.groupe ? { rien: true } : { c: c, marque: 'sur', nouveau: true };
+    if (barre._vpQ) return { rien: true };
     const dst = { d: C.courant, s: barre._vpS };
+    if (g.groupe && dst.s >= 0) return { rien: true };
     const liste = barre.querySelector('.vp-liste');
     return { c: liste, marque: 'sur', dst: dst, pos: (listeDe(dst.d, dst.s) || []).length };
   }
-  function marquer(c, m) { if (c) c.setAttribute(m === 'avant' ? 'data-vp-dessus' : m === 'apres' ? 'data-vp-dessous' : 'data-vp-sur', ''); }
 
   function cibleDossier(barre, e) {
-    const c = e.target && e.target.closest ? e.target.closest('.vp-dossier[data-vp-cible="dossier"]') : null;
-    if (!c || c.hasAttribute('data-vp-fixe') || !barre.contains(c)) return null;
+    const t = eltDe(e.target);
+    let c = t && t.closest('.vp-dossier[data-vp-cible="dossier"]');
+    let bout = '';
+
+    if ((!c || c.hasAttribute('data-vp-fixe')) && t && t.closest('.vp-nav')) {
+      const libres = barre.querySelectorAll('.vp-dossier[data-vp-cible="dossier"]:not([data-vp-fixe])');
+      if (c) { c = libres[0] || null; bout = 'avant'; }
+      else if (t.closest('[data-vp-nouveau]')) { c = libres[libres.length - 1] || null; bout = 'apres'; }
+      else { const p = plusProche(libres, e); c = p && p.c; }
+    }
+    if (!c || !barre.contains(c)) return null;
     const vers = Number(c.getAttribute('data-vp-d'));
     if (vers === glisseDossier.d) return null;
-    return { c: c, vers: vers, apres: zoneDepot(c, e, !barre.hasAttribute('data-vp-etroit'), false) === 'apres' };
+    return { c: c, vers: vers, apres: bout ? bout === 'apres' : zoneDepot(c, e, !barre.hasAttribute('data-vp-etroit'), false) === 'apres' };
   }
   function activerDepotBarre(barre) {
-    function cibleDe(e) { return e.target && e.target.closest ? e.target.closest('[data-vp-cible]') : null; }
     function accepte(e) {
       const dt = e.dataTransfer;
       if (glisse) return true;
 
-      if (aDesFichiers(dt)) return fichiersSons(dt, false, true) > 0 || !(dt.items && dt.items.length);
+      if (aDesFichiers(dt)) return fichiersPeutEtreSons(dt, true);
       return typesDe(dt).some(function (t) { return t === 'text/uri-list' || t === 'text/plain'; });
     }
     function survol(e) {
       if (glisseDossier) {
         e.preventDefault();
         e.stopPropagation();
-        effacerMarques(barre);
+        defilerBords(barre, e);
         const k = glisseDossier.barre === barre ? cibleDossier(barre, e) : null;
         try { e.dataTransfer.dropEffect = k ? 'move' : 'none'; } catch (er) {  }
-        if (k) marquer(k.c, k.apres ? 'apres' : 'avant');
+        poserMarque(barre, k && k.c, k ? (k.apres ? 'apres' : 'avant') : null);
         return;
       }
       if (!accepte(e)) return;
       e.preventDefault();
       e.stopPropagation();
       try { e.dataTransfer.dropEffect = glisse ? 'move' : 'copy'; } catch (er) {  }
-      effacerMarques(barre);
+      defilerBords(barre, e);
       if (glisse) {
         const r = analyserDepot(barre, e);
+        poserMarque(barre, r.rien ? null : r.c, r.rien ? null : r.marque);
         if (r.rien) { try { e.dataTransfer.dropEffect = 'none'; } catch (er) {  } }
-        else marquer(r.c, r.marque);
         const cle = r.ouvrir != null ? r.dst.d + ':' + r.ouvrir : '';
         if (cle !== survolOuvre.cle) {
           clearTimeout(survolOuvre.t);
@@ -82548,13 +83999,12 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         }
         return;
       }
-      const c = cibleDe(e);
+      const c = cibleVisee(barre, e);
       const ty = c && c.getAttribute('data-vp-cible');
-      if (c && ty !== 'item') c.setAttribute('data-vp-sur', '');
-      if (!ty || ty === 'liste' || ty === 'item') {
-        const fic = aDesFichiers(e.dataTransfer);
-        voileListe(barre, '🎙 Lâche ici : ' + (fic ? 'envoyé sur Vocaroo et rangé' : 'rangé') + ' dans « ' + nomDestination(barre) + ' »');
-      }
+      const dansListe = !ty || ty === 'liste' || ty === 'item';
+      const fic = aDesFichiers(e.dataTransfer);
+      poserMarque(barre, dansListe ? null : c, dansListe ? null : 'sur',
+        dansListe ? '🎙 Lâche ici : ' + (fic ? 'envoyé sur Vocaroo et rangé' : 'rangé') + ' dans « ' + nomDestination(barre) + ' »' : '');
     }
     barre.addEventListener('dragenter', survol);
     barre.addEventListener('dragover', survol);
@@ -82585,7 +84035,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         return;
       }
 
-      const c = cibleDe(e);
+      const c = cibleVisee(barre, e);
       const type = c && c.getAttribute('data-vp-cible');
       let dst = { d: C.courant, s: barre._vpS };
       if (type === 'dossier' || type === 'parent') dst = { d: Number(c.getAttribute('data-vp-d')), s: -1 };
@@ -82606,7 +84056,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     function accepte(e) {
       const dt = e.dataTransfer;
       if (glisse) return false;
-      if (aDesFichiers(dt)) return fichiersSons(dt, false) > 0 || !(dt.items && dt.items.length);
+      if (aDesFichiers(dt)) return fichiersPeutEtreSons(dt, false);
       return typesDe(dt).some(function (t) { return t === 'text/uri-list' || t === 'text/plain'; });
     }
     function survol(e) {
@@ -82639,9 +84089,19 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
 
   function surZone(e) {
     if (!R.depotMessage || glisse) return null;
-    const z = zoneDuSite(e.target);
-    if (!z || !z.parentElement || !z.parentElement.querySelector(':scope > .toolbar, :scope > * > .toolbar') && !boutonsDe(z).length) return null;
-    return fichiersSons(e.dataTransfer, false) ? z : null;
+    if (!aDesFichiers(e.dataTransfer)) return null;
+    const t = eltDe(e.target);
+    if (t && t.closest('[data-vp-barre], [data-vp-bouton]')) return null;
+    let z = zoneDuSite(t);
+    if (z && (!z.parentElement || !z.parentElement.querySelector(':scope > .toolbar, :scope > * > .toolbar') && !boutonsDe(z).length)) z = null;
+
+    if (!z) z = editeurSous(e);
+    const oz = ouvertGlisser.lache && ouvertGlisser.lache.e === e ? ouvertGlisser.lache.zone : ouvertGlisser.zone;
+    if (!z && oz && oz.isConnected && dansEditeur(oz, e.clientX, e.clientY)) z = oz;
+    if (!z) return null;
+    if (fichiersSons(e.dataTransfer, false)) return z;
+    const f = e.type === 'drop' ? Array.prototype.slice.call(e.dataTransfer.files || []) : [];
+    return f.length && f.every(function (x) { return !/^(image|video)\//i.test(x.type) && estAudioFichier(x, false); }) ? z : null;
   }
   let zoneSurvolee = null;
   let voileZone = null;
@@ -82673,9 +84133,9 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     if (voileZone.textContent !== tx) voileZone.textContent = tx;
   }
 
-  const ouvertGlisser = { zone: null, vu: 0, t: null };
+  const ouvertGlisser = { zone: null, vu: 0, dehors: 0, lache: null, t: null };
   function editeurSous(e) {
-    const t = e.target instanceof Element ? e.target : null;
+    const t = eltDe(e.target);
     if (!t) return null;
     const b = t.closest('[data-vp-barre]');
     if (b) return b._vpZone && b._vpZone.isConnected ? b._vpZone : null;
@@ -82707,7 +84167,9 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     window.addEventListener(type, function (e) {
       if (glisse || glisseDossier || !R.bouton || !fichiersSons(e.dataTransfer, false)) return;
       if (ouvertGlisser.zone) {
-        if (dansEditeur(ouvertGlisser.zone, e.clientX, e.clientY)) ouvertGlisser.vu = Date.now();
+        ouvertGlisser.vu = Date.now();
+        if (dansEditeur(ouvertGlisser.zone, e.clientX, e.clientY)) ouvertGlisser.dehors = 0;
+        else if (!ouvertGlisser.dehors) ouvertGlisser.dehors = Date.now();
         return;
       }
       const z = editeurSous(e);
@@ -82715,18 +84177,32 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       if (!ouvrirBarre(z)) return;
       ouvertGlisser.zone = z;
       ouvertGlisser.vu = Date.now();
+      ouvertGlisser.dehors = 0;
       ouvertGlisser.t = setInterval(function () {
         if (!ouvertGlisser.zone) return;
-        if (!ouvertGlisser.zone.isConnected || Date.now() - ouvertGlisser.vu > 300) refermerOuvertGlisser();
+
+        const n = Date.now();
+        if (!ouvertGlisser.zone.isConnected || (ouvertGlisser.dehors && n - ouvertGlisser.dehors > 300) || n - ouvertGlisser.vu > 8000) refermerOuvertGlisser();
       }, 100);
     }, true);
   });
   window.addEventListener('drop', function (e) {
     if (!ouvertGlisser.zone) return;
-    if (dansEditeur(ouvertGlisser.zone, e.clientX, e.clientY)) lacherOuvertGlisser();
+    if (dansEditeur(ouvertGlisser.zone, e.clientX, e.clientY)) { ouvertGlisser.lache = { e: e, zone: ouvertGlisser.zone }; lacherOuvertGlisser(); }
     else refermerOuvertGlisser();
   }, true);
   window.addEventListener('dragend', function () { if (ouvertGlisser.zone) refermerOuvertGlisser(); }, true);
+
+  window.addEventListener('dragleave', function (e) { if (ouvertGlisser.zone && !e.relatedTarget && !ouvertGlisser.dehors) ouvertGlisser.dehors = Date.now(); }, true);
+
+  ['dragenter', 'dragover'].forEach(function (type) {
+    window.addEventListener(type, function (e) {
+      if (!glisse && !glisseDossier) return;
+      const t = typesDe(e.dataTransfer);
+      if (t.length && t.indexOf('application/x-vocaroo-plus') === -1 && t.indexOf('application/x-vocaroo-plus-dossier') === -1) finGlisse();
+    }, true);
+  });
+  window.addEventListener('pointerdown', function () { if (glisse || glisseDossier) { marquerZone(null); finGlisse(); } }, true);
   window.addEventListener('dragover', function (e) {
     const z = surZone(e);
     marquerZone(z);
@@ -82741,7 +84217,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
 
   function ligneSurZone(e) {
     if (!glisse || glisse.loc.groupe) return null;
-    const z = zoneDuSite(e.target);
+    const z = zoneDuSite(eltDe(e.target));
     return z && !z.closest('[data-vp-barre]') ? z : null;
   }
   ['dragenter', 'dragover'].forEach(function (t) {
@@ -82980,7 +84456,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
 (function () {
   'use strict';
 
-  const ECO_UI = '[data-eco-ui], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
+  const ECO_UI = '[data-eco-ui], [data-ot-cadre], [data-rp-barre-favoris], [data-rp-menu], [data-rp-panneau], [data-np-bouton], .auto-refresh-controle, .sbp-scene, .sbp-menu, #nanachan-recherche-plus-suggestions';
   function ecoDuSite(el) {
     if (el.id === 'app' || el.hasAttribute('data-citation-hover-preview')) return true;
     const a = el.attributes;
@@ -85209,6 +86685,97 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
   const ecoActifsAuChargement = {};
   ECO_MODULES.forEach(function (m) { ecoActifsAuChargement[m.id] = ecoVoulu(m.id) && (!m.groupe || ecoReglages.modules[m.groupe] !== false); });
 
+  const ECO_TOUCHES = [
+    ['f.fiche', 'forum', 'Cheat sheet des raccourcis', 'ctrl+k', 'Fiche'],
+    ['m.b', 'ecrire', 'Gras', 'ctrl+b'], ['m.i', 'ecrire', 'Italique', 'ctrl+i'], ['m.u', 'ecrire', 'Souligné', 'ctrl+u'], ['m.s', 'ecrire', 'Barré', 'ctrl+shift+s'], ['m.code', 'ecrire', 'Bloc de code', 'ctrl+e', 'Code'],
+
+    ['m.spoil', 'ecrire', 'Spoil', 'ctrl+shift+h'], ['m.gros', 'ecrire', 'Gros', 'ctrl+shift+b'], ['m.arc', 'ecrire', 'Arc-en-ciel', 'ctrl+shift+a', 'Arc'],
+    ['f.panneau', 'forum', 'Ouvrir ou fermer le panneau ECO+', 'ctrl+shift+k', 'Panneau'],
+    ['g.grille', 'galerie', 'Tout voir en grille', 'g', 'Grille'], ['g.son', 'galerie', 'Son de la vidéo', 'm', 'Son'],
+    ['e.son', 'editeur', 'Son de l\'aperçu', 'm', 'Son'], ['e.cadrer', 'editeur', 'Cadrer', 'c'], ['e.taille', 'editeur', 'Taille et forme (images)', 'd', 'Taille'], ['e.tourner', 'editeur', 'Tourner de 90°', 'r', 'Tourner'], ['e.texte', 'editeur', 'Ajouter un texte', 't', 'Texte'],
+    ['t.zoomplus', 'tegaki', 'Zoom avant', 'v', 'Zoom +'], ['t.zoommoins', 'tegaki', 'Zoom arrière', 'c', 'Zoom −'], ['t.calque', 'tegaki', 'Nouveau calque', 'n', 'Calque'],
+    ['e.debut', 'editeur', 'Début de l\'extrait', 'i', 'Début'], ['e.fin', 'editeur', 'Fin de l\'extrait', 'o', 'Fin'],
+    ['t.pencil', 'tegaki', 'Crayon', 'b'], ['t.pen', 'tegaki', 'Stylo', 'p'], ['t.airbrush', 'tegaki', 'Aérographe', 'a', 'Aéro'], ['t.bucket', 'tegaki', 'Pot de peinture', 'g', 'Pot'], ['t.tone', 'tegaki', 'Trame', 't'],
+    ['t.pipette', 'tegaki', 'Pipette', 'i'], ['t.eraser', 'tegaki', 'Gomme', 'e'], ['t.wand', 'tegaki', 'Baguette magique', 'w', 'Baguette'], ['t.lasso', 'tegaki', 'Lasso', 'l'], ['t.plus', 'tegaki', 'Outil plus gros', 'f', 'Gros'], ['t.moins', 'tegaki', 'Outil plus petit', 'd', 'Petit'],
+  ];
+
+  const ECO_TOUCHES_NON = /Mac/i.test(navigator.platform || '') ? /^ctrl\+(?:(?:shift\+)?[tnwqvzhm]|[acxy])$/ : /^ctrl\+(?:(?:shift\+)?[tnwqvz]|[acxy])$/;
+  function ecoToucheEcrire(c) { return ECO_TOUCHES.find(function (x) { return x[1] === 'ecrire' && ecoTouche(x[0]) === c; }); }
+  function ecoToucheValable(t, c) {
+    if (c && t[1] === 'forum' && ecoToucheEcrire(c)) return false;
+    return c === '' || (t[1] === 'ecrire' || t[1] === 'forum' ? /^ctrl\+(shift\+)?[a-z]$/.test(c) && !ECO_TOUCHES_NON.test(c) : /^(shift\+[a-z]|[^\s~])$/.test(c));
+  }
+  function ecoTouche(id) {
+    const t = ECO_TOUCHES.find(function (x) { return x[0] === id; }), c = ecoReglages.touches && ecoReglages.touches[id];
+    if (typeof c === 'string' && ecoToucheValable(t, c)) return c;
+
+    const l = ecoReglages.touches;
+    return l && ECO_TOUCHES.some(function (x) { return x[1] === t[1] && x[0] !== id && l[x[0]] === t[3]; }) ? '' : t[3];
+  }
+
+  function ecoToucheMots(c) {
+    const m = /^(ctrl\+)?(shift\+)?(.)$/.exec(c);
+    return m ? [m[1] && 'Ctrl', m[2] && 'Maj', m[3] === '-' ? '−' : /[ßµ]/.test(m[3]) ? m[3] : m[3].toUpperCase()].filter(Boolean) : [];
+  }
+  function ecoToucheCombi(e) {
+    let k = String(e.key || '').toLowerCase();
+    if ((e.ctrlKey || e.metaKey) && !/^[a-z]$/.test(k) && e.keyCode >= 65 && e.keyCode <= 90) k = String.fromCharCode(e.keyCode).toLowerCase();
+    return (e.ctrlKey || e.metaKey ? 'ctrl+' : '') + (e.shiftKey && /^[a-z]$/.test(k) ? 'shift+' : '') + k;
+  }
+  function ecoTouchesPoser() {
+    const h = document.documentElement, o = {};
+    if (!h) return;
+    ECO_TOUCHES.forEach(function (t) { const c = ecoTouche(t[0]); if (c !== t[3]) o[t[0]] = c; });
+    if (Object.keys(o).length) h.setAttribute('data-eco-touches', JSON.stringify(o)); else h.removeAttribute('data-eco-touches');
+    document.dispatchEvent(new Event('eco-touches'));
+  }
+
+  function ecoToucheMettre(id, c) {
+    const l = Object.assign({}, ecoReglages.touches), avant = ecoTouche(id), autre = ecoTouchePrise(id, c) || null;
+    const poser = function (i, k) { if (k === ECO_TOUCHES.find(function (x) { return x[0] === i; })[3]) delete l[i]; else l[i] = k; };
+    if (autre) poser(autre[0], avant);
+    poser(id, c);
+    if (Object.keys(l).length) ecoReglages.touches = l; else delete ecoReglages.touches;
+    ecoEcrire(ecoReglages);
+    ecoTouchesPoser();
+    return autre;
+  }
+  function ecoTouchePrise(id, c) {
+    const g = ECO_TOUCHES.find(function (x) { return x[0] === id; })[1];
+    return c && ECO_TOUCHES.find(function (x) { return x[1] === g && x[0] !== id && ecoTouche(x[0]) === c; });
+  }
+
+  function ecoProfils() {
+    const l = (Array.isArray(ecoReglages.profils) ? ecoReglages.profils : []).filter(function (p) { return p && typeof p === 'object'; }).map(function (p) { return Object.assign({}, p, { nom: String(p.nom || 'Profil').slice(0, 30) }); });
+    if (!l.length) l.push({ nom: 'Par défaut' });
+    const i = l[ecoReglages.profil] ? +ecoReglages.profil : 0;
+    l[i] = { nom: l[i].nom, touches: ecoReglages.touches, clavier: ecoReglages.clavier };
+    return { liste: l, i: i };
+  }
+  function ecoProfilsPoser(liste, i) {
+
+    if (liste.length > 1) liste = liste.map(function (x) { return x.clavier && x.clavier.s ? x : Object.assign({}, x, { clavier: Object.assign({}, x.clavier, { s: ECO_CMD_MAC ? 'mac' : 'win' }) }); });
+    const p = liste[i];
+    ecoReglages.profils = liste;
+    ecoReglages.profil = i;
+    ['touches', 'clavier'].forEach(function (k) { if (p[k] && typeof p[k] === 'object') ecoReglages[k] = p[k]; else delete ecoReglages[k]; });
+    ecoEcrire(ecoReglages);
+    ecoTouchesPoser();
+  }
+
+  let ecoToucheEcoute = null;
+  window.addEventListener('keydown', function (e) { if (ecoToucheEcoute) ecoToucheEcoute(e); }, true);
+  if (document.documentElement) ecoTouchesPoser(); else document.addEventListener('DOMContentLoaded', ecoTouchesPoser, { once: true });
+  window.addEventListener('storage', function (e) {
+    if (e.key !== ECO_CLE || !e.newValue) return;
+    try {
+      const r = JSON.parse(e.newValue) || {};
+      if (JSON.stringify([r.touches, r.clavier, r.profils, r.profil]) === JSON.stringify([ecoReglages.touches, ecoReglages.clavier, ecoReglages.profils, ecoReglages.profil])) return;
+      ['touches', 'clavier', 'profils', 'profil'].forEach(function (k) { if (r[k] !== undefined) ecoReglages[k] = r[k]; else delete ecoReglages[k]; });
+      ecoTouchesPoser();
+    } catch (x) {  }
+  });
+
   const ecoJournal = [];
   function ecoNoter(type, texte) {
     ecoJournal.push({ t: Date.now(), type: type, texte: String(texte).slice(0, 700) });
@@ -86389,12 +87956,19 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     ['poppins', 'Poppins', '"Poppins",Arial,sans-serif', 'Poppins', 'ital,wght@0,400;0,500;0,600;0,700;1,400', 'Géométrique'],
     ['montserrat', 'Montserrat', '"Montserrat",Arial,sans-serif', 'Montserrat', 'ital,wght@0,400;0,600;0,700;1,400', 'Large'],
     ['lato', 'Lato', '"Lato",Arial,sans-serif', 'Lato', 'ital,wght@0,400;0,700;1,400', ''],
-    ['sourcesans', 'Source Sans 3', '"Source Sans 3",Arial,sans-serif', 'Source Sans 3', 'ital,wght@0,400;0,600;0,700;1,400', 'Compacte'],
     ['atkinson', 'Atkinson Hyperlegible', '"Atkinson Hyperlegible",Arial,sans-serif', 'Atkinson Hyperlegible', 'ital,wght@0,400;0,700;1,400', 'Faite pour être très lisible'],
     ['lexend', 'Lexend', '"Lexend",Arial,sans-serif', 'Lexend', 'wght@400;500;600;700', 'Lecture facile'],
-    ['comicneue', 'Comic Neue', '"Comic Neue","Comic Sans MS",cursive', 'Comic Neue', 'ital,wght@0,400;0,700;1,400', 'Pour rire'],
+
+    ['dyslexie', 'OpenDyslexic', '"OpenDyslexic",Arial,sans-serif', '', '', 'Pour la dyslexie'],
+    ['sourcesans', 'Source Sans 3', '"Source Sans 3",Arial,sans-serif', 'Source Sans 3', 'ital,wght@0,400;0,600;0,700;1,400', 'Compacte'],
+
+    ['comicneue', 'Comic Sans', '"Comic Sans MS","Comic Sans","Comic Neue",cursive', 'Comic Neue', 'ital,wght@0,400;0,700;1,400', 'Pour rire'],
     ['perso', 'Perso', '', '', '', 'Une police installée sur ton appareil (son nom)'],
   ];
+
+  let ecoPoliceDepart = null;
+  function ecoPoliceCle() { const p = ecoPolice(); return p.nom === 'forum' ? 'forum' : [p.nom, p.nom === 'perso' ? p.perso : '', p.portee].join('|'); }
+  function ecoPoliceChangee() { return ecoPoliceDepart !== null && ecoPoliceDepart !== ecoPoliceCle(); }
   const ECO_POLICE_DEF = { nom: 'forum', perso: '', portee: 'tout', taille: 100 };
   function ecoPolice() {
     const p = ecoReglages.police && typeof ecoReglages.police === 'object' ? ecoReglages.police : {};
@@ -86417,6 +87991,21 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       (texte ? '&text=' + encodeURIComponent(texte) : '') + '&display=swap';
   }
 
+  function ecoPoliceFaces() {
+    if (document.getElementById('eco-police-faces')) return;
+    const base = 'https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@6.0.0/files/opendyslexic-';
+    const st = document.createElement('style');
+    st.id = 'eco-police-faces';
+    st.textContent = [[400, 'normal'], [400, 'italic'], [700, 'normal'], [700, 'italic']].map(function (g) {
+      return [['latin', 'U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2212'],
+        ['extra', 'U+100-12B,U+12E-130,U+132-151,U+154-17F,U+218-21B,U+1E80-1E85,U+1E9E,U+1EA0-1EF9']].map(function (j) {
+        return '@font-face{font-family:"OpenDyslexic";font-style:' + g[1] + ';font-weight:' + g[0] + ';font-display:swap;src:url("' +
+          base + j[0] + '-' + g[0] + '-' + g[1] + '.woff2") format("woff2");unicode-range:' + j[1] + '}';
+      }).join('\n');
+    }).join('\n');
+    (document.head || document.documentElement).appendChild(st);
+  }
+
   const ECO_POLICE_UI = '.eco-tiroir,.eco-menu,[data-np-panneau],[data-np-notif],[data-rp-menu],[data-rp-menu-contextuel],[data-rp-panneau],' +
     '[data-rp-panneau-smileys],[data-rp-quick-fenetre],[data-rp-fenetre-ajout],[data-rp-fenetre-import],[data-rp-fenetre-nom],[data-rp-fenetre-sauvegarde],' +
     '[data-rp-menu-vue],[data-rp-notif],[data-up-menu-hotes],[data-up-voile],[data-cp-menu-citation],[data-cp-reglages],[data-lp-menu],.sbp-menu,' +
@@ -86426,6 +88015,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     const h = document.documentElement;
     if (!h) return;
     const p = ecoPolice();
+    if (ecoPoliceDepart === null) ecoPoliceDepart = ecoPoliceCle();
     const fam = ecoPoliceFamille(p);
     const css = [];
     if (fam) {
@@ -86438,6 +88028,9 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         css.push(':is(' + ECO_POLICE_UI + '),:is(' + ECO_POLICE_UI + ') *' + tout + '{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important}');
       } else css.push(':is(' + ECO_POLICE_UI + '),:is(' + ECO_POLICE_UI + ') *' + tout + regle);
     }
+    if (fam && p.portee !== 'eco') css.push('.tag-selector-btn{width:auto!important;white-space:nowrap}');
+
+    if (p.nom === 'dyslexie' && p.portee !== 'forum') css.push('.eco-menu .eco-onglet{font-size:11px!important;letter-spacing:-.07em!important;padding-left:2px!important;padding-right:2px!important}');
     if (p.taille !== 100) {
       const z = '{zoom:' + (p.taille / 100) + '}';
 
@@ -86454,6 +88047,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     const texte = css.join('\n');
     if (st.textContent !== texte) st.textContent = texte;
     h.setAttribute('data-eco-police', p.nom);
+    if (p.nom === 'dyslexie') ecoPoliceFaces();
 
     const x = ECO_POLICES.filter(function (y) { return y[0] === p.nom; })[0];
     const url = x && x[3] ? ecoPoliceLien(x, '') : '';
@@ -86495,6 +88089,16 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) :is(.eco-segments button,.eco-police)[data-eco-vient]{animation:eco-a-pop var(--eco-d2) var(--eco-courbe)}',
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-inter[data-eco-vient][aria-checked=true]::after{animation:eco-a-inter-on var(--eco-d2) var(--eco-ressort)}',
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-inter[data-eco-vient][aria-checked=false]::after{animation:eco-a-inter-off var(--eco-d2) var(--eco-ressort)}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-sch[open]{animation:eco-a-ouvre var(--eco-d3) var(--eco-courbe)}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-sch .eco-cmd-touche[data-sel]{animation:eco-a-attend 1.1s ease-in-out infinite alternate}',
+    '@keyframes eco-a-clavier{from{opacity:.25;transform:translateY(5px)}}html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-aide [data-neuf] :is(.eco-cmd-touche,.eco-cmd-ligne,.eco-cmd-geste){animation:eco-a-clavier var(--eco-d2) var(--eco-courbe)}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-sch-rang .eco-sch-b{transition:rotate var(--eco-d2) var(--eco-courbe),background-color .15s}html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-sch-rang .eco-sch-b:active{rotate:-60deg}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-fiche-cols[data-neuf] section{animation:eco-a-clavier var(--eco-d2) var(--eco-courbe)}html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) dialog.eco-fiche{transition:width var(--eco-d2) var(--eco-courbe)}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-sch-prof-menu[data-neuf]{animation:eco-a-clavier var(--eco-d2) var(--eco-courbe)}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-sch .eco-cmd-touche[data-pose]{animation:eco-a-pop var(--eco-d2) var(--eco-courbe)}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-sch button.eco-cmd-touche{transition:background-color .15s,color .15s,translate var(--eco-d1) var(--eco-courbe)}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-sch button.eco-cmd-touche:active:not(:disabled){translate:0 2px}',
+    '@keyframes eco-a-attend{to{opacity:.72}}',
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-inter::after{transition:left var(--eco-d2) var(--eco-ressort)}',
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-menu [data-eco-vient]:not(button,.eco-inter){animation:eco-a-descend var(--eco-d2) var(--eco-courbe) backwards}',
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=panneau]) .eco-tiroir[data-eco-ouvert] .eco-menu{animation:eco-a-fondu var(--eco-d3) var(--eco-courbe)}',
@@ -86519,6 +88123,10 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=vocaroo]) [data-vp-barre][data-eco-neuf]{animation:eco-a-descend var(--eco-d2) var(--eco-courbe)}',
 
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=fenetres]) [data-sdp-panneau]{animation:eco-a-descend var(--eco-d2) var(--eco-courbe)}',
+
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=vocaroo]) :is([data-vp-voile-depot],[data-vp-voile-zone]){animation:eco-a-fondu var(--eco-d1) var(--eco-courbe)}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=vocaroo]) .vp-dossier :is(.vp-dpicto,.vp-nomd){transition:translate var(--eco-d1) var(--eco-courbe)}',
+    'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=vocaroo]) .vp-dossier[data-vp-sur] :is(.vp-dpicto,.vp-nomd){translate:3px 0}',
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=vocaroo]) [data-vp-menu][data-eco-neuf]{animation:eco-a-ouvre var(--eco-d2) var(--eco-courbe)}',
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=vocaroo]) [data-vp-bouton]{transition:background-color var(--eco-d1),opacity var(--eco-d1)!important}',
     'html[data-eco-anim=moderne]:not([data-eco-anim-sans~=vocaroo]) [data-vp-bouton][data-vp-actif]{animation:eco-a-pop var(--eco-d2) var(--eco-ressort)}',
@@ -86817,7 +88425,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-      ['eco-police-style', 'eco-police-lien', 'eco-anim-style'].forEach(function (id) {
+      ['eco-police-style', 'eco-police-faces', 'eco-police-lien', 'eco-anim-style'].forEach(function (id) {
         const n = document.getElementById(id);
         if (n && document.head && n.parentNode !== document.head) document.head.appendChild(n);
       });
@@ -89694,6 +91302,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       { q: 'Activer ou couper un module', a: ['Onglet Modules, interrupteur à droite du nom. Le changement s\'applique au rechargement de la page.'], b: ['Ouvrir les modules', { onglet: 'modules' }] },
       { q: 'ECO− : la version légère', a: ['Clique sur le signe + du titre du panneau. Seuls les modules les plus proches du forum restent actifs. Tes réglages sont gardés dans les deux modes.'], b: ['Voir le mode', { onglet: 'settings' }, '⏻ Mode'] },
       { q: 'Changer les couleurs, la police, les animations', a: ['Onglet Styles pour l\'apparence d\'ECO+, la police et les animations. Module Thèmes+ pour les couleurs du forum.'], b: ['Ouvrir les Styles', { onglet: 'styles' }] },
+      { q: 'Lire plus facilement (dyslexie)', a: ['Onglet Styles, partie Police : choisis OpenDyslexic, faite pour la dyslexie. Atkinson Hyperlegible et Lexend sont aussi pensées pour bien se lire. La taille du texte se règle juste en dessous.'], b: ['Ouvrir les Styles', { onglet: 'styles' }] },
     ] },
     { id: 'lire', nom: 'Lire', t: 'Lire le forum', n: 'Ce qu\'ECO+ change dans les topics et les listes.', l: [
       { q: 'Suivre un topic', o: 1, m: 'notifications', a: ['Menu ⋮ en haut du topic, puis « Suivre ce topic » : la cloche 🔔+ te prévient des nouveaux messages. Tes propres topics et tes favoris peuvent être suivis tout seuls, dans ses réglages.'], b: ['Régler Notifications+', { onglet: 'modules', vue: 'notifications' }] },
@@ -89708,8 +91317,9 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     ] },
     { id: 'ecrire', nom: 'Écrire', t: 'Écrire un message', n: 'Ce qu\'ECO+ ajoute à la zone d\'écriture.', l: [
       { q: 'Mettre en forme plus vite', o: 1, m: 'messages', a: ['Le menu Aa a aussi Gros, Arc-en-ciel et Code. Au clavier :'],
-        tab: [['Ctrl + B, I, U', 'gras, italique, souligné'], ['Ctrl + Maj + S', 'barré'], ['Ctrl + E', 'bloc de code'], ['Ctrl + Entrée', 'sortir de la balise']] },
-      { q: 'Enlever une balise ou en sortir', m: 'messages', a: ['Dans le menu Aa, la balise où se trouve le curseur est allumée : reclique dessus pour en sortir et continuer en texte normal (ou Ctrl + Entrée). Pour l\'enlever, sélectionne son texte puis clique dessus.', 'La barre d\'outils montre aussi la balise en cours, avec « Sortir » et ✕ pour l\'enlever en gardant le texte.'] },
+        get tab() { return ECO_TOUCHES.filter(function (t) { return t[1] === 'ecrire' && ecoTouche(t[0]); }).map(function (t) { return [ecoToucheMots(ecoTouche(t[0])).map(ecoCmdMot).join(' + '), t[2].toLowerCase()]; }); } },
+      { q: 'Poster au clavier avec Ctrl + Entrée', a: ['Dans un topic ou un blog, Ctrl + Entrée poste ton message. Dans un MP, Entrée saute une ligne et Ctrl + Entrée envoie ; au téléphone, utilise le bouton « Envoyer ». Pour retrouver Entrée = envoyer, coupe le réglage dans les Tweaks.', 'Si tu coupes le réglage, Ctrl + Entrée sert à sortir d\'une balise (Messages+). Sinon, utilise « Sortir » dans la barre d\'outils.'], b: ['Voir le réglage', { onglet: 'tweaks', ligne: true }, 'Ctrl + Entrée pour poster'] },
+      { q: 'Enlever une balise ou en sortir', m: 'messages', a: ['Dans le menu Aa, la balise où se trouve le curseur est allumée : reclique dessus pour en sortir et continuer en texte normal. Pour l\'enlever, sélectionne son texte puis clique dessus.', 'La barre d\'outils montre aussi la balise en cours, avec « Sortir » et ✕ pour l\'enlever en gardant le texte.'] },
       { q: 'Poster un dessin ASCII ou du code', m: 'messages', a: ['Colle-le dans le message, sélectionne-le, puis Aa et « Code ». Sans sélection, « Code » pose un bloc vide où coller.', 'Pour un autre bloc : « + Bloc » dans la barre d\'outils, quand le curseur est dans un bloc. Un message fait 10 000 caractères au plus.'] },
       { q: 'Choisir Classique ou Moderne', m: 'messages', a: ['Classique montre les balises. Moderne montre le message déjà mis en forme. La bascule est au bout de la barre d\'outils.'] },
       { q: 'Retrouver ou effacer un brouillon', m: 'messages', a: ['Une réponse pas encore envoyée est gardée dans ce navigateur, une par topic (les 50 dernières). Elle revient quand tu rouvres le topic et s\'efface quand tu postes.', 'La croix ✕ en haut à droite de la zone d\'écriture vide le message et son brouillon. « ↶ Remettre » reste 12 secondes à la même place.'] },
@@ -89721,7 +91331,9 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       { q: 'Dessiner avec Tegaki', m: 'outils', a: ['Même bouton, onglet Tegaki : crayon, pot de peinture, calques, fond transparent en option. « Terminer » envoie le dessin dans ton message.'] },
       { q: 'Ajouter une image dans un dessin Tegaki', m: 'outils', a: ['Bouton « Image », Ctrl + V, ou glisse-la sur le dessin. Place-la, règle sa taille et son opacité, puis « Poser ». Pour décalquer : baisse l\'opacité avant de poser, puis dessine sur un nouveau calque.', 'PNG, JPG, WebP, AVIF, BMP, SVG, ICO, ou la première image d\'un GIF. Pas les vidéos, ni HEIC, TIFF et PSD.'],
         tab: [['Points autour de l\'image', 'taille et forme'], ['Maj en tirant', 'garder les proportions'], ['Ctrl en tirant', 'agrandir depuis le centre'], ['Flèches', 'déplacer de 1 px (Maj : 10 px)']] },
-      { q: 'Passer de l\'Éditeur à Tegaki', m: 'outils', a: ['« Dessiner dessus » envoie l\'image dans Tegaki (images fixes seulement). « Finir dans l\'Éditeur » fait le chemin inverse, pour recadrer un dessin ou choisir son hébergeur.', 'Un fichier glissé sur le bouton de la barre d\'outils : deux cases apparaissent, Éditeur et Tegaki.'] },
+      { q: 'Sélectionner une partie d\'un dessin Tegaki', m: 'outils', a: ['Baguette magique : clique sur une couleur, puis règle la tolérance. Lasso : entoure à main levée. Ensuite : déplacer, dupliquer sur un nouveau calque, remplir, effacer ou inverser.', 'Tant qu\'une sélection est là, crayon, pot de peinture et gomme ne touchent que l\'intérieur. Échap l\'enlève.'],
+        tab: [['Maj', 'ajouter à la sélection'], ['Alt', 'retirer de la sélection']] },
+      { q: 'Passer de l\'Éditeur à Tegaki', m: 'outils', a: ['« Dessiner dessus » envoie l\'image dans Tegaki (images fixes seulement). « Finir dans l\'Éditeur » fait le chemin inverse, pour recadrer un dessin ou choisir son hébergeur.', 'Un fichier glissé sur le bouton de la barre d\'outils : deux cases apparaissent, Éditeur et Tegaki. Panneau déjà ouvert : survole un onglet avec le fichier pour l\'ouvrir, ou lâche-le dessus.'] },
       { q: 'Enlever le fond d\'une image', m: 'uploads', a: ['Dans l\'Éditeur : outil « Fond » sous l\'image, ou réglages d\'un calque. Dans Tegaki : bouton « Enlever le fond », sous la gomme.', 'Tout se fait dans ton navigateur, ton image n\'est envoyée nulle part. La première fois, il télécharge de quoi le faire (environ 113 Mo).', 'Images fixes seulement. Garde le format PNG : en JPG, la transparence est perdue.'] },
       { q: 'Choisir où l\'image est envoyée', m: 'uploads', a: ['Bouton Uploads de la barre d\'outils : choisis l\'hébergeur dans la liste. Ctrl + V en survolant un hébergeur lui envoie l\'image copiée.', '« Retoucher avant d\'envoyer », en bas du menu, passe par l\'Éditeur.'] },
       { q: 'Changer et recadrer sa photo de profil', a: ['Mon compte, cadre Avatar : clique sur la photo, colle une image (Ctrl + V) ou dépose-la dessus. Une fenêtre s\'ouvre pour la placer avant l\'envoi. « Recadrer l\'actuelle » reprend celle que tu as déjà.', 'Forme : carré, arrondi ou rond. Les coins d\'une image fixe sont transparents ; ceux d\'un GIF ont une couleur, à choisir.', 'Un GIF reste animé. Copié-collé depuis une page, il devient souvent une image fixe : dépose plutôt le fichier.'], b: ['Voir le réglage', { onglet: 'tweaks', ligne: true }, 'Recadrer sa photo de profil'] },
@@ -89729,11 +91341,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       { q: 'Se déplacer dans la galerie', m: 'images', a: ['Clique sur une image ou une vidéo pour l\'ouvrir. Maintiens-la et glisse :'], tab: [['Sur les côtés', 'suivante ou précédente'], ['Vers le haut', 'tout voir en grille'], ['Vers le bas', 'fermer (depuis la grille : revenir à l\'image)']] },
     ] },
     { id: 'modules', nom: 'Modules', t: 'Les modules', n: 'La pastille indique si le module est actif chez toi.' },
-    { id: 'gestes', nom: 'Gestes', t: 'Gestes et raccourcis', n: 'Ceux qui ne se devinent pas.', l: [
-      { q: 'À la souris et au doigt', o: 1, tab: [['Survol ou appui long sur un pseudo', 'carte du membre (Profil+)'], ['Clic droit ou appui long sur Actualiser', 'réglages (Actualisation+)'], ['Ctrl + clic ou appui maintenu sur un tag', 'ne garder que lui (Recherche+)'],
-        ['Maintenir ⏫ ou ⏬', 'défiler vite (Pages+)'], ['Appui long sur une image, puis ☺+', 'réagir sous un post avec elle (Images+ et Réactions+)'], ['Maintenir l\'encoche ECO+ et glisser', 'hauteur du panneau']] },
-      { q: 'Au clavier', o: 1, a: ['Les raccourcis de mise en forme sont dans Écrire, les gestes de la galerie dans Images.'], tab: [['I, O', 'début et fin de l\'extrait (Éditeur : GIF et vidéos)'], ['← →', 'image par image (Éditeur : GIF et vidéos)'], ['Échap', 'fermer le panneau ECO+']] },
-    ] },
+    { id: 'commandes', nom: 'Commandes', t: 'Commandes' },
     { id: 'depannage', nom: 'Dépannage', t: 'Dépannage', l: [
       { q: 'J\'ai changé un module et rien ne bouge', o: 1, a: ['Recharge la page : un changement de module s\'applique au rechargement.'] },
       { q: 'La page est lente', a: ['Onglet Modules, « Consommation sur cette page » : le temps pris par chaque module. Essaie aussi ECO−.'], b: ['Ouvrir les modules', { onglet: 'modules' }] },
@@ -89749,7 +91357,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     modules: ['Modules', 'Chaque module ajoute des fonctions au forum.', [['Activer ou couper', 'Interrupteur à droite, puis recharge la page.'], ['Régler', 'Ouvre le module, puis clique sur « ? » pour son aide.'], ['La page est lente ?', 'Regarde « Consommation sur cette page », ou passe en ECO− avec le signe + du titre.']], 'modules'],
     styles: ['Styles', 'L\'allure d\'ECO+ et du forum.', [['Apparence', 'Sombre, Clair, ou comme le thème du forum.'], ['Le reste', 'Barre de défilement, police et animations.'], ['Couleurs du forum', 'Elles se règlent dans le module Thèmes+.']], 'demarrer'],
     tweaks: ['Tweaks', 'Petites retouches du forum, une par une.', [['Mise en page et pseudos', 'Photos de profil (et recadrer la tienne), tags, NSFW flouté, vignettes des spoils.'], ['Fixes du forum', 'Bugs du site contournés en attendant une correction.'], ['Application Nanachannel', 'Pour le forum installé comme une application.']], 'demarrer'],
-    settings: ['Paramètres', 'Mode, sauvegardes, mémoire et débogage.', [['Changer de navigateur', 'Exporte le fichier ECO+, puis importe-le là-bas.'], ['Signaler un bug', 'Copie le rapport de débogage.'], ['Un module garde trop de choses', 'Vide-le dans « Mémoire des modules ».']].slice(0, ECO_MOINS ? 2 : 3), 'depannage'],
+    settings: ['Paramètres', 'Mode, raccourcis, sauvegardes, mémoire et débogage.', [['Changer un raccourci', '« Raccourcis » ouvre un clavier : clique sur une action, puis sur sa nouvelle touche.'], ['Changer de navigateur', 'Exporte le fichier ECO+, puis importe-le là-bas.'], ['Signaler un bug', 'Copie le rapport de débogage.'], ['Un module garde trop de choses', 'Vide-le dans « Mémoire des modules ».']].slice(0, ECO_MOINS ? 3 : 4), 'depannage'],
     about: ['À propos', 'Version, auteur et crédits.', [['Une question ?', 'Pose-la dans le topic du script, avec le numéro de version.']], 'depannage'],
   };
   let ecoPanneauAller = null;
@@ -89771,7 +91379,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     const h = location.hash.replace(/^#/, '');
     ecoAide.vue = /^eco(-|$)/.test(h) ? 'eco' : 'forum';
     ecoAide.q = '';
-    const mod = (h.match(/^eco-mod-(\w+)$/) || [])[1], rub = (h.match(/^eco-(\w+)$/) || [])[1];
+    const mod = (h.match(/^eco-mod-(\w+)$/) || [])[1], rub = ((h.match(/^eco-(\w+)$/) || [])[1] || '').replace(/^gestes$/, 'commandes');
     if (mod && ECO_AIDE_MODULES[mod]) { ecoAide.rub = 'modules'; ecoAide.plis['m:' + mod] = true; ecoAide.viser = mod; }
     else if (ECO_AIDE_RUBRIQUES.some(function (r) { return r.id === rub; })) ecoAide.rub = rub;
     else if (ecoAide.vue === 'eco') ecoAide.rub = 'demarrer';
@@ -89829,6 +91437,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     if (i.b) {
       const b = ecoAideEl('button', 'eco-aide-btn', i.b[0]);
       b.addEventListener('click', function () {
+        if (i.b[1].schema) { ecoSchemaOuvrir(); return; }
         const d = i.b[1];
         if (ecoPanneauAller) ecoPanneauAller(d.vue && ecoAideEtat(d.vue) !== 'Actif' ? { onglet: 'modules', module: d.vue } : d, i.b[2]);
       });
@@ -89848,6 +91457,570 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     s.appendChild(h);
     items.forEach(function (i) { s.appendChild(ecoAideItem(i, (i.id ? 'm:' + i.id : prefixe + ':' + i.q))); });
     return s;
+  }
+
+  const ECO_CMD_CODES = { 'Ctrl': ['ctrl'], 'Maj': ['maj'], 'Entrée': ['ent'], 'Échap': ['esc'], 'Espace': ['esp'], 'Début': ['debut'], 'Fin': ['fin'], '↑': ['haut'], '↓': ['bas'], '←': ['gauche'], '→': ['droite'], 'Suppr': ['suppr'] };
+  const ECO_CMD_MAC = /Mac/i.test(navigator.platform || '');
+  const ECO_COMMANDES = [
+    { id: 'forum', nom: 'Partout', l: [
+      [['Ctrl', 'Entrée'], 'Poster ton message', '', function () { return ecoCeActif(); }],
+      [['@', '~puis', '↑', '↓', 'Entrée'], 'Choisir un pseudo'],
+      [['Ctrl', 'K'], 'Cheat sheet des raccourcis', '', function () { return ecoFicheActive(); }, 'f.fiche'],
+      [['Ctrl', 'Maj', 'K'], 'Ouvrir ou fermer le panneau ECO+', '', null, 'f.panneau'],
+      [['Échap'], 'Fermer le panneau ECO+'],
+      [['↑', '↓', 'Entrée'], 'Choisir un résultat dans la loupe du panneau'],
+      [['~Maintenir l\'encoche ECO+ et glisser|sg'], 'Hauteur du panneau'],
+    ] },
+    { id: 'ecrire', nom: 'Écrire', m: 'messages', l: [
+      [['Ctrl', 'B'], 'Gras', '', null, 'm.b'], [['Ctrl', 'I'], 'Italique', '', null, 'm.i'], [['Ctrl', 'U'], 'Souligné', '', null, 'm.u'], [['Ctrl', 'Maj', 'S'], 'Barré', '', null, 'm.s'], [['Ctrl', 'E'], 'Bloc de code', '', null, 'm.code'],
+      [['Ctrl', 'Maj', 'H'], 'Spoil', '', null, 'm.spoil'], [['Ctrl', 'Maj', 'B'], 'Gros', '', null, 'm.gros'], [['Ctrl', 'Maj', 'A'], 'Arc-en-ciel', '', null, 'm.arc'],
+      [['Ctrl', 'Entrée'], 'Sortir d\'une balise', '', function () { return !ecoCeActif(); }],
+      [['Ctrl', 'Z'], 'Annuler (Moderne)'], [['Ctrl', 'Y'], 'Rétablir (Moderne)'],
+      [['→', '~au bout d\'une balise'], 'En sortir (Moderne)'], [['↓', '~au bout d\'un bloc de code'], 'En sortir'],
+    ] },
+    { id: 'galerie', nom: 'Galerie', m: 'images', l: [
+      [['←', '→'], 'Image précédente, suivante'], [['Début'], 'Première image'], [['Fin'], 'Dernière image'], [['Espace'], 'Lecture ou pause d\'une vidéo'], [['M'], 'Son de la vidéo', '', null, 'g.son'], [['G'], 'Tout voir en grille', '', null, 'g.grille'], [['Échap'], 'Fermer'],
+      [['~Molette|sm'], 'Zoom sur l\'image'], [['~Maintenir et glisser sur les côtés|sg'], 'Image précédente, suivante'], [['~Maintenir et glisser vers le haut|sg'], 'Tout voir en grille'], [['~Maintenir et glisser vers le bas|sg'], 'Fermer (depuis la grille : revenir à l\'image)'],
+    ] },
+    { id: 'editeur', nom: 'Éditeur', m: 'outils', l: [
+      [['Espace'], 'Lecture ou pause'], [['←', '→'], 'Image par image'], [['Maj', '←', '→'], 'Avancer ou reculer plus vite'], [['I'], 'Début de l\'extrait (vidéo)', '', null, 'e.debut'], [['O'], 'Fin de l\'extrait (vidéo)', '', null, 'e.fin'], [['M'], 'Son de l\'aperçu (vidéo)', '', null, 'e.son'],
+      [['C'], 'Cadrer', '', null, 'e.cadrer'], [['D'], 'Taille et forme (images)', '', null, 'e.taille'], [['R'], 'Tourner de 90°', '', null, 'e.tourner'], [['T'], 'Ajouter un texte', '', null, 'e.texte'],
+      [['Suppr'], 'Retirer le calque choisi'], [['Ctrl', 'D'], 'Dupliquer le calque choisi'], [['←', '↑', '↓', '→', '~calque choisi'], 'Le déplacer de 1 px (Maj : 10)'],
+      [['Ctrl', 'Z'], 'Annuler'], [['Ctrl', 'Y'], 'Rétablir'], [['Ctrl', '~molette|sm'], 'Zoom'], [['Entrée'], 'Envoyer'], [['Échap'], 'Fermer sans envoyer'],
+    ] },
+    { id: 'tegaki', nom: 'Tegaki', m: 'outils', l: [
+      [['B'], 'Crayon', '', null, 't.pencil'], [['P'], 'Stylo', '', null, 't.pen'], [['A'], 'Aérographe', '', null, 't.airbrush'], [['G'], 'Pot de peinture', '', null, 't.bucket'], [['T'], 'Trame', '', null, 't.tone'], [['I'], 'Pipette', '', null, 't.pipette'], [['E'], 'Gomme', '', null, 't.eraser'], [['W'], 'Baguette magique', '', null, 't.wand'], [['L'], 'Lasso', '', null, 't.lasso'], [['Suppr'], 'Effacer la sélection'], [['Ctrl', 'A', '~baguette ou lasso'], 'Tout sélectionner'], [['F'], 'Outil plus gros', '', null, 't.plus'], [['D'], 'Outil plus petit', '', null, 't.moins'],
+      [['V'], 'Zoom avant', '', null, 't.zoomplus'], [['C'], 'Zoom arrière', '', null, 't.zoommoins'], [['N'], 'Nouveau calque', '', null, 't.calque'],
+      [['Ctrl', 'Z'], 'Annuler'], [['Ctrl', 'Y'], 'Rétablir'], [['Ctrl', 'V'], 'Ajouter une image'],
+      [['←', '↑', '↓', '→'], 'Déplacer l\'image ajoutée de 1 px'], [['Maj', '~flèches|gauche haut bas droite'], 'La déplacer de 10 px'], [['Entrée'], 'Poser l\'image ajoutée'], [['Échap'], 'Annuler l\'image ajoutée'],
+      [['Maj', '~en tirant un point|sg'], 'Garder les proportions de l\'image'], [['Ctrl', '~en tirant un point|sg'], 'L\'agrandir depuis le centre'],
+    ] },
+    { id: 'autres', nom: 'Autres', t: 'Autres modules', l: [
+      [['~Survoler un pseudo'], 'Carte du membre', 'profil'], [['~Clic droit sur Actualiser|sd'], 'Ses réglages', 'actualisation'], [['~Maintenir la double flèche ↑ ou ↓|sg'], 'Défiler vite', 'pages'],
+      [['Ctrl', '~clic sur un tag|sg'], 'Ne garder que lui', 'recherche'], [['Maj', '~clic dans le calendrier|sg'], 'Choisir une période', 'recherche'],
+      [['Entrée', '~champ vide'], 'Résultat plus ancien', 'mpplus'], [['Maj', 'Entrée', '~champ vide'], 'Résultat plus récent', 'mpplus'],
+      [['Ctrl', 'V', '~sur un hébergeur'], 'Lui envoyer l\'image copiée', 'outils'], [['Ctrl', '~molette|sm'], 'Taille des stickers de la Collection', 'reactions'],
+      [['←', '→'], 'Page Médias : changer de page', 'shitbox'], [['Ctrl', 'S'], 'Enregistrer le thème', 'themes'],
+      [['Ctrl', 'Z'], 'Annuler (thème)', 'themes'], [['Ctrl', 'Y'], 'Rétablir (thème)', 'themes'], [['Ctrl', 'C'], 'Copier la couleur choisie', 'themes'], [['Ctrl', 'V'], 'Coller une couleur', 'themes'],
+    ] },
+  ];
+
+  const ECO_CMD_DESSINS = { appui: [20, 20, 'M20 6a14 14 0 1 1-.1 0'], haut: [20, 31, 'M20 21V5M13 12l7-7 7 7'], bas: [20, 9, 'M20 19v16M13 28l7 7 7-7'], cotes: [20, 20, 'M11 20H3M7 15l-5 5 5 5M29 20h8M33 15l5 5-5 5'], vert: [20, 20, 'M20 11V3M15 7l5-5 5 5M20 29v8M15 33l5 5 5-5'] };
+  const ECO_CMD_GESTES = [
+    ['Forum / ' + (ECO_MOINS ? 'ECO−' : 'ECO+'), [['vert', 'Maintenir l\'encoche ECO+ et glisser', 'Hauteur du panneau']]],
+    ['Modules', [
+      ['appui', 'Appui long sur un pseudo', 'Carte du membre', 'profil'], ['appui', 'Appui long sur Actualiser', 'Ses réglages', 'actualisation'], ['appui', 'Appui long sur un tag', 'Ne garder que lui', 'recherche'], ['appui', 'Maintenir la double flèche ↑ ou ↓', 'Défiler vite', 'pages'],
+      ['appui', 'Appui long sur une image', 'Taille, recherche, galerie', 'images'], ['appui', 'Appui long sur une image, puis ☺+', 'Réagir avec elle', 'reactions'],
+      ['cotes', 'Galerie : glisser sur les côtés', 'Image précédente, suivante', 'images'], ['haut', 'Galerie : glisser vers le haut', 'Tout voir en grille', 'images'], ['bas', 'Galerie : glisser vers le bas', 'Fermer', 'images'],
+    ]],
+  ];
+
+  const ECO_PLACES = ['Backquote Digit1 Digit2 Digit3 Digit4 Digit5 Digit6 Digit7 Digit8 Digit9 Digit0 Minus Equal', 'KeyQ KeyW KeyE KeyR KeyT KeyY KeyU KeyI KeyO KeyP BracketLeft BracketRight', 'KeyA KeyS KeyD KeyF KeyG KeyH KeyJ KeyK KeyL Semicolon Quote Backslash', 'IntlBackslash KeyZ KeyX KeyC KeyV KeyB KeyN KeyM Comma Period Slash', 'IntlYen IntlRo'].map(function (r) { return r.split(' '); });
+  const ECO_LETTRES = {
+    fr: { nom: 'AZERTY France', f: 'iso', at: ['altgr', 'Digit0'], morts: '^¨', b: ['²&é"\'(-è_çà)=', 'azertyuiop^$', 'qsdfghjklmù*', '<wxcvbn,;:!'], h: [' 1234567890°+', 'AZERTYUIOP¨£', 'QSDFGHJKLM%µ', '>WXCVBN?./§'] },
+    be: { nom: 'AZERTY Belgique', f: 'iso', at: ['altgr', 'Digit2'], morts: '^¨', b: ['²&é"\'(§è!çà)-', 'azertyuiop^$', 'qsdfghjklmùµ', '<wxcvbn,;:='], h: ['³1234567890°_', 'AZERTYUIOP¨*', 'QSDFGHJKLM%£', '>WXCVBN?./+'] },
+    us: { nom: 'QWERTY États-Unis', f: 'ansi', at: ['maj', 'Digit2'], morts: '', b: ['`1234567890-=', 'qwertyuiop[]', 'asdfghjkl;\'\\', '\\zxcvbnm,./'], h: ['~!@#$%^&*()_+', 'QWERTYUIOP{}', 'ASDFGHJKL:"|', '|ZXCVBNM<>?'] },
+    uk: { nom: 'QWERTY Royaume-Uni', f: 'iso', at: ['maj', 'Quote'], morts: '', b: ['`1234567890-=', 'qwertyuiop[]', 'asdfghjkl;\'#', '\\zxcvbnm,./'], h: ['¬!"£$%^&*()_+', 'QWERTYUIOP{}', 'ASDFGHJKL:@~', '|ZXCVBNM<>?'] },
+    ca: { nom: 'QWERTY Canada (français)', f: 'ansi', at: ['altgr', 'Digit2'], morts: '^¨¸`', b: ['#1234567890-=', 'qwertyuiop^¸', 'asdfghjkl;`<', '«zxcvbnm,.é'], h: ['|!"/$%?&*()_+', 'QWERTYUIOP^¨', 'ASDFGHJKL:`>', '»ZXCVBNM\'.É'] },
+    de: { nom: 'QWERTZ Allemagne', f: 'iso', at: ['altgr', 'KeyQ'], morts: '^´`', b: ['^1234567890ß´', 'qwertzuiopü+', 'asdfghjklöä#', '<yxcvbnm,.-'], h: ['°!"§$%&/()=?`', 'QWERTZUIOPÜ*', 'ASDFGHJKLÖÄ\'', '>YXCVBNM;:_'] },
+    ch: { nom: 'QWERTZ Suisse (français)', f: 'iso', at: ['altgr', 'Digit2'], morts: '^¨`', b: ['§1234567890\'^', 'qwertzuiopè¨', 'asdfghjkléà$', '<yxcvbnm,.-'], h: ['°+"*ç%&/()=?`', 'QWERTZUIOPü!', 'ASDFGHJKLöä£', '>YXCVBNM;:_'] },
+    jp: { nom: 'QWERTY Japon (かな)', f: 'jis', at: ['BracketLeft'], morts: '', b: [' 1234567890-^', 'qwertyuiop@[', 'asdfghjkl;:]', ' zxcvbnm,./', '¥\\'], h: [' !"#$%&\'() =~', 'QWERTYUIOP`{', 'ASDFGHJKL+*}', ' ZXCVBNM<>?', '|_'], kana: [' ぬふあうえおやゆよわほへ', 'たていすかんなにらせ゛゜', 'ちとしはきくまのりれけむ', ' つさそひこみもねるめ', 'ーろ'] },
+  };
+
+  const ECO_LETTRES_MAC = {
+    fr: { at: ['Backquote'], morts: '^¨`', b: ['@&é"\'(§è!çà)-', 'azertyuiop^$', 'qsdfghjklmù`', '<wxcvbn,;:='], h: ['#1234567890°_', 'AZERTYUIOP¨*', 'QSDFGHJKLM%£', '>WXCVBN?./+'] },
+    uk: { at: ['maj', 'Digit2'], b: ['§1234567890-=', 'qwertyuiop[]', 'asdfghjkl;\'\\', '`zxcvbnm,./'], h: ['±!@£$%^&*()_+', 'QWERTYUIOP{}', 'ASDFGHJKL:"|', '~ZXCVBNM<>?'] },
+    ca: { f: 'iso', at: ['maj', 'Digit2'], morts: '^¨', b: ['/1234567890-=', 'qwertyuiop^ç', 'asdfghjkl;èà', 'ùzxcvbnm,.é'], h: ['\\!@#$%?&*()_+', 'QWERTYUIOP¨Ç', 'ASDFGHJKL:ÈÀ', 'ÙZXCVBNM\'"É'] },
+    de: { at: ['altgr', 'KeyL'] },
+    ch: { at: ['altgr', 'KeyG'] },
+    jp: { b: [' 1234567890-^', 'qwertyuiop@[', 'asdfghjkl;:]', ' zxcvbnm,./', '¥_'], h: [' !"#$%&\'() =~', 'QWERTYUIOP`{', 'ASDFGHJKL+*}', ' ZXCVBNM<>?', '|_'] },
+  };
+  ECO_LETTRES_MAC.be = ECO_LETTRES_MAC.fr;
+
+  function ecoClavierMac() { const c = ecoReglages.clavier; return c && c.s ? c.s === 'mac' : ECO_CMD_MAC; }
+  function ecoClavierLettres(l) { return Object.assign({}, ECO_LETTRES[l], ecoClavierMac() ? ECO_LETTRES_MAC[l] : null); }
+  const ECO_FORMES = { iso: ['ISO', 'Europe : grande touche Entrée, touche < à côté de Maj'], ansi: ['ANSI', 'États-Unis : Entrée plate, longue touche Maj'], jis: ['JIS', 'Japon : touches 変換 et かな, barre d\'espace courte'] };
+  let ecoLettresVues = null;
+
+  function ecoClavierChoix() {
+    const c = ecoReglages.clavier || {}, l = ECO_LETTRES[c.l] ? c.l : ecoLettresVues || 'fr';
+    const f = l === 'jp' ? 'jis' : ECO_FORMES[c.f] && c.f !== 'jis' ? c.f : ecoClavierLettres(l).f;
+    return { f: f, l: l, auto: !ECO_LETTRES[c.l] };
+  }
+  function ecoClavierChoisir(quoi, v) {
+    const c = Object.assign({}, ecoReglages.clavier);
+    if (quoi === 's') c.s = v;
+    else if (quoi === 'l') { delete c.f; if (v) c.l = v; else delete c.l; }
+    else if (v === 'jis') { delete c.f; c.l = 'jp'; }
+    else { if (ecoClavierChoix().l === 'jp') { if (ecoLettresVues && ecoLettresVues !== 'jp') delete c.l; else c.l = 'fr'; } c.f = v; }
+    if (Object.keys(c).length) ecoReglages.clavier = c; else delete ecoReglages.clavier;
+    ecoEcrire(ecoReglages);
+    ecoSch.neuf = true;
+    ecoTouchesPoser();
+    ecoSch.neuf = false;
+  }
+  function ecoClavierDeviner() {
+    try {
+      const k = navigator.keyboard;
+      if (!k || !k.getLayoutMap) return;
+      k.getLayoutMap().then(function (m) {
+        const g = function (x) { return m.get(x) || ''; };
+        const l = g('KeyQ') === 'a' ? (g('Equal') === '-' && !ECO_CMD_MAC ? 'be' : 'fr') : g('KeyY') === 'z' ? (g('Minus') === 'ß' ? 'de' : 'ch') : g('KeyQ') !== 'q' ? null : g('BracketLeft') === '@' ? 'jp' : g('Slash') === 'é' ? 'ca' : g('Backslash') === '#' || g('Backquote') === '§' || g('IntlBackslash') === '§' ? 'uk' : 'us';
+        if (!l || l === ecoLettresVues) return;
+        ecoLettresVues = l;
+        if (ecoClavierChoix().auto) document.dispatchEvent(new Event('eco-touches'));
+      }, function () {  });
+    } catch (e) {  }
+  }
+
+  function ecoClavierSigne(code, maj) {
+    const L = ecoClavierLettres(ecoClavierChoix().l);
+    for (let r = 0; r < ECO_PLACES.length; r++) {
+      const i = ECO_PLACES[r].indexOf(code), t = L[maj ? 'h' : 'b'][r];
+      if (i !== -1) { const x = t ? Array.from(t)[i] : ' '; return x === ' ' ? null : x; }
+    }
+    return null;
+  }
+
+  function ecoClavierPlace(t) {
+    if (t === '−') t = '-';
+    const L = ecoClavierLettres(ecoClavierChoix().l), v = t.toLowerCase();
+    if (t === '@') return L.at;
+    for (let n = 0; n < 2; n++) {
+      for (let r = 0; r < ECO_PLACES.length; r++) {
+        const i = Array.from((n ? L.h : L.b)[r] || '').findIndex(function (x) { return (n ? x : x.toLowerCase()) === (n ? t : v); });
+        if (i !== -1) return n ? ['maj', ECO_PLACES[r][i]] : [ECO_PLACES[r][i]];
+      }
+    }
+    return [];
+  }
+  function ecoClavier() {
+    const C = ecoClavierChoix(), L = ecoClavierLettres(C.l), mac = ecoClavierMac(), iso = C.f !== 'ansi', jis = C.f === 'jis', c = 'Ctrl', maj = mac ? '⇧ Maj' : 'Maj', v = [['', 0.5]];
+    const N = function (t) { return t.split(' ').map(function (x) { return [x, 1, x]; }); };
+    const P = function (code, larg) {
+      const b = ecoClavierSigne(code), h = ecoClavierSigne(code, true), r = ECO_PLACES.findIndex(function (x) { return x.indexOf(code) !== -1; });
+      let t = b && h && b.toUpperCase() === h ? h : [b, h].filter(function (x, i, a) { return x && a.indexOf(x) === i; }).join(' ');
+      if (L.at.indexOf(code) !== -1 && t.indexOf('@') === -1) t += ' @';
+      const kana = jis && L.kana && Array.from(L.kana[r] || '')[ECO_PLACES[r].indexOf(code)];
+      return [t || '\u00a0', larg || 1, code, kana && kana !== ' ' ? { kana: kana } : null];
+    };
+    const R = function (n, de, a) { return ECO_PLACES[n].slice(de, a).map(function (x) { return P(x); }); };
+    const altd = /^(us|jp)$/.test(C.l) ? 'Alt' : 'Alt Gr';
+    return [[
+      [['Échap', 1.5, 'esc']].concat(v, N('F1 F2 F3 F4'), v, N('F5 F6 F7 F8'), v, N('F9 F10 F11 F12')),
+      jis && mac ? [P('Digit1', 1.5)].concat(R(0, 2), [P('IntlYen'), ['⌫', 1.5]]) : (jis ? [['半角', 1]] : R(0, 0, 1)).concat(R(0, 1), jis ? [P('IntlYen'), ['←—', 1]] : [[mac ? '⌫' : 'Retour', 2]]),
+      [[mac ? '⇥' : 'Tab', 1.5]].concat(R(1, 0), iso ? [['Entrée', 1.5, 'ent', { ent: 'haut' }]] : [P('Backslash', 1.5)]),
+      [[mac ? (jis ? '⌃' : '⇪') : jis ? '英数' : 'Verr. Maj', 1.75]].concat(R(2, 0, 11), iso ? [P('Backslash'), ['\u00a0', 1.25, 'ent', { ent: 'bas' }]] : [['Entrée', 2.25, 'ent']]),
+      [[maj, C.f === 'iso' ? 1.25 : 2.25, 'maj']].concat(R(3, C.f === 'iso' ? 0 : 1), jis ? [P('IntlRo'), [maj, 1.75, 'maj']] : [[maj, 2.75, 'maj']]),
+      mac && jis ? [['⇪', 1], ['⌥', 1.25, 'altgr'], ['⌘', 1.5, 'ctrl'], ['英数', 1.25], ['Espace', 5, 'esp'], ['かな', 1.25], ['⌘', 1.5, 'ctrl'], ['⌥', 1.25, 'altgr'], ['fn', 1]]
+        : mac ? [['fn', 1], ['⌃', 1], ['⌥', 1.25, 'altgr'], ['⌘', 1.5, 'ctrl'], ['Espace', 6, 'esp'], ['⌘', 1.5, 'ctrl'], ['⌥', 1.25, 'altgr'], ['⌃', 1.5]]
+        : jis ? [[c, 1.5, 'ctrl'], ['Win', 1], ['Alt', 1.25], ['無変換', 1.25], ['Espace', 3.75, 'esp'], ['変換', 1.25], ['かな', 1.25], [altd, 1.25, 'altgr'], ['Menu', 1], [c, 1.5, 'ctrl']]
+        : [[c, 1.5, 'ctrl'], ['Win', 1.25], ['Alt', 1.25], ['Espace', 6.25, 'esp'], [altd, 1.5, 'altgr'], ['Menu', 1.25], [c, 2, 'ctrl']],
+    ], [
+      [['Début', 1, 'debut'], ['Fin', 1, 'fin']], [['Suppr', 1, 'suppr']], [['', 1]], [['', 1], ['↑', 1, 'haut'], ['', 1]], [['←', 1, 'gauche'], ['↓', 1, 'bas'], ['→', 1, 'droite']],
+    ]];
+  }
+
+  function ecoClavierHabiller(e, k) {
+    const o = k[3];
+    if (!o) return;
+    if (o.ent) { e.setAttribute('data-ent', o.ent); if (o.ent === 'bas') { e.setAttribute('aria-hidden', 'true'); if (e.tagName === 'BUTTON') e.tabIndex = -1; } }
+    if (o.kana) { const i = ecoAideEl('i', 'eco-cmd-kana', o.kana); i.lang = 'ja'; i.setAttribute('aria-hidden', 'true'); e.appendChild(i); }
+  }
+  ecoClavierDeviner();
+  const ecoCmd = { mode: null, ctx: 'forum' };
+  document.addEventListener('eco-touches', function () { document.querySelectorAll('.eco-aide .eco-cmd').forEach(function (s) { s.replaceWith(ecoCmdSection()); }); });
+  function ecoCmdNomModule(id) { return (ECO_MODULES.filter(function (m) { return m.id === id; })[0] || {}).nom || ''; }
+  function ecoCmdLignes(c) {
+    return c.l.filter(function (x) { return !x[3] || x[3](); }).map(function (x) {
+      const t = x[4] && ECO_TOUCHES.find(function (y) { return y[0] === x[4]; }), k = t && ecoTouche(x[4]);
+      return !t || k === t[3] ? x : [k ? ecoToucheMots(k) : ['~désactivé'], x[1], x[2], x[3], x[4]];
+    });
+  }
+  function ecoCmdMot(t) { return t.charAt(0) === '~' ? t.slice(1).split('|')[0] : t === 'Ctrl' && ecoClavierMac() ? '⌘' : t; }
+  function ecoCmdCodes(l) {
+    return [].concat.apply([], l[0].map(function (t) { return t.charAt(0) === '~' ? (t.split('|')[1] || '').split(' ').filter(Boolean) : ECO_CMD_CODES[t] || ecoClavierPlace(t); }));
+  }
+
+  function ecoCmdCoupe(ctx, l) {
+    const id = l[2] || ctx.m;
+    if (id && ecoAideEtat(id) !== 'Actif') return ecoCmdNomModule(id);
+    if (ctx.id === 'editeur' && ecoAideEtat('uploads') !== 'Actif') return ecoCmdNomModule('uploads');
+    if (ctx.id === 'forum') return l[1] === 'Cheat sheet des raccourcis' && !ecoFicheActive() ? 'Cheat sheet des raccourcis' : l[1] === 'Poster ton message' && !ecoCeActif() ? 'Ctrl + Entrée pour poster' : l[1] === 'Choisir un pseudo' && !ecoPingsActif() ? 'Suggestions de pseudos' : '';
+    return '';
+  }
+
+  function ecoCmdFiches() {
+    const nom = function (id) { return id ? ' (' + ecoCmdNomModule(id) + ')' : ''; };
+    return ECO_COMMANDES.map(function (c) {
+      return { q: 'Raccourcis : ' + (c.t || c.nom), m: c.m, tab: ecoCmdLignes(c).map(function (l) {
+        return [l[0].map(function (t, i) { return (i && /^(Ctrl|Maj)$/.test(l[0][i - 1]) ? '+ ' : '') + ecoCmdMot(t); }).join(' '), l[1] + nom(l[2])];
+      }) };
+    }).concat([{ q: 'Changer un raccourci', a: ['Paramètres, « Raccourcis » ouvre le schéma de contrôle : clique sur une action, puis appuie sur la nouvelle touche ou clique dessus. Si elle est déjà prise, les deux actions échangent leurs touches.', 'Pour revenir en arrière : ⟲ à côté du raccourci, « Remettre » pour toute la section, ou « Tout remettre par défaut ».', 'Plusieurs jeux de touches (PC, Mac, dessin…) : bouton « Profil » du schéma, puis « Nouveau profil ». Chaque profil garde ses touches et son clavier.', 'Aucun raccourci d\'origine ne demande un pavé numérique. Tu peux quand même en choisir une touche : appuie dessus. Un chiffre ou un signe marche alors depuis le pavé et depuis le reste du clavier.', 'Mise en forme, Éditeur, Tegaki et cheat sheet seulement : Échap, Entrée, les flèches et Ctrl + Z / Y restent les mêmes.'], b: ['Ouvrir le schéma de contrôle', { schema: true }] }, { q: 'Gestes au doigt', tab: [].concat.apply([], ECO_CMD_GESTES.map(function (g) { return g[1].map(function (x) { return [x[1], x[2] + nom(x[3])]; }); })) }]);
+  }
+  function ecoCmdPastille(id) { return id && ecoAideEtat(id) !== 'Actif' ? ecoAideEl('span', 'eco-aide-etat', ecoCmdNomModule(id) + ' coupé') : null; }
+  function ecoCmdBouton(classe, texte, actif, faire) {
+    const b = ecoAideEl('button', classe, texte);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', String(actif));
+    b.addEventListener('click', faire);
+    return b;
+  }
+  function ecoCmdSection() {
+    if (!ecoCmd.mode) ecoCmd.mode = window.matchMedia && matchMedia('(hover: none) and (pointer: coarse)').matches ? 'doigt' : 'clavier';
+    const s = ecoAideEl('section', 'eco-aide-section eco-cmd'), h = ecoAideEl('div', 'eco-aide-titre'), modes = ecoAideEl('div', 'eco-cmd-modes');
+
+    const redessiner = function (quoi) { const n = ecoCmdSection(); n.setAttribute('data-neuf', ''); s.replaceWith(n); const b = n.querySelector('.' + quoi + '[aria-pressed=true]'); if (b) b.focus({ preventScroll: true }); };
+    h.appendChild(ecoAideEl('h2', '', 'Commandes'));
+    modes.setAttribute('role', 'group');
+    modes.setAttribute('aria-label', 'Appareil');
+    [['clavier', 'Clavier et souris'], ['doigt', 'Au doigt']].forEach(function (m) {
+      modes.appendChild(ecoCmdBouton('eco-cmd-mode', m[1], ecoCmd.mode === m[0], function () { ecoCmd.mode = m[0]; redessiner('eco-cmd-mode'); }));
+    });
+    h.appendChild(modes);
+    s.appendChild(h);
+    if (ecoCmd.mode === 'doigt') ecoCmdDoigt(s); else ecoCmdClavier(s, redessiner);
+    return s;
+  }
+  function ecoCmdDoigt(s) {
+    ECO_CMD_GESTES.forEach(function (g) {
+      const l = ecoAideEl('div', 'eco-cmd-liste');
+      s.append(ecoAideEl('h3', '', g[0]), l);
+      g[1].forEach(function (x) {
+        const c = ecoAideEl('div', 'eco-cmd-geste'), d = ECO_CMD_DESSINS[x[0]], i = ecoAideEl('span', 'eco-cmd-dessin'), t = ecoAideEl('span', 'eco-cmd-effet');
+        i.innerHTML = '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="' + d[0] + '" cy="' + d[1] + '" r="5.5" fill="currentColor"/><path d="' + d[2] + '"/></svg>';
+        t.append(ecoAideEl('small', '', x[1]), ecoAideEl('b', '', x[2] + (x[3] ? ' (' + ecoCmdNomModule(x[3]) + ')' : '')));
+        c.append(i, t);
+        const p = ecoCmdPastille(x[3]);
+        if (p) { p.textContent = 'Coupé'; c.appendChild(p); }
+        l.appendChild(c);
+      });
+    });
+  }
+
+  function ecoCmdClavier(s, redessiner) {
+    const ctx = ECO_COMMANDES.filter(function (c) { return c.id === ecoCmd.ctx; })[0], lignes = ecoCmdLignes(ctx);
+    const groupes = ecoAideEl('div', 'eco-cmd-groupes');
+    [['Forum / ' + (ECO_MOINS ? 'ECO−' : 'ECO+'), ECO_COMMANDES.slice(0, 1)], ['Modules', ECO_COMMANDES.slice(1)]].forEach(function (g) {
+      const d = ecoAideEl('div'), z = ecoAideEl('div', 'eco-cmd-puces');
+      d.setAttribute('role', 'group');
+      d.setAttribute('aria-label', g[0]);
+      g[1].forEach(function (c) { z.appendChild(ecoCmdBouton('eco-cmd-puce', c.nom, c === ctx, function () { ecoCmd.ctx = c.id; redessiner('eco-cmd-puce'); })); });
+      d.append(ecoAideEl('div', 'eco-cmd-nom', g[0]), z);
+      groupes.appendChild(d);
+    });
+    const ouvrir = ecoCmdBouton('eco-aide-btn eco-cmd-modifier', 'Voir le schéma de contrôle', false, function () { ecoSchemaOuvrir(ctx.id); });
+    ouvrir.removeAttribute('aria-pressed');
+    ouvrir.title = 'Les touches sur un clavier dessiné, et pour les changer';
+    const titre = ecoAideEl('h3', '', ctx.t || ctx.nom), p = ecoCmdPastille(ctx.m), liste = ecoAideEl('div', 'eco-cmd-liste');
+    if (ctx.m) titre.appendChild(ecoAideEl('small', '', ecoCmdNomModule(ctx.m)));
+    if (p) titre.appendChild(p);
+    lignes.forEach(function (l) {
+      const b = ecoAideEl('div', 'eco-cmd-ligne'), k = ecoAideEl('span', 'eco-cmd-combi'), e = ecoAideEl('span', 'eco-cmd-effet', l[1]);
+      l[0].forEach(function (t) { k.append(ecoAideEl(t.charAt(0) === '~' ? 'span' : 'kbd', '', ecoCmdMot(t)), ' '); });
+      if (l[2]) e.appendChild(ecoAideEl('small', '', ecoCmdNomModule(l[2]) + (ecoAideEtat(l[2]) !== 'Actif' ? ' (coupé)' : '')));
+      b.append(k, e);
+      if (ecoCmdCoupe(ctx, l)) b.setAttribute('data-coupe', '');
+      liste.appendChild(b);
+    });
+    const rang = ecoAideEl('div', 'eco-cmd-tete');
+    rang.append(titre, ouvrir);
+    s.append(groupes, rang, liste);
+  }
+
+  const ecoSch = { dlg: null, g: 'ecrire', sel: null, vu: -1, maj: false, dit: '', pose: '', suite: null, prof: null };
+
+  function ecoSchSigne(code, maj) {
+    const b = ecoClavierSigne(code), x = maj && !/^[a-z]$/.test(b || '') ? ecoClavierSigne(code, true) : b;
+    return x && ecoClavierLettres(ecoClavierChoix().l).morts.indexOf(x) === -1 ? x.toLowerCase() : null;
+  }
+  function ecoSchMots(c) { return ecoToucheMots(c).map(ecoCmdMot).join(' + ') || 'aucune touche'; }
+  function ecoSchemaFermer() {
+    const d = ecoSch.dlg;
+    if (!d) return;
+    ecoSch.dlg = ecoSch.sel = ecoSch.prof = null;
+    ecoToucheEcoute = null;
+    if (d.open) d.close();
+    d.remove();
+    if (ecoSch.suite) ecoSch.suite();
+  }
+  function ecoSchPoser(c) {
+    const t = ecoSch.sel, avant = ecoTouche(t[0]);
+    ecoSch.sel = null;
+    ecoSch.pose = c;
+    const autre = ecoToucheMettre(t[0], c);
+    ecoSch.dit = '« ' + t[2] + ' » : ' + ecoSchMots(c) + '.' + (autre ? ' Échange : « ' + autre[2] + ' » passe sur ' + ecoSchMots(avant) + '.' : '');
+    ecoSchemaDessiner();
+    ecoSch.pose = '';
+  }
+  function ecoSchChoisir(t) {
+    ecoSch.sel = t;
+    ecoSch.prof = null;
+    ecoSch.vu = -1;
+    ecoSch.maj = !!t && (/shift\+/.test(ecoTouche(t[0])) || ecoCmdCodes([ecoToucheMots(ecoTouche(t[0]))]).indexOf('maj') !== -1);
+    ecoSch.dit = '';
+    ecoSchemaDessiner();
+  }
+  function ecoSchTouche(e) {
+    const S = ecoSch;
+    if (!S.dlg || !S.dlg.isConnected || !S.dlg.open) { ecoSchemaFermer(); return; }
+    e.stopImmediatePropagation();
+    if (e.key === 'Escape') { e.preventDefault(); if (S.sel || S.vu >= 0 || S.prof) ecoSchChoisir(null); else ecoSchemaFermer(); return; }
+    if (!S.sel || /^(Tab|Enter| )$/.test(e.key)) return;
+    e.preventDefault();
+    if (e.repeat || /^(Control|Shift|Alt|AltGraph|Meta|CapsLock)$/.test(e.key)) return;
+    if (/^(Delete|Backspace)$/.test(e.key)) { ecoSchPoser(''); return; }
+    const c = ecoToucheCombi(e), ecrire = /^(ecrire|forum)$/.test(S.g);
+    if ((e.altKey && !(e.getModifierState && e.getModifierState('AltGraph'))) || !ecoToucheValable(S.sel, c)) {
+      const deja = S.g === 'forum' && ecoToucheEcrire(c);
+      S.dit = deja ? ecoSchMots(c) + ' sert déjà à « ' + deja[2] + ' ».' : ecrire && ECO_TOUCHES_NON.test(c) ? ecoSchMots(c) + ' est réservé au navigateur ou à l\'écriture.' : ecrire ? 'Il faut ' + ecoCmdMot('Ctrl') + ' et une lettre (avec Maj si tu veux).' : 'Cette touche ne peut pas servir : prends une lettre, un chiffre ou un signe.';
+      ecoSchemaDessiner();
+      return;
+    }
+    ecoSchPoser(c);
+  }
+
+  function ecoSchProfils(bouton) {
+    const S = ecoSch, P = ecoProfils(), O = S.prof, boite = ecoAideEl('div', 'eco-sch-prof');
+    const etat = function (o, foc) { S.sel = null; S.vu = -1; S.prof = o; ecoSchemaDessiner(); const f = foc && S.dlg.querySelector('[data-foc="' + foc + '"]'); if (f) { f.focus(); if (f.select) f.select(); } };
+    const poser = function (liste, i, dit, neuf) { S.sel = null; S.vu = -1; S.prof = null; S.dit = dit; S.neuf = !!neuf; ecoProfilsPoser(liste, i); S.neuf = false; const b = S.dlg.querySelector('[data-foc=profils]'); if (b) b.focus({ preventScroll: true }); };
+    const tete = bouton('eco-sch-prof-b', '', null, 'profils', function () { if (O) ecoSchChoisir(null); else etat({}); });
+    tete.setAttribute('aria-expanded', String(!!O));
+    tete.append(ecoAideEl('small', '', 'Profil'), ecoAideEl('b', '', P.liste[P.i].nom), ecoAideEl('i', '', '▾'));
+    boite.appendChild(tete);
+    if (!O) return boite;
+    const menu = ecoAideEl('div', 'eco-sch-prof-menu');
+    if (!S.dlg.querySelector('.eco-sch-prof-menu')) menu.setAttribute('data-neuf', '');
+    const saisie = function (valeur, ok, faire) {
+      const f = document.createElement('form'), z = document.createElement('input'), b = ecoAideEl('button', 'eco-sch-b', ok);
+      z.type = 'text'; z.maxLength = 30; z.value = valeur; z.placeholder = 'Nom du profil'; z.autocomplete = 'off';
+      z.setAttribute('aria-label', 'Nom du profil');
+      z.setAttribute('data-foc', 'prof-nom');
+      b.type = 'submit';
+      f.append(z, b, bouton('eco-sch-b', 'Annuler', null, 'prof-non', function () { etat({}, 'profils'); }));
+      f.addEventListener('submit', function (e) { e.preventDefault(); const n = z.value.trim(); if (n) faire(n); else z.focus(); });
+      return f;
+    };
+    P.liste.forEach(function (p, i) {
+      const ici = i === P.i, ouvert = O.i === i, rang = ecoAideEl('div', 'eco-sch-prof-rang'), t = p.touches || {}, n = ECO_TOUCHES.filter(function (x) { return typeof t[x[0]] === 'string' && t[x[0]] !== x[3]; }).length;
+      const cl = p.clavier || {}, clavier = ((cl.s ? cl.s === 'mac' : ECO_CMD_MAC) ? 'Mac' : 'Windows') + ', ' + ECO_LETTRES[ECO_LETTRES[cl.l] ? cl.l : ecoLettresVues || 'fr'].nom;
+      if (ouvert && O.quoi === 'nom') { menu.appendChild(saisie(p.nom, 'Renommer', function (nom) { const l = P.liste.slice(); l[i] = Object.assign({}, p, { nom: nom }); poser(l, P.i, 'Profil renommé : « ' + nom + ' ».'); })); return; }
+      const b = bouton('eco-sch-prof-l', '', ici, 'prof:' + i, function () { if (ici) ecoSchChoisir(null); else poser(P.liste, i, 'Profil « ' + p.nom + ' » utilisé.', true); });
+      const nom = ecoAideEl('span');
+      nom.append(ecoAideEl('b', '', p.nom), ecoAideEl('small', '', clavier), ecoAideEl('small', '', n ? n + (n > 1 ? ' touches changées' : ' touche changée') : 'touches d\'origine'));
+      b.appendChild(nom);
+      if (ici) b.appendChild(ecoAideEl('em', '', 'Utilisé'));
+      const plus = bouton('eco-sch-prof-p', '⋮', null, 'prof-plus:' + i, function () { etat(ouvert ? {} : { i: i, quoi: 'menu' }); });
+      plus.setAttribute('aria-label', 'Actions du profil ' + p.nom);
+      plus.setAttribute('aria-expanded', String(ouvert));
+      rang.append(b, plus);
+      menu.appendChild(rang);
+      if (!ouvert) return;
+      const bas = ecoAideEl('div', 'eco-sch-prof-bas');
+      if (O.quoi === 'suppr') bas.append(ecoAideEl('span', '', 'Supprimer « ' + p.nom + ' » ?'), bouton('eco-sch-b', 'Supprimer', null, 'prof-oui', function () {
+        const l = P.liste.filter(function (x, j) { return j !== i; });
+        poser(l, ici ? Math.max(0, i - 1) : P.i - (i < P.i ? 1 : 0), 'Profil « ' + p.nom + ' » supprimé.' + (ici ? ' « ' + l[Math.max(0, i - 1)].nom + ' » est utilisé.' : ''), ici);
+      }), bouton('eco-sch-b', 'Annuler', null, 'prof-non', function () { etat({}, 'profils'); }));
+      else {
+        bas.append(bouton('eco-sch-b', 'Renommer', null, 'prof-ren', function () { etat({ i: i, quoi: 'nom' }, 'prof-nom'); }),
+          bouton('eco-sch-b', 'Dupliquer', null, 'prof-dup', function () { const l = P.liste.slice(), c = JSON.parse(JSON.stringify(p)); c.nom = p.nom.slice(0, 22) + ' (copie)'; l.splice(i + 1, 0, c); poser(l, i + 1, 'Profil « ' + c.nom + ' » créé et utilisé.', true); }));
+        if (P.liste.length > 1) bas.append(bouton('eco-sch-b', 'Supprimer', null, 'prof-sup', function () { etat({ i: i, quoi: 'suppr' }, 'prof-non'); }));
+      }
+      menu.appendChild(bas);
+    });
+    if (O.quoi === 'neuf') menu.appendChild(saisie('', 'Créer', function (nom) { poser(P.liste.concat([{ nom: nom }]), P.liste.length, 'Profil « ' + nom + ' » créé et utilisé : il part des touches d\'origine.', true); }));
+    else menu.appendChild(bouton('eco-sch-b eco-sch-prof-neuf', '+ Nouveau profil', null, 'prof-neuf', function () { etat({ quoi: 'neuf' }, 'prof-nom'); }));
+    boite.appendChild(menu);
+    return boite;
+  }
+  function ecoSchemaOuvrir(groupe) {
+    ecoSchemaFermer();
+    ecoAideStyle();
+    const d = document.createElement('dialog');
+    d.className = 'eco-aide eco-sch';
+    d.setAttribute('data-eco-ui', '');
+    d.setAttribute('aria-label', 'Schéma de contrôle');
+    d.addEventListener('click', function (e) { if (e.target === d) ecoSchemaFermer(); else if (ecoSch.prof && d.contains(e.target) && !e.target.closest('.eco-sch-prof')) ecoSchChoisir(null); });
+    d.addEventListener('close', ecoSchemaFermer);
+    ecoSch.dlg = d;
+    ecoSch.sel = null;
+    ecoSch.dit = '';
+    ecoSch.vu = -1;
+    if (ECO_COMMANDES.some(function (c) { return c.id === groupe; })) ecoSch.g = groupe;
+    ecoSchemaDessiner();
+    document.body.appendChild(d);
+    d.showModal();
+    ecoToucheEcoute = ecoSchTouche;
+    const b = d.querySelector('.eco-cmd-puce[aria-pressed=true]');
+    if (b) b.focus({ preventScroll: true });
+  }
+  document.addEventListener('eco-touches', function () { if (ecoSch.dlg && ecoSch.dlg.open) ecoSchemaDessiner(); });
+  function ecoSchemaDessiner() {
+    const S = ecoSch, d = S.dlg, sel = S.sel, ecrire = /^(ecrire|forum)$/.test(S.g);
+    if (!d) return;
+    const vieux = d.querySelector('.eco-cmd-cadre'), defile = vieux ? vieux.scrollLeft : 0, haut = d.firstChild ? d.firstChild.scrollTop : 0;
+    const foc = d.contains(document.activeElement) && document.activeElement.getAttribute('data-foc');
+    const ctx = ECO_COMMANDES.find(function (c) { return c.id === S.g; });
+
+    const lignes = ecoCmdLignes({ l: ctx.l.map(function (l) { return ctx.id === 'forum' ? [l[0], l[1], l[2], null, l[4]] : l; }) }).map(function (l) {
+      return { l: l, t: l[4] ? ECO_TOUCHES.find(function (t) { return t[0] === l[4]; }) : null, coupe: ecoCmdCoupe(ctx, l), codes: ecoCmdCodes(l) };
+    });
+    const voir = function (i) { const v = S.vu === i ? -1 : i; ecoSchChoisir(null); S.vu = v; ecoSchemaDessiner(); };
+    const prendre = function (i) { if (lignes[i].t && !lignes[i].coupe) ecoSchChoisir(lignes[i].t === S.sel ? null : lignes[i].t); else voir(i); };
+    const vue = !sel && lignes[S.vu];
+    const corps = ecoAideEl('div', 'eco-sch-corps'), tete = ecoAideEl('div', 'eco-sch-tete'), puces = ecoAideEl('div', 'eco-cmd-puces');
+    const bouton = function (classe, texte, actif, cle, faire) { const b = ecoCmdBouton(classe, texte, actif, faire); if (actif === null) b.removeAttribute('aria-pressed'); b.setAttribute('data-foc', cle); return b; };
+    puces.setAttribute('role', 'group');
+    puces.setAttribute('aria-label', 'Où');
+    ECO_COMMANDES.forEach(function (c) {
+      const b = bouton('eco-cmd-puce', c.id === 'forum' ? 'Forum' : c.nom, c === ctx, 'g:' + c.id, function () { S.g = c.id; ecoSchChoisir(null); });
+      b.appendChild(ecoAideEl('small', '', c.id === 'forum' ? (ECO_MOINS ? 'et ECO−' : 'et ECO+') : c.m ? ecoCmdNomModule(c.m) : 'modules'));
+      if (c.l.every(function (l) { return ecoCmdCoupe(c, l); })) b.setAttribute('data-coupe', '');
+      puces.appendChild(b);
+    });
+    const x = bouton('eco-sch-x', '✕', null, 'x', ecoSchemaFermer);
+    x.setAttribute('aria-label', 'Fermer');
+    tete.append(ecoAideEl('h2', '', 'Schéma de contrôle'), puces, ecoSchProfils(bouton), x);
+
+    const barre = ecoAideEl('div', 'eco-sch-barre'), dit = ecoAideEl('div', 'eco-sch-dit');
+    dit.setAttribute('role', 'status');
+    if (sel) {
+      barre.setAttribute('data-sel', '');
+      dit.append(ecoAideEl('b', '', sel[2]), ' : ' + (S.dit || 'appuie sur la nouvelle touche' + (ecrire ? ' avec ' + ecoCmdMot('Ctrl') : '') + ', ou clique dessus.'));
+      const c = ecoTouche(sel[0]);
+      barre.append(dit);
+      if (c !== sel[3]) barre.append(bouton('eco-sch-b', '⟲ Remettre ' + ecoSchMots(sel[3]), null, 'raz', function () { ecoSchPoser(sel[3]); }));
+      if (c) barre.append(bouton('eco-sch-b', 'Désactiver', null, 'off', function () { ecoSchPoser(''); }));
+      barre.append(bouton('eco-sch-b', 'Annuler', null, 'non', function () { ecoSchChoisir(null); }));
+    } else {
+      const change = lignes.some(function (x) { return x.t && !x.coupe; }), tous = !vue && lignes[0].coupe && lignes.every(function (x) { return x.coupe === lignes[0].coupe; }) ? lignes[0] : null, off = vue && vue.coupe ? vue : tous;
+      if (vue) dit.append(ecoAideEl('b', '', vue.l[1]), ' : ' + (off ? off.coupe + ' est coupé, ce raccourci ne fait rien.' : 'ce raccourci ne se change pas.'));
+      else dit.textContent = S.dit || (off ? off.coupe + ' est coupé : ses raccourcis ne font rien.' : change ? 'Clique sur une action ou sur une touche allumée, puis choisis sa nouvelle touche.' : 'Ces raccourcis ne se changent pas. Clique sur une ligne pour voir ses touches.');
+      barre.append(dit);
+      if (off && ecoPanneauAller) barre.append(bouton('eco-sch-b', 'Où l\'activer', null, 'ou', function () {
+        const m = ECO_MODULES.find(function (y) { return y.nom === off.coupe; });
+        ecoSchemaFermer();
+        if (m) ecoPanneauAller({ onglet: 'modules', module: m.groupe || m.id }); else ecoPanneauAller({ onglet: 'tweaks', ligne: true }, off.coupe);
+      }));
+
+      const ici = lignes.filter(function (x) { return x.t && ecoTouche(x.t[0]) !== x.t[3]; }).map(function (x) { return x.t[0]; }), nom = ctx.t || ctx.nom;
+      if (ici.length) barre.append(bouton('eco-sch-b', '⟲ Remettre « ' + nom + ' »', null, 'section', function () {
+        const l = Object.assign({}, ecoReglages.touches);
+        ici.forEach(function (id) { delete l[id]; });
+        if (Object.keys(l).length) ecoReglages.touches = l; else delete ecoReglages.touches;
+        S.dit = '« ' + nom + ' » : touches d\'origine remises.';
+        ecoEcrire(ecoReglages);
+        ecoTouchesPoser();
+      }));
+      if (ECO_TOUCHES.some(function (t) { return ici.indexOf(t[0]) === -1 && ecoTouche(t[0]) !== t[3]; })) barre.append(bouton('eco-sch-b', 'Tout remettre par défaut', null, 'tout', function () { S.dit = 'Toutes les touches sont celles d\'origine.'; delete ecoReglages.touches; ecoEcrire(ecoReglages); ecoTouchesPoser(); }));
+    }
+
+    const prises = {}, fixes = {}, tenues = {}, cadre = ecoAideEl('div', 'eco-cmd-cadre'), plateau = ecoAideEl('div', 'eco-cmd-plateau');
+    lignes.forEach(function (x, i) {
+      x.codes.forEach(function (k) {
+        if (/^(ctrl|maj|altgr)$/.test(k)) { if (vue ? vue === x : !x.coupe) tenues[k] = true; return; }
+        if (x.t && !x.coupe) (prises[k] || (prises[k] = [])).push(x.t); else (fixes[k] || (fixes[k] = [])).push(i);
+      });
+    });
+    ecoClavier().forEach(function (bloc, n) {
+      const B = ecoAideEl('div', 'eco-cmd-bloc' + (n ? ' eco-cmd-fleches' : ''));
+      bloc.forEach(function (rang) {
+        const R = ecoAideEl('div', 'eco-cmd-rang');
+        rang.forEach(function (k) {
+          const ici = prises[k[2]] || [], signe = ecoSchSigne(k[2], !!sel && S.maj), combi = signe && (ecrire ? 'ctrl+' : '') + (S.maj && /^[a-z]$/.test(signe) ? 'shift+' : '') + signe;
+          const libre = !!(sel && combi && ecoToucheValable(sel, combi)), maj = k[2] === 'maj', tenue = sel ? (maj ? S.maj : k[2] === 'ctrl' && ecrire) : !!tenues[k[2]];
+          const fixe = !sel && fixes[k[2]], actif = ici.length || libre || (maj && sel) || fixe, e = ecoAideEl(actif ? 'button' : 'span', 'eco-cmd-touche');
+          e.style.flex = k[1] + ' ' + k[1] + ' 0';
+          e.appendChild(ecoAideEl('span', '', k[0]));
+          if (/ent/.test(k[2]) && k[3] && k[3].ent === 'bas') e.setAttribute('data-suite', '');
+          if (!k[0]) e.setAttribute('data-vide', '');
+          if (tenue) { e.setAttribute('data-tenir', ''); e.setAttribute('data-on', ''); }
+          if (ici.length) {
+            e.setAttribute('data-on', '');
+            ici.forEach(function (t) { e.appendChild(ecoAideEl('small', '', (/shift\+/.test(ecoTouche(t[0])) ? '⇧ ' : '') + (t[4] || t[2]))); });
+            if (sel && ici.indexOf(sel) !== -1) e.setAttribute('data-sel', '');
+            if (S.pose && ici.some(function (t) { return ecoTouche(t[0]) === S.pose; })) e.setAttribute('data-pose', '');
+          }
+          if (fixes[k[2]]) {
+            if (!ici.length) e.setAttribute('data-fixe', '');
+            e.title = fixes[k[2]].map(function (i) { return lignes[i].l[1]; }).join(', ');
+            if (!ici.length && fixes[k[2]].every(function (i) { return lignes[i].coupe; })) e.setAttribute('data-coupe', '');
+          }
+          if (vue) { e.toggleAttribute('data-vu', vue.codes.indexOf(k[2]) !== -1); e.toggleAttribute('data-ombre', vue.codes.indexOf(k[2]) === -1); }
+          if (actif) {
+            e.type = 'button';
+            e.setAttribute('data-foc', 'k:' + k[2]);
+            if (libre) e.setAttribute('data-libre', '');
+            const noms = ici.map(function (t) { return t[2]; }).join(', ');
+            e.setAttribute('aria-label', maj ? 'Maj' : k[0] + (noms ? ' : ' + noms : libre ? ' : libre' : ' : ' + e.title));
+            if (maj) e.setAttribute('aria-pressed', String(S.maj));
+            e.addEventListener('click', function () {
+              if (maj) { S.maj = !S.maj; S.dit = ''; ecoSchemaDessiner(); return; }
+              if (!sel) { if (ici.length) ecoSchChoisir(ici[0]); else voir(fixe[(fixe.indexOf(S.vu) + 1) % fixe.length]); return; }
+              if (libre && combi !== ecoTouche(sel[0])) { ecoSchPoser(combi); return; }
+
+              const i = ici.indexOf(sel);
+              ecoSchChoisir(i === -1 ? sel : ici[i + 1] || null);
+            });
+          } else if (!e.title) e.setAttribute('aria-hidden', 'true');
+          ecoClavierHabiller(e, k);
+          R.appendChild(e);
+        });
+        B.appendChild(R);
+      });
+      plateau.appendChild(B);
+    });
+    if (lignes.some(function (x) { return x.codes.some(function (k) { return /^s[gdm]$/.test(k); }); })) {
+      const souris = ecoAideEl('div', 'eco-cmd-souris');
+      souris.setAttribute('aria-hidden', 'true');
+      ['sg', 'sd', 'sm'].forEach(function (k) { const z = ecoAideEl('i', 'eco-cmd-' + k), la = lignes.some(function (x) { return !x.coupe && x.codes.indexOf(k) !== -1; }); if (la) z.setAttribute('data-prise', ''); if (vue && vue.codes.indexOf(k) !== -1) z.setAttribute('data-on', ''); souris.appendChild(z); });
+      plateau.appendChild(souris);
+    }
+    cadre.appendChild(plateau);
+    const liste = ecoAideEl('div', 'eco-sch-liste');
+    lignes.forEach(function (x, i) {
+      const t = x.t, choisi = t ? t === sel || S.vu === i : S.vu === i, b = bouton('eco-cmd-ligne', '', choisi, 'a:' + i, function () { prendre(i); }), k = ecoAideEl('span', 'eco-sch-combi'), n = ecoAideEl('span', 'eco-cmd-effet', x.l[1]);
+      x.l[0].forEach(function (m) { k.appendChild(ecoAideEl(m.charAt(0) === '~' ? 'span' : 'kbd', '', ecoCmdMot(m))); });
+      if (x.l[2]) n.appendChild(ecoAideEl('small', '', ecoCmdNomModule(x.l[2]) + (x.coupe ? ' (coupé)' : '')));
+      else if (x.coupe) n.appendChild(ecoAideEl('small', '', 'Coupé'));
+      b.append(n, k);
+      if (x.coupe) b.setAttribute('data-coupe', '');
+      if (!t) b.setAttribute('data-fixe', '');
+      if (choisi) b.setAttribute('data-vu', '');
+      if (!t || ecoTouche(t[0]) === t[3]) { liste.appendChild(b); return; }
+
+      const rang = ecoAideEl('div', 'eco-sch-rang'), z = bouton('eco-sch-b', '⟲', null, 'r:' + i, function () { b.focus({ preventScroll: true }); S.sel = t; S.vu = -1; ecoSchPoser(t[3]); });
+      z.title = 'Remettre ' + ecoSchMots(t[3]);
+      z.setAttribute('aria-label', t[2] + ' : remettre ' + ecoSchMots(t[3]));
+      rang.append(b, z);
+      liste.appendChild(rang);
+    });
+    const change = lignes.some(function (x) { return x.t; }), fixe = lignes.some(function (x) { return !x.t; });
+    const reg = ecoAideEl('div', 'eco-sch-reg'), C = ecoClavierChoix(), formes = ecoAideEl('div', 'eco-sch-formes'), lab = ecoAideEl('label', '', 'Lettres '), choix = document.createElement('select');
+    formes.setAttribute('role', 'group');
+    formes.setAttribute('aria-label', 'Forme du clavier');
+    Object.keys(ECO_FORMES).forEach(function (f) { const b = bouton('', ECO_FORMES[f][0], C.f === f, 'f:' + f, function () { ecoClavierChoisir('f', f); }); b.title = ECO_FORMES[f][1]; formes.appendChild(b); });
+    choix.setAttribute('data-foc', 'lettres');
+    const option = function (v, t) { const o = document.createElement('option'); o.value = v; o.textContent = t; choix.appendChild(o); };
+    if (ecoLettresVues) option('', 'Automatique (' + ECO_LETTRES[ecoLettresVues].nom + ')');
+    Object.keys(ECO_LETTRES).forEach(function (l) { option(l, ECO_LETTRES[l].nom); });
+    choix.value = C.auto && ecoLettresVues ? '' : C.l;
+    choix.addEventListener('change', function () { ecoClavierChoisir('l', choix.value); });
+    lab.appendChild(choix);
+    const ordi = ecoAideEl('div', 'eco-sch-formes'), mac = ecoClavierMac();
+    ordi.setAttribute('role', 'group');
+    ordi.setAttribute('aria-label', 'Ordinateur');
+    [['win', 'Windows'], ['mac', 'Mac']].forEach(function (x) { ordi.appendChild(bouton('', x[1], mac === (x[0] === 'mac'), 's:' + x[0], function () { ecoClavierChoisir('s', x[0]); })); });
+    reg.append(ecoAideEl('span', '', 'Clavier'), ordi, formes, lab);
+    if (ecoSch.neuf) cadre.setAttribute('data-neuf', '');
+    corps.append(tete, barre, cadre, reg, liste, ecoAideEl('p', 'eco-sch-note', (change && fixe ? 'Contour pointillé : ne se change pas. ' : '') + (change ? '⟲ : remettre la touche d\'origine. Suppr : désactiver l\'action choisie. ' : '') + 'Échap : ' + (change ? 'annuler, puis fermer.' : 'fermer.')));
+    d.replaceChildren(corps);
+    corps.scrollTop = haut;
+    cadre.scrollLeft = defile;
+
+    const vise = d.open && cadre.querySelector('[data-sel],[data-pose],.eco-cmd-touche[data-vu]:not([data-tenir])');
+    if (vise && cadre.scrollWidth > cadre.clientWidth) { const a = vise.getBoundingClientRect(), q = cadre.getBoundingClientRect(); if (a.left < q.left || a.right > q.right) cadre.scrollLeft += a.left + a.width / 2 - q.left - q.width / 2; }
+    if (foc) { const f = d.querySelector('[data-foc="' + (window.CSS && CSS.escape ? CSS.escape(foc) : foc) + '"]') || d.querySelector('.eco-cmd-puce[aria-pressed=true]'); if (f) f.focus({ preventScroll: true }); }
   }
 
   function ecoAideTrouve(texte, mots) { const n = ecoAideNorme(texte); return mots.every(function (m) { return n.indexOf(m) !== -1; }); }
@@ -89880,7 +92053,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       tf.hidden = !nForum;
       if (f.length) S.appendChild(ecoAideSection('Forum', ECO_AIDE_NOTE, f, 'f'));
       ECO_AIDE_RUBRIQUES.forEach(function (r) {
-        const l = garder(r.l || ecoAideFiches());
+        const l = garder(r.l || (r.id === 'commandes' ? ecoCmdFiches() : ecoAideFiches()));
         n += l.length;
         if (l.length) S.appendChild(ecoAideSection('ECO+ : ' + r.nom, '', l, r.id));
       });
@@ -89888,7 +92061,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       if (!n) { const p = ecoAideEl('p', 'eco-aide-rien', 'Rien pour « ' + ecoAide.q.trim() + ' ». Essaie un autre mot.'); p.setAttribute('role', 'status'); S.appendChild(p); }
     } else if (eco) {
       const r = ECO_AIDE_RUBRIQUES.filter(function (x) { return x.id === ecoAide.rub; })[0];
-      S.appendChild(ecoAideSection(r.t, r.n, r.l || ecoAideFiches(), r.id));
+      S.appendChild(r.id === 'commandes' ? ecoCmdSection() : ecoAideSection(r.t, r.n, r.l || ecoAideFiches(), r.id));
     } else ECO_AIDE_FORUM.forEach(function (s) { S.appendChild(ecoAideSection(s.t, ECO_AIDE_NOTE, s.l, 'f')); });
     if (ecoAide.viser) {
       const v = S.querySelector('[data-eco-aide-mod="' + ecoAide.viser + '"]');
@@ -89948,6 +92121,92 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '@media(max-width:600px){.eco-aide,[data-eco-aide-page]>.help-section{padding-left:12px!important;padding-right:12px!important}.eco-aide-vues{right:12px}.eco-aide-vues button{min-width:84px}',
       '.eco-aide-rubs{display:grid;grid-template-columns:repeat(4,1fr);gap:0 2px}.eco-aide-rubs button{padding:0 2px;margin:0;font-size:clamp(12.5px,3.6vw,14px)}}',
       '@media(prefers-reduced-motion:reduce){.eco-aide-fleche{transition:none}}',
+
+      '.eco-cmd .eco-aide-titre{align-items:center;justify-content:space-between;gap:10px 20px}',
+      '.eco-cmd-modes{display:flex;border:1px solid var(--border-color);border-radius:9px;overflow:hidden}',
+      '.eco-aide .eco-cmd-mode{height:42px;margin:0;padding:0 14px;border:0;border-radius:0;background:transparent;font-weight:700;font-size:15px;cursor:pointer}',
+      '.eco-aide .eco-cmd-mode:focus-visible{outline-offset:-3px}',
+      '.eco-aide :is(.eco-cmd-mode,.eco-cmd-puce):hover{background:var(--hover-color)}',
+      '.eco-aide :is(.eco-cmd-mode,.eco-cmd-puce)[aria-pressed=true]{background:var(--line-color,#550e3d);color:var(--button-text-color,#fff)}',
+      '.eco-aide .eco-cmd button:is(:hover,:active,:focus,[aria-pressed]){filter:none!important;opacity:1;transform:none}',
+      '.eco-cmd-groupes{display:flex;flex-wrap:wrap;gap:14px 36px}',
+      '.eco-cmd-nom{margin-bottom:6px;font-size:13.5px;font-weight:700;opacity:.8}',
+      '.eco-cmd-puces{display:flex;flex-wrap:wrap;gap:8px}',
+      '.eco-aide .eco-cmd-puce{min-height:42px;margin:0;padding:0 16px;border:1px solid var(--border-color);border-radius:9px;background:transparent;font-weight:600;font-size:15px;cursor:pointer}',
+      '.eco-cmd-cadre{margin-top:18px;overflow-x:auto;border:1px solid var(--border-color);border-radius:12px;background:color-mix(in srgb,#000 14%,transparent)}',
+      '.eco-cmd-plateau{display:flex;align-items:flex-end;gap:16px;min-width:960px;box-sizing:border-box;padding:16px}',
+      '.eco-cmd-bloc{flex:15 15 0;min-width:0;display:flex;flex-direction:column;gap:5px}.eco-cmd-fleches{flex:3.1 3.1 0}',
+      '.eco-cmd-rang{display:flex;gap:5px}.eco-cmd-bloc:not(.eco-cmd-fleches) .eco-cmd-rang:first-child{margin-bottom:6px}',
+      '.eco-aide .eco-cmd-touche{display:flex;align-items:center;justify-content:center;min-width:0;height:44px;margin:0;padding:0;box-sizing:border-box;border:1px solid color-mix(in srgb,var(--text-color) 16%,transparent);border-radius:7px;background:color-mix(in srgb,var(--text-color) 4%,transparent);color:color-mix(in srgb,var(--text-color) 62%,transparent);font-size:13px;font-weight:400;line-height:1;white-space:nowrap;transition:background-color .15s,color .15s}',
+      '.eco-cmd-touche[data-vide]{visibility:hidden}',
+      '.eco-aide button.eco-cmd-touche{border:2px solid color-mix(in srgb,var(--line-color,#550e3d) 55%,var(--text-color));color:var(--text-color);font-size:14px;font-weight:700;cursor:pointer}',
+      '.eco-aide button.eco-cmd-touche[data-on],.eco-cmd-souris i[data-on]{background:color-mix(in srgb,var(--line-color,#550e3d) 86%,var(--text-color));color:var(--button-text-color,#fff)}',
+      '.eco-aide button.eco-cmd-touche[data-tenir][data-on]{border-color:var(--text-color);background:var(--text-color);color:var(--container-color,#1e1e23)}',
+      '.eco-cmd-souris{position:relative;flex:none;align-self:center;width:100px;height:164px;box-sizing:border-box;overflow:hidden;border:2px solid color-mix(in srgb,var(--text-color) 34%,transparent);border-radius:50px}',
+      '.eco-cmd-souris i{position:absolute;box-sizing:border-box;border:0 solid color-mix(in srgb,var(--text-color) 34%,transparent);transition:background-color .15s}',
+      '.eco-cmd-souris i[data-prise]:not([data-on]){background:color-mix(in srgb,var(--line-color,#550e3d) 25%,transparent)}',
+      '.eco-cmd-sg,.eco-cmd-sd{top:0;width:48px;height:68px;border-bottom-width:2px!important}.eco-cmd-sg{left:0;border-right-width:1px!important}.eco-cmd-sd{right:0;border-left-width:1px!important}',
+      '.eco-cmd-sm{left:39px;top:18px;width:18px;height:36px;border-width:2px!important;border-radius:9px}.eco-cmd-sm:not([data-on]){background:var(--container-color,#1e1e23)!important}',
+      '.eco-cmd h3{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:20px 0 8px;padding:0;font-size:16px;font-weight:700}.eco-cmd h3 small{font-size:13.5px;font-weight:400;opacity:.8}',
+      '.eco-cmd-liste{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}',
+      '.eco-aide .eco-cmd-ligne{display:flex;align-items:center;gap:14px;width:100%;min-height:46px;margin:0;padding:6px 12px;box-sizing:border-box;border:1px solid var(--border-color);border-radius:8px;background:transparent;font-size:15px;font-weight:400;line-height:1.35;text-align:left;cursor:pointer}',
+      '.eco-aide .eco-cmd-ligne[data-vu]{border-color:color-mix(in srgb,var(--line-color,#550e3d) 55%,var(--text-color));background:color-mix(in srgb,var(--line-color,#550e3d) 22%,transparent)}',
+      '.eco-cmd-combi{flex:0 0 46%;min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:5px;font-size:13.5px}',
+      '.eco-cmd-combi kbd{padding:2px 8px;border:1px solid color-mix(in srgb,var(--text-color) 38%,transparent);border-bottom-width:3px;border-radius:6px;background:color-mix(in srgb,var(--text-color) 8%,transparent);color:inherit;font-family:inherit;font-size:13px;font-weight:700;line-height:1.4;white-space:nowrap}',
+      '.eco-cmd-effet{flex:1;min-width:0}.eco-cmd-effet small{display:block;font-size:13px;opacity:.8}.eco-cmd-effet b{font-weight:600}',
+      '.eco-cmd-geste{display:flex;align-items:center;gap:14px;padding:9px 12px;border:1px solid var(--border-color);border-radius:8px;line-height:1.35}',
+      '.eco-cmd-dessin{flex:none;display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:10px;background:color-mix(in srgb,var(--text-color) 7%,transparent);color:color-mix(in srgb,var(--line-color,#550e3d) 40%,var(--text-color))}.eco-cmd-dessin svg{width:38px;height:38px}',
+      '.eco-aide .eco-cmd-tete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:20px 0 10px}.eco-aide .eco-cmd-tete :is(h3,button){margin:0}.eco-aide div.eco-cmd-ligne{cursor:default}',
+
+      'dialog.eco-sch{width:min(1180px,calc(100vw - 24px));max-width:none;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);margin:auto;padding:0;box-sizing:border-box;overflow:hidden;border:1px solid var(--border-color);border-radius:14px;background:var(--container-color,#1e1e23);box-shadow:0 18px 60px rgba(0,0,0,.55)}',
+      'dialog.eco-sch[open]{display:flex}dialog.eco-sch::backdrop{background:rgba(0,0,0,.6)}',
+      '.eco-sch-corps{flex:1;min-width:0;overflow-y:auto;padding:18px 20px;scrollbar-width:thin}',
+      '.eco-sch-tete{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}.eco-sch-tete h2{margin:0;padding:0;font-size:20px;font-weight:700}',
+      '.eco-aide .eco-sch-x{order:1;width:42px;height:42px;margin:0 0 0 auto;padding:0;border:0;border-radius:9px;background:transparent;font-size:17px;cursor:pointer}.eco-aide .eco-sch-x:hover{background:var(--hover-color)}',
+      '.eco-sch-tete .eco-cmd-puces{order:2}@media(min-width:761px){.eco-sch-tete .eco-cmd-puces{order:0}}',
+      '.eco-sch-barre{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:52px;margin-top:14px;padding:6px 12px;box-sizing:border-box;border:1px solid transparent;border-radius:9px;background:color-mix(in srgb,var(--text-color) 5%,transparent);font-size:15px}',
+      '.eco-sch-barre[data-sel]{border-color:color-mix(in srgb,var(--line-color,#550e3d) 55%,var(--text-color));background:color-mix(in srgb,var(--line-color,#550e3d) 26%,transparent)}.eco-sch-dit{flex:1 1 260px}',
+      '.eco-aide .eco-sch-b{min-height:36px;margin:0;padding:4px 12px;border:1px solid color-mix(in srgb,var(--text-color) 30%,transparent);border-radius:7px;background:transparent;font-size:14px;font-weight:600;cursor:pointer}.eco-aide .eco-sch-b:hover{background:var(--hover-color)}',
+      '.eco-sch .eco-cmd-cadre{margin-top:12px;scrollbar-width:thin}.eco-sch .eco-cmd-plateau{min-width:1040px}',
+      '.eco-aide.eco-sch .eco-cmd-touche{flex-direction:column;gap:3px;height:58px;overflow:hidden}',
+      '.eco-sch .eco-cmd-touche small{max-width:100%;overflow:hidden;text-overflow:ellipsis;font-size:11px;font-weight:600;letter-spacing:-.01em}',
+      '.eco-aide.eco-sch button.eco-cmd-touche:not([data-on]){border:1px solid color-mix(in srgb,var(--text-color) 38%,transparent);background:color-mix(in srgb,var(--text-color) 9%,transparent);font-weight:600}',
+      '.eco-aide.eco-sch button.eco-cmd-touche:hover{border-color:var(--text-color)}',
+      '.eco-aide.eco-sch span.eco-cmd-touche[data-tenir][data-on]{border-color:var(--text-color);background:var(--text-color);color:var(--container-color,#1e1e23);font-weight:700}',
+      '.eco-aide.eco-sch .eco-cmd-touche[data-sel]{border-color:var(--text-color);outline:2px solid var(--text-color);outline-offset:1px}',
+      '.eco-aide.eco-sch .eco-cmd-touche[data-fixe]{border:1px dashed color-mix(in srgb,var(--text-color) 60%,transparent)!important;color:var(--text-color)}',
+      '.eco-aide.eco-sch .eco-cmd-touche[data-vu]{border-style:solid!important;border-color:var(--text-color)!important}.eco-aide.eco-sch .eco-cmd-touche[data-vu]:not([data-tenir]){background:color-mix(in srgb,var(--line-color,#550e3d) 86%,var(--text-color));color:var(--button-text-color,#fff)}',
+      '.eco-sch .eco-cmd-touche[data-ombre]{opacity:.45!important}.eco-sch .eco-cmd-ligne[data-fixe]{border-style:dashed}',
+      '.eco-aide .eco-sch-tete .eco-cmd-puce{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:46px;padding:4px 14px;line-height:1.2}.eco-sch-tete .eco-cmd-puce small{font-size:12px;font-weight:400;opacity:.8}',
+
+      '.eco-aide :is(.eco-cmd-ligne,.eco-cmd-touche,.eco-cmd-puce)[data-coupe]{opacity:.5!important}.eco-aide .eco-cmd-puce[data-coupe][aria-pressed=true]{opacity:.75!important}',
+      '.eco-aide button.eco-cmd-touche[data-coupe],.eco-aide button.eco-cmd-touche[data-coupe][data-on]{border:1px dashed color-mix(in srgb,var(--text-color) 40%,transparent);background:transparent;color:var(--text-color)}',
+      '.eco-aide.eco-sch button:is(:hover,:active,:focus,[aria-pressed]){filter:none!important;opacity:1}',
+      '.eco-aide.eco-sch button:focus-visible{outline:2px solid var(--link-color,#3E8BFF);outline-offset:1px}',
+      '.eco-sch-reg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px;font-size:14px}.eco-sch-reg label{display:flex;align-items:center;gap:8px;margin:0 0 0 8px}',
+      '.eco-sch-formes{display:flex;border:1px solid var(--border-color);border-radius:8px;overflow:hidden}.eco-aide .eco-sch-formes button{min-height:36px;margin:0;padding:0 14px;border:0;border-radius:0;background:transparent;font-size:14px;font-weight:600;cursor:pointer}.eco-aide .eco-sch-formes button:hover{background:var(--hover-color)}',
+      '.eco-aide .eco-sch-formes button[aria-pressed=true]{background:var(--line-color,#550e3d);color:var(--button-text-color,#fff)}.eco-aide.eco-sch .eco-sch-formes button:focus-visible{outline-offset:-3px}',
+      '.eco-sch-reg select{min-height:38px;max-width:100%;margin:0;padding:4px 10px;border:1px solid var(--border-color);border-radius:8px;background:var(--container-color,#1e1e23);color:var(--text-color);font:600 14px/1.2 inherit;font-family:inherit;cursor:pointer}',
+
+      '.eco-aide .eco-cmd-touche[data-ent]{position:relative;overflow:visible!important}.eco-aide .eco-cmd-touche[data-ent=haut]{margin-bottom:-5px;height:49px;border-bottom:0!important;border-radius:7px 7px 0 0}.eco-aide .eco-cmd-touche[data-ent=bas]{border-top:0!important;border-radius:0 0 7px 7px}',
+      '.eco-aide.eco-sch .eco-cmd-touche[data-ent=haut]{height:63px}.eco-cmd-touche[data-ent=haut]::after{content:"";position:absolute;left:0;bottom:0;width:calc(100% / 6);border-bottom:1px solid color-mix(in srgb,var(--text-color) 40%,transparent)}',
+      '.eco-aide .eco-cmd-touche{position:relative}.eco-cmd-kana{position:absolute;right:4px;bottom:3px;font:400 10px/1 "Hiragino Sans","Yu Gothic","Meiryo","Noto Sans CJK JP",sans-serif;opacity:.7}.eco-sch .eco-cmd-kana{top:4px;bottom:auto}',
+      '.eco-sch-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:6px;margin-top:12px}',
+      '.eco-sch-prof{position:relative;margin-left:auto}@media(min-width:761px){.eco-sch-prof~.eco-sch-x{margin-left:0!important}}@media(max-width:760px){.eco-sch-prof{order:3;flex:1 1 100%}}',
+      '.eco-aide .eco-sch-prof-b{display:flex;align-items:center;gap:8px;min-height:42px;max-width:100%;margin:0;padding:4px 14px;border:1px solid color-mix(in srgb,var(--text-color) 30%,transparent);border-radius:9px;background:transparent;font-size:15px;cursor:pointer}.eco-sch-prof-b small{font-size:13px;opacity:.8}.eco-sch-prof-b b{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.eco-sch-prof-b i{font-style:normal;transition:rotate .15s}.eco-sch-prof-b[aria-expanded=true] i{rotate:180deg}',
+      '.eco-sch-prof-menu{position:absolute;z-index:5;top:calc(100% + 6px);right:0;width:340px;max-width:100vw;box-sizing:border-box;padding:10px;border:1px solid color-mix(in srgb,var(--text-color) 30%,transparent);border-radius:11px;background:var(--container-color,#1e1e23);box-shadow:0 12px 34px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:6px;max-height:60vh;overflow:auto}@media(max-width:760px){.eco-sch-prof-menu{left:0;right:auto;width:100%}}',
+      '.eco-sch-prof-rang{display:flex;gap:4px}.eco-aide .eco-sch-prof-l{flex:1;min-width:0;display:flex;align-items:center;gap:8px;min-height:50px;margin:0;padding:5px 12px;border:1px solid var(--border-color);border-radius:8px;background:transparent;text-align:left;font-size:15px;cursor:pointer}.eco-sch-prof-l span{flex:1;min-width:0}.eco-sch-prof-l b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.eco-sch-prof-l small{display:block;line-height:1.35;font-size:13px;opacity:.8}',
+      '.eco-aide .eco-sch-prof-l[aria-pressed=true]{border-color:color-mix(in srgb,var(--line-color,#550e3d) 45%,var(--text-color));background:color-mix(in srgb,var(--line-color,#550e3d) 28%,transparent)}.eco-sch-prof-l em{flex:none;padding:2px 9px;border-radius:6px;background:var(--line-color,#550e3d);color:var(--button-text-color,#fff);font-style:normal;font-weight:600;font-size:12.5px}.eco-aide .eco-sch-prof-p{flex:none;width:42px;margin:0;padding:0;border:0;border-radius:8px;background:transparent;font-size:19px;cursor:pointer}.eco-aide :is(.eco-sch-prof-b,.eco-sch-prof-l:not([aria-pressed=true]),.eco-sch-prof-p):hover{background:var(--hover-color)}',
+      '.eco-sch-prof-bas,.eco-sch-prof-menu form{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 4px;font-size:14px}.eco-sch-prof-bas span{flex:1 1 100%}.eco-sch-prof-menu input{flex:1 1 100%;min-width:0;min-height:40px;box-sizing:border-box;margin:0;padding:6px 10px;border:1px solid var(--border-color);border-radius:8px;background:transparent;color:var(--text-color);font-size:15px;font-family:inherit}.eco-aide .eco-sch-prof-neuf{min-height:42px}',
+      '@media(min-width:761px){dialog.eco-fiche[data-petite]{width:min(960px,calc(100vw - 24px))}}.eco-aide.eco-fiche .eco-sch-tete{gap:10px 14px}.eco-aide.eco-fiche .eco-sch-tete .eco-cmd-puce{min-height:38px;padding:4px 12px}.eco-fiche .eco-cmd-puces{gap:6px}',
+      '.eco-fiche-cols{columns:320px;column-gap:28px;margin-top:6px}.eco-fiche-cols:not([data-une]) section{break-inside:avoid}.eco-fiche-cols[data-une] h3{column-span:all}.eco-fiche .eco-sch-corps{outline:none}.eco-fiche-cols dl div{break-inside:avoid}.eco-aide .eco-fiche-cols h3{margin:0;padding:12px 0 4px;font-size:16px;font-weight:700;break-after:avoid}.eco-fiche-cols dl{margin:0}.eco-fiche-cols dl div{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:34px;padding:2px 0;border-bottom:1px solid color-mix(in srgb,var(--text-color) 10%,transparent);font-size:14.5px}.eco-fiche-cols dt{font-weight:400;min-width:0}.eco-fiche-cols dd{margin:0}.eco-aide .eco-fiche-lien{display:inline;margin:0 0 0 4px;padding:1px 8px;border:1px solid color-mix(in srgb,var(--text-color) 26%,transparent);border-radius:6px;background:transparent;font-size:13px;font-weight:400;line-height:1.5;white-space:nowrap;cursor:pointer}.eco-aide .eco-fiche-lien:hover{border-color:var(--text-color);background:var(--hover-color)}.eco-aide .eco-fiche-mod{margin-left:auto}.eco-fiche-mod+.eco-sch-x{margin-left:0!important}',
+      '.eco-sch-rang{display:flex;gap:4px;min-width:0}.eco-sch-rang .eco-cmd-ligne{flex:1;min-width:0}.eco-aide .eco-sch-rang .eco-sch-b{flex:none;width:44px;padding:0;font-size:18px;border-color:color-mix(in srgb,var(--line-color,#550e3d) 55%,var(--text-color))}',
+      '.eco-sch-combi{flex:none;max-width:58%;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:4px;font-size:13px}.eco-sch-combi kbd{padding:2px 8px;border:1px solid color-mix(in srgb,var(--text-color) 38%,transparent);border-bottom-width:3px;border-radius:6px;background:color-mix(in srgb,var(--text-color) 8%,transparent);color:inherit;font:700 13px/1.4 inherit;font-family:inherit}',
+      '.eco-sch .eco-cmd-ligne:hover{border-color:color-mix(in srgb,var(--text-color) 45%,transparent)}',
+      '.eco-sch-note{margin:12px 0 0;font-size:13px;opacity:.8}',
+      '@media(max-width:760px){.eco-sch-corps{padding:14px 12px}}',
+      '@media(max-width:760px){.eco-cmd-liste{grid-template-columns:minmax(0,1fr)}}',
+      '@media(prefers-reduced-motion:reduce){.eco-aide .eco-cmd-touche,.eco-cmd-souris i{transition:none}}',
     ].join('\n');
     (document.head || document.documentElement).appendChild(st);
   }
@@ -90066,9 +92325,9 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     st.id = 'eco-mt-style';
     st.textContent =
 
-      'html[data-eco-mt-cache] #topic-top div:has(> .dropdown-item){visibility:hidden!important;pointer-events:none!important}' +
+      ':is(html[data-eco-mt-cache] #topic-top div):has(> .dropdown-item){visibility:hidden!important;pointer-events:none!important}' +
 
-      '#topic-top div:has(> .eco-mt){display:flex!important;flex-direction:row;align-items:center;gap:2px}' +
+      '#topic-top [data-eco-mt-boite]{display:flex!important;flex-direction:row;align-items:center;gap:2px}' +
 
       '.eco-mt{display:inline-flex;gap:2px;align-items:center;position:relative;top:7px}' +
       '.eco-mt button{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:0;border-radius:6px;cursor:pointer;background:transparent;color:inherit}' +
@@ -90143,6 +92402,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       ecoMTStyle();
       barre = document.createElement('span');
       barre.className = 'eco-mt';
+      if (btn.parentElement) btn.parentElement.setAttribute('data-eco-mt-boite', '');
       barre.setAttribute('data-eco-ui', '');
       const fav = document.createElement('button');
       fav.type = 'button';
@@ -90396,7 +92656,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     tete.append(el('b', '', '✉ MP à ' + pseudo), x);
     const etatDisc = el('div', 'eco-mpp-etat', 'Recherche de votre discussion…');
     const zone = el('textarea');
-    zone.placeholder = 'Écris ton message… (Entrée pour envoyer)';
+    zone.placeholder = 'Écris ton message…' + (!ecoCeActif() ? ' (Entrée pour envoyer)' : '');
     zone.setAttribute('aria-label', 'Message');
     zone.value = ecoMpp.brouillons[pseudo] || '';
     const etiq = el('label'), coche = el('input');
@@ -90408,15 +92668,18 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     const bas = el('div', 'eco-mpp-bas'), ouvrir = el('button', 'eco-mpp-ouvrir', 'Ouvrir la discussion'), creer = el('button', 'eco-mpp-ouvrir', 'Créer la discussion'), nb = el('span', 'eco-mpp-nb'), ok = el('button', 'eco-mpp-ok', 'Envoyer');
     ouvrir.hidden = creer.hidden = true;
     creer.title = 'Créer la discussion et y aller (avec ton message, si tu en as écrit un)';
-    bas.append(ouvrir, creer, nb, ok);
+    bas.append(ouvrir, creer, nb);
+    if (ecoCeActif()) bas.append(ecoCeIndice());
+    bas.append(ok);
     boite.append(tete, etatDisc, zone, etiq, info, bas);
     document.body.appendChild(boite);
     const f = { boite: boite, zone: zone, ancre: ancre, y: ancre.getBoundingClientRect(), id: null, envoi: false, topic: location.pathname.split('/')[2] || '' };
     ecoMpp.f = f;
     ancre.setAttribute('aria-expanded', 'true');
     const texte = function () {
-      const t = zone.value.replace(/\s*\n\s*/g, ' ').trim();
-      return coche.checked ? (t + ' ' + lien).trim() : t;
+      const ce = ecoCeActif();
+      const t = ce ? zone.value.trim() : zone.value.replace(/\s*\n\s*/g, ' ').trim();
+      return coche.checked ? (t + (ce ? '\n' : ' ') + lien).trim() : t;
     };
     const dire = function (t, erreur) { info.textContent = t; info.toggleAttribute('data-erreur', !!erreur); ecoMppPlacer(); };
     const maj = function () {
@@ -90458,8 +92721,9 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     zone.addEventListener('input', function () { if (zone.value.trim()) ecoMpp.brouillons[pseudo] = zone.value; else delete ecoMpp.brouillons[pseudo]; maj(); });
     zone.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' || e.isComposing || e.defaultPrevented) return;
+      if (ecoCeActif() && !e.ctrlKey && !e.metaKey) return;
       e.preventDefault();
-      if (!e.shiftKey) envoyer(false);
+      if (!e.shiftKey && !e.repeat) envoyer(false);
     });
     coche.addEventListener('change', maj);
     ok.addEventListener('click', function () { envoyer(false); });
@@ -90894,6 +93158,295 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
   }
   if (document.documentElement) ecoPingsDemarrer();
   else document.addEventListener('DOMContentLoaded', ecoPingsDemarrer, { once: true });
+
+  let ecoFiche = null;
+  function ecoFicheActive() { return !(ecoReglages.tweaks && ecoReglages.tweaks.fiche === false); }
+  function ecoFicheFermer() {
+    const d = ecoFiche;
+    if (!d) return;
+    ecoFiche = null;
+    if (ecoToucheEcoute === ecoFicheTouche) ecoToucheEcoute = null;
+    if (d.open) d.close();
+    d.remove();
+  }
+  function ecoFicheTouche(e) {
+    if (!ecoFiche || !ecoFiche.isConnected) { ecoFicheFermer(); return; }
+    e.stopImmediatePropagation();
+    if (e.key !== 'Escape' && (e.repeat || ecoToucheCombi(e) !== ecoTouche('f.fiche'))) return;
+    e.preventDefault();
+    ecoFicheFermer();
+  }
+
+  function ecoFicheRaccourci(y) {
+    if (y[4]) return true;
+    const t = y[0];
+    return !t.some(function (m) { return /^[←→↑↓]$/.test(m) || m === 'Échap' || /^~.*(\|s[gdm]$|flèches)/.test(m); }) && t.some(function (m) { return m.charAt(0) !== '~'; }) && (t.indexOf('Entrée') === -1 || t.indexOf('Ctrl') !== -1);
+  }
+  function ecoFicheOuvrir() {
+    ecoFicheFermer();
+    ecoAideStyle();
+    const d = document.createElement('dialog'), corps = ecoAideEl('div', 'eco-sch-corps'), tete = ecoAideEl('div', 'eco-sch-tete'), cols = ecoAideEl('div', 'eco-fiche-cols');
+    d.className = 'eco-aide eco-sch eco-fiche';
+    d.setAttribute('data-eco-ui', '');
+    d.setAttribute('aria-label', 'Raccourcis');
+    const modifier = ecoAideEl('button', 'eco-sch-b eco-fiche-mod', 'Modifier'), x = ecoAideEl('button', 'eco-sch-x', '✕');
+    modifier.type = x.type = 'button';
+    x.setAttribute('aria-label', 'Fermer');
+    x.addEventListener('click', ecoFicheFermer);
+    modifier.addEventListener('click', function () { ecoFicheFermer(); ecoSchemaOuvrir(); });
+
+    const puces = ecoAideEl('div', 'eco-cmd-puces'), sections = [];
+    puces.setAttribute('role', 'group');
+    puces.setAttribute('aria-label', 'Catégories affichées');
+    const choisies = function () { const l = Array.isArray(ecoReglages.fiche) ? ecoReglages.fiche : []; return sections.filter(function (y) { return l.indexOf(y.id) !== -1; }).map(function (y) { return y.id; }); };
+    const montrer = function (neuf) {
+      const avant = neuf ? d.getBoundingClientRect().top : 0;
+      const l = choisies(), vues = sections.filter(function (y) { return !l.length || l.indexOf(y.id) !== -1; });
+      cols.replaceChildren.apply(cols, vues.map(function (y) { return y.el; }));
+      cols.removeAttribute('data-neuf');
+      if (neuf) { void cols.offsetWidth; cols.setAttribute('data-neuf', ''); }
+      cols.toggleAttribute('data-une', vues.length === 1);
+      d.toggleAttribute('data-petite', vues.reduce(function (t, y) { return t + y.n; }, 0) <= 34);
+      puces.querySelectorAll('button').forEach(function (b) { const id = b.getAttribute('data-cat'); b.setAttribute('aria-pressed', String(id ? l.indexOf(id) !== -1 : !l.length)); });
+      corps.scrollTop = 0;
+
+      const rac = document.documentElement, ecart = neuf ? avant - d.getBoundingClientRect().top : 0;
+      if (Math.abs(ecart) > 1 && d.animate && rac.getAttribute('data-eco-anim') === 'moderne' && !(rac.getAttribute('data-eco-anim-sans') || '').split(/\s+/).includes('panneau') && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.animate([{ transform: 'translateY(' + ecart + 'px)' }, { transform: 'none' }], { duration: 200, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    };
+    const puce = function (id, nom) {
+      const b = ecoCmdBouton('eco-cmd-puce', nom, false, function () {
+        const l = choisies(), i = l.indexOf(id);
+        if (!id) l.length = 0; else if (i === -1) l.push(id); else l.splice(i, 1);
+        if (l.length && l.length < sections.length) ecoReglages.fiche = l; else delete ecoReglages.fiche;
+        ecoEcrire(ecoReglages);
+        montrer(true);
+      });
+      b.setAttribute('data-cat', id);
+      puces.appendChild(b);
+    };
+    puce('', 'Tout');
+    tete.append(ecoAideEl('h2', '', 'Raccourcis'), puces, modifier, x);
+    ECO_COMMANDES.forEach(function (c) {
+      const l = ecoCmdLignes(c).filter(function (y) { return !ecoCmdCoupe(c, y) && y[0][0] !== '~désactivé' && ecoFicheRaccourci(y); });
+      if (!l.length) return;
+      const g = ecoAideEl('section'), h = ecoAideEl('h3', '', c.t || c.nom), t = ecoAideEl('dl');
+
+      const lien = function (id) {
+        const b = ecoAideEl('button', 'eco-fiche-lien', ecoCmdNomModule(id));
+        b.type = 'button';
+        b.title = 'Réglages de ' + ecoCmdNomModule(id);
+        b.addEventListener('click', function (e) {
+          e.stopPropagation();
+          ecoFicheFermer();
+          if (ecoPanneauAller) ecoPanneauAller(id === 'outils' ? { onglet: 'modules', vue: id, outil: 'tegaki' } : { onglet: 'modules', vue: id, module: id });
+        });
+        return b;
+      };
+      if (c.m) h.append(' ', lien(c.m));
+      l.forEach(function (y) {
+        const k = ecoAideEl('dd', 'eco-sch-combi'), q = ecoAideEl('div');
+        y[0].forEach(function (m) { k.append(ecoAideEl(m.charAt(0) === '~' ? 'span' : 'kbd', '', ecoCmdMot(m)), ' '); });
+        const quoi = ecoAideEl('dt', '', y[1]);
+        if (y[2]) quoi.append(' ', lien(y[2]));
+        q.append(quoi, k);
+        t.appendChild(q);
+      });
+      g.append(h, t);
+      sections.push({ id: c.id, el: g, n: l.length + 1 });
+      puce(c.id, c.nom);
+    });
+    montrer();
+    corps.append(tete, cols);
+    d.appendChild(corps);
+    d.addEventListener('click', function (e) { if (e.target === d) ecoFicheFermer(); });
+    d.addEventListener('close', ecoFicheFermer);
+    ecoFiche = d;
+    document.body.appendChild(d);
+    d.showModal();
+    ecoToucheEcoute = ecoFicheTouche;
+  }
+
+  window.addEventListener('keydown', function (e) {
+    if (e.defaultPrevented || e.repeat || e.isComposing || ecoFiche || ecoSch.dlg || !document.body || e.altKey) return;
+    const c = ecoTouche('f.panneau');
+    if (!c || ecoToucheCombi(e) !== c || ecoToucheEcrire(c)) return;
+    e.stopImmediatePropagation();
+    e.preventDefault();
+    document.dispatchEvent(new Event('eco-basculer'));
+  }, true);
+  window.addEventListener('keydown', function (e) {
+    if (e.defaultPrevented || e.repeat || e.isComposing || ecoFiche || ecoSch.dlg || !document.body || !ecoFicheActive()) return;
+    const c = ecoTouche('f.fiche');
+    if (!c || e.altKey || ecoToucheCombi(e) !== c || ecoToucheEcrire(c)) return;
+    e.stopImmediatePropagation();
+    e.preventDefault();
+    ecoFicheOuvrir();
+  }, true);
+
+  const ECO_CE_BOUTONS = '.postreplybutton,.posttopicbutton,.edit-post-button';
+  const ecoCe = { obs: null, prevu: false, verrou: 0 };
+  function ecoCeActif() { return !(ecoReglages.tweaks && ecoReglages.tweaks.ctrlEntree === false); }
+  function ecoCePrincipal(b) { return b.matches(ECO_CE_BOUTONS) && !b.closest('[data-eco-ui]') && /^(poster|publier|enregistrer|confirmer)$/i.test(b.textContent.trim()); }
+  function ecoCeIndice() {
+    const s = document.createElement('span');
+    s.className = 'eco-ce';
+    s.setAttribute('data-eco-ui', '');
+    const k = function (t) { const x = document.createElement('kbd'); x.textContent = t; return x; };
+    s.append(k(/Mac/i.test(navigator.platform || '') ? '⌘' : 'Ctrl'), ' + ', k('Entrée'));
+    return s;
+  }
+
+  function ecoCeZone(t) {
+    if (!t || !t.closest) return null;
+    const ed = t.closest('[data-mp-visuel-ed]');
+    if (ed) return document.querySelector('[data-mp-visuel="' + ed.getAttribute('data-mp-visuel-ed') + '"]');
+    if (t.matches('textarea[data-mp-mp-lignes]')) return t.parentElement.querySelector('input.input-mp');
+    if (t.matches('input.input-mp')) return t;
+    return t.tagName === 'TEXTAREA' && !t.closest('[data-eco-ui]') ? t : null;
+  }
+  function ecoCeBouton(zone) {
+    for (let n = zone.parentElement; n && n !== document.body; n = n.parentElement) {
+      const b = Array.from(n.querySelectorAll(ECO_CE_BOUTONS)).filter(ecoCePrincipal);
+      if (b.length) return b.length === 1 ? b[0] : null;
+    }
+    return null;
+  }
+  function ecoCeEnvoyerMp(zone) {
+    if (ecoPings.boite) ecoPingsFermer();
+    if (!zone.dispatchEvent(new CustomEvent('eco-mp-envoyer', { bubbles: true, cancelable: true }))) return;
+    ['keydown', 'keypress', 'keyup'].forEach(function (t) {
+      zone.dispatchEvent(new KeyboardEvent(t, { key: 'Enter', code: 'Enter', keyCode: 13, which: 13, bubbles: true, cancelable: true }));
+    });
+  }
+  window.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' || !(e.ctrlKey || e.metaKey) || e.altKey || e.shiftKey || e.isComposing || !ecoCeActif()) return;
+    const zone = ecoCeZone(e.target);
+    if (!zone) return;
+    const mp = zone.matches('input.input-mp'), b = mp ? null : ecoCeBouton(zone);
+    if (!mp && !b) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+
+    if (e.repeat || Date.now() - ecoCe.verrou < 1500) return;
+    ecoCe.verrou = Date.now();
+    if (mp) { ecoCeEnvoyerMp(zone); return; }
+    if (ecoPings.boite) ecoPingsFermer();
+    b.click();
+  }, true);
+  function ecoCePoser() {
+    if (!ecoCeActif()) return;
+    document.querySelectorAll(ECO_CE_BOUTONS).forEach(function (b) {
+      const p = b.parentElement;
+      if (!ecoCePrincipal(b) || p.querySelector(':scope > .eco-ce')) return;
+      p.querySelector(':scope > button').before(ecoCeIndice());
+    });
+    document.querySelectorAll('.composer input.input-mp').forEach(function (zone) {
+      const barre = zone.parentElement.querySelector(':scope > .toolbar');
+      if (!barre || zone.parentElement.querySelector(':scope > .eco-ce-mp')) return;
+      const r = document.createElement('div');
+      r.className = 'eco-ce-mp';
+      r.setAttribute('data-eco-ui', '');
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = 'Envoyer';
+      b.addEventListener('pointerdown', function (e) { e.preventDefault(); });
+      b.addEventListener('mousedown', function (e) { e.preventDefault(); });
+      b.addEventListener('click', function () { ecoCeEnvoyerMp(zone); });
+      r.append(ecoCeIndice(), b);
+      barre.after(r);
+    });
+  }
+
+  function ecoCeCrochet() {
+    const racine = document.documentElement;
+    if (racine.hasAttribute('data-eco-ce-crochet')) return;
+    const code = function () {
+      if (window.__ecoCeCrochet) return;
+      window.__ecoCeCrochet = true;
+      const RE = /\/nanachannel\/mp\/conversations\/(?:\d+\/send\/)?(?:\?|$)/;
+      const P = XMLHttpRequest.prototype, ouvrir = P.open, envoyer = P.send;
+      P.open = function (m, u) {
+        try { this.__ecoCe = /^POST$/i.test(String(m)) && RE.test(String(u)); } catch (e) { this.__ecoCe = false; }
+        return ouvrir.apply(this, arguments);
+      };
+      P.send = function (corps) {
+        if (!this.__ecoCe || typeof corps !== 'string' || corps.indexOf('\u2028') === -1) return envoyer.apply(this, arguments);
+        const x = this;
+        x.addEventListener('load', function () {
+          try {
+            const c = x.status >= 200 && x.status < 300 && JSON.parse(x.responseText).content;
+            if (typeof c === 'string' && c.indexOf('\n') === -1) document.dispatchEvent(new Event('eco-mp-lignes-perdues'));
+          } catch (e) {  }
+        });
+        return envoyer.call(this, corps.replace(/\u2028/g, '\\n'));
+      };
+    };
+    try {
+      const s = document.createElement('script');
+      s.textContent = '(' + code.toString() + ')();document.documentElement.setAttribute("data-eco-ce-crochet","");';
+      (document.head || racine).appendChild(s);
+      s.remove();
+    } catch (e) {  }
+    if (racine.hasAttribute('data-eco-ce-crochet')) return;
+    try {
+      (ECO_FIREFOX ? exportFunction(code, ECO_PAGE) : code).call(ECO_PAGE);
+      racine.setAttribute('data-eco-ce-crochet', '');
+    } catch (e) {  }
+  }
+  document.addEventListener('eco-mp-lignes-perdues', function () { ecoDialogue.note('MP envoyé, mais le forum a supprimé les retours à la ligne.'); });
+  function ecoCeClavier() {
+    const vv = window.visualViewport, liste = document.getElementById('liste-messages');
+    if (!vv || !liste || !ecoCeActif()) { document.documentElement.style.removeProperty('--eco-ce-clavier'); return; }
+    const pris = vv.scale > 1.05 ? 0 : Math.round(window.innerHeight - vv.height - vv.offsetTop);
+    const fin = liste.scrollHeight - liste.scrollTop - liste.clientHeight < 80;
+    const ouvert = pris > 100;
+    document.documentElement.toggleAttribute('data-eco-ce-clavier', ouvert);
+    if (ouvert) document.documentElement.style.setProperty('--eco-ce-clavier', pris + 'px'); else document.documentElement.style.removeProperty('--eco-ce-clavier');
+    if (fin) liste.scrollTop = liste.scrollHeight;
+  }
+  if (window.visualViewport) ['resize', 'scroll'].forEach(function (t) { window.visualViewport.addEventListener(t, ecoCeClavier); });
+  function ecoAppliquerCtrlEntree() {
+    if (!document.documentElement) return;
+    const on = ecoCeActif();
+    document.documentElement.toggleAttribute('data-eco-ctrl-entree', on);
+    let st = document.getElementById('eco-ce-style');
+    if (!on) {
+      if (st) st.remove();
+      if (ecoCe.obs) { ecoCe.obs.disconnect(); ecoCe.obs = null; }
+      document.querySelectorAll('.eco-ce,.eco-ce-mp').forEach(function (x) { x.remove(); });
+      document.documentElement.removeAttribute('data-eco-ce-clavier');
+      ecoCeClavier();
+      return;
+    }
+    ecoCeCrochet();
+    if (!st) {
+      st = document.createElement('style');
+      st.id = 'eco-ce-style';
+      st.textContent =
+        '.eco-ce{display:inline-block;font:12px/1.4 sans-serif;color:var(--text-color,#C5C8C6);opacity:.65;white-space:nowrap;vertical-align:middle;align-self:center;user-select:none}' +
+        '.eco-ce kbd{display:inline-block;padding:1px 6px;border:1px solid currentColor;border-radius:4px;font:inherit;background:none;color:inherit;box-shadow:none}' +
+        '.eco-ce-mp{display:flex;align-items:center;justify-content:flex-end;gap:14px;width:100%;box-sizing:border-box;padding-top:8px}' +
+        '.eco-ce-mp button{min-width:130px;min-height:38px;padding:6px 18px;border:0;border-radius:8px;font:14px sans-serif;cursor:pointer;background:var(--button-color,#550e3d);color:var(--button-text-color,#fff)}' +
+        '.eco-ce-mp button:focus-visible{outline:2px solid currentColor;outline-offset:2px}' +
+        'html[data-eco-anim=moderne] .eco-ce{animation:eco-a-fondu var(--eco-d2) var(--eco-courbe)}' +
+        'html[data-eco-anim=moderne] .eco-ce-mp button{transition:transform var(--eco-d1),filter var(--eco-d1)}' +
+        'html[data-eco-anim=moderne] .eco-ce-mp button:hover{filter:brightness(1.12)}html[data-eco-anim=moderne] .eco-ce-mp button:active{transform:scale(.96)}' +
+        '@media (hover:none){.eco-ce{display:none}.eco-ce-mp button{min-height:44px}}' +
+        '@media (max-width:768px){html[data-eco-ce-clavier] .container-mp{bottom:var(--eco-ce-clavier)!important}' +
+        'html[data-eco-ce-clavier] .container-mp:has(.composer :focus)>:is(.retour,.titre-page,.separateur,.mpp-barre){display:none!important}}';
+      (document.head || document.documentElement).appendChild(st);
+    }
+    if (!ecoCe.obs) {
+      ecoCe.obs = new MutationObserver(function () {
+        if (ecoCe.prevu) return;
+        ecoCe.prevu = true;
+        setTimeout(function () { ecoCe.prevu = false; ecoCePoser(); }, 120);
+      });
+      ecoCe.obs.observe(document.documentElement, { childList: true, subtree: true });
+    }
+    ecoCePoser();
+  }
+  if (document.documentElement) ecoAppliquerCtrlEntree(); else document.addEventListener('DOMContentLoaded', ecoAppliquerCtrlEntree, { once: true });
 
   function ecoPwaApp() {
     try {
@@ -91982,7 +94535,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       { id: 'modules', nom: 'Modules' },
       { id: 'styles', nom: 'Styles' },
       { id: 'tweaks', nom: 'Tweaks', titre: 'Tweaks et correctifs' },
-      { id: 'settings', nom: 'Paramètres', titre: 'Sauvegarde des réglages et rapport de débogage' },
+      { id: 'settings', nom: 'Paramètres', titre: 'Raccourcis, sauvegarde des réglages et rapport de débogage' },
       { id: 'about', nom: 'À propos' },
     ];
     if (!ONGLETS.some(function (o) { return o.id === ecoReglages.onglet; })) ecoReglages.onglet = 'modules';
@@ -92212,7 +94765,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '[data-eco-fav-hote] :not([data-eco-epingle]):not([data-eco-epingle-chemin]):not([data-eco-epingle] *){display:none!important}',
       '[data-eco-fav-hote] [data-eco-plie][data-eco-epingle-chemin],[data-eco-fav-hote] [data-eco-plie][data-eco-epingle]{display:revert!important}',
       '.eco-fav-module{all:unset;cursor:pointer;display:block;margin:10px 0 2px;font-weight:600;font-size:13px;opacity:.85}.eco-fav-module:hover{opacity:1;text-decoration:underline}',
-      '.eco-fav-intro{margin-bottom:4px}',
+      '.eco-fav-intro{margin-bottom:4px;padding:0 6px}',
       '.eco-fav-manque{font-size:12px;opacity:.6;display:grid;gap:3px;margin:2px 0}.eco-fav-manque .eco-btn{padding:0 6px;margin-left:4px}',
       '.eco-mod-barre{position:relative;display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}',
       '.eco-mod-choix{position:absolute;top:100%;right:0;z-index:5;display:flex;flex-direction:column;gap:2px;padding:4px;margin-top:2px;border-radius:8px;background:var(--dropdown-menu-bg,#1e1f23);border:1px solid var(--dropdown-menu-border,#3a3b41)}',
@@ -92232,7 +94785,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '.eco-desc{font-size:12px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
       '.eco-desc-long{white-space:normal;overflow:visible}',
       '[data-eco-section]{cursor:pointer;user-select:none;-webkit-user-select:none}',
-      '[data-eco-section]::before{content:"▸";display:inline-block;width:1.1em;opacity:.7;transition:transform calc(.15s * var(--eco-kr,1))}',
+      '[data-eco-section]::before{content:"▸";display:inline-block;width:.8em;margin-right:.3em;text-align:center;opacity:.7;transition:transform calc(.15s * var(--eco-kr,1))}',
       '[data-eco-section][data-eco-ouvert]::before{transform:rotate(90deg)}',
       '[data-eco-section]:hover{opacity:.85}',
       '[data-eco-plie]{display:none!important}',
@@ -92240,7 +94793,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '@layer eco-bas{' + (ECO_FENETRES + ',[data-eco-racine],[data-rp-barre-favoris],[data-vp-barre]').split(',').map(function (x) { return x + ',' + x + ' *'; }).join(',') + '{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--text-color,#888) 40%,transparent) transparent}}',
 
       '.eco-tweaks-section[data-eco-section]::before{content:none}',
-      '.eco-tweaks-section[data-eco-section] h3::before{content:"▸";display:inline-block;width:1.1em;opacity:.7;transition:transform calc(.15s * var(--eco-kr,1))}',
+      '.eco-tweaks-section[data-eco-section] h3::before{content:"▸";display:inline-block;width:.8em;margin-right:.3em;text-align:center;opacity:.7;transition:transform calc(.15s * var(--eco-kr,1))}',
       '.eco-tweaks-section[data-eco-section][data-eco-ouvert] h3::before{transform:rotate(90deg)}',
       '.eco-tweaks-section:first-child{margin-top:4px;padding-top:4px;border-top:none}',
       '.eco-section > h3[data-eco-section]{display:block}',
@@ -92426,6 +94979,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '  background:var(--line-color,#550e3d);color:var(--eco-txt-ligne,#fff)}',
       '[data-theme=lemon] .eco-recharger{color:#000}',
       '.eco-pied[data-eco-attente] .eco-recharger{display:inline-block}',
+      'html[data-eco-anim=moderne] .eco-pied[data-eco-attente] .eco-recharger{animation:eco-a-pop var(--eco-d3) var(--eco-courbe)}',
 
       '.eco-plus-mod{display:inline;margin:0;padding:0 2px;border:none;border-radius:4px;background:transparent;font:inherit;font-weight:inherit;line-height:inherit;',
       '  color:var(--line-color,#550e3d);cursor:pointer;transition:background calc(.15s * var(--eco-kr,1)) ease,color calc(.15s * var(--eco-kr,1)) ease}',
@@ -92439,7 +94993,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
 
       '.eco-ot-onglets{display:flex;flex-wrap:wrap;gap:4px;padding:4px;margin:0 2px 8px;border-radius:9px;background:var(--input-background-color,rgba(0,0,0,.2));overflow-x:auto;scrollbar-width:none}',
       '.eco-ot-onglets::-webkit-scrollbar{display:none}',
-      '.eco-ot-onglets button{flex:1 0 auto;min-height:32px;padding:0 9px;border:none;border-radius:7px;background:none;color:inherit;font:600 12.5px/1 inherit;font-family:inherit;cursor:pointer;opacity:.72;white-space:nowrap}',
+      '.eco-ot-onglets button{flex:1 0 auto;min-height:32px;padding:0 6px;border:none;border-radius:7px;background:none;color:inherit;font:600 12.5px/1 inherit;font-family:inherit;cursor:pointer;opacity:.72;white-space:nowrap}',
       '.eco-ot-onglets button:hover{opacity:1;background:var(--dropdown-item-hover,rgba(127,127,127,.15))}',
       '.eco-ot-onglets button[aria-selected=true]{opacity:1;background:var(--line-color,#550e3d);color:var(--eco-txt-ligne,#fff)}',
       '[data-theme=lemon] .eco-ot-onglets button[aria-selected=true]{color:#000}',
@@ -92470,6 +95024,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '.eco-ot-fleche:hover,.eco-ot-oeil:hover{background:var(--dropdown-item-hover,rgba(127,127,127,.18))}',
       '.eco-ot-fleche[disabled]{opacity:.25;cursor:default;background:none}',
       '@media (hover:none),(max-width:520px){.eco-ot-fleche,.eco-ot-oeil{width:44px;height:44px}.eco-ot-ligne .eco-desc{display:none}.eco-ot-poignee{width:26px;align-self:stretch;display:flex;align-items:center;justify-content:center;font-size:18px}.eco-ot-onglets button{min-height:40px}}',
+      '@media (max-width:480px){.eco-ot-onglets:has(>:nth-child(4)){display:grid;grid-template-columns:repeat(3,auto)}}',
       '.eco-ot-etat{margin:0 2px 4px}',
       '.eco-vue-tete{display:flex;align-items:center;gap:8px;padding:2px 4px 8px}',
       '.eco-retour{border:none;background:none;color:inherit;cursor:pointer;font:600 12px/1 inherit;font-family:inherit;padding:5px 8px;border-radius:6px;opacity:.75}',
@@ -92480,7 +95035,19 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '.eco-vue-nom small{font-weight:400;opacity:.75;margin-left:5px;font-size:11px}',
       '.eco-message{padding:18px 12px;text-align:center;opacity:.65;font-size:13px}',
 
+      '[data-theme=dark] #app :is(.page-nav-btn,.bouton-page:not(.active),.fp-icone):not(:hover),[data-theme=dark] #app input:is([title^="Numéro de la page"],[title^="Aller à la page"]){color:var(--link-color)!important;border-color:color-mix(in srgb,var(--link-color) 55%,transparent)!important}',
+
+      'html:not([data-eco-sans-fab]) #app:has(.fab-new-topic)~[data-messages-plus-bascule]{right:88px!important;bottom:29px!important}',
+
       '.eco-hote{min-height:60px;padding:0 2px 4px}',
+
+      '.eco-hote [data-cp-entete],.eco-hote>[data-lp-menu]>h4{display:none!important}',
+      '.eco-hote>[data-pp]:not(:last-child)>div:last-child{border-bottom:none!important;margin-bottom:0!important;padding-bottom:0!important}',
+      '.eco-menu details>summary{list-style:none}.eco-menu details>summary::-webkit-details-marker{display:none}',
+      '.eco-menu details>summary::before{content:"▸";display:inline-block;width:.8em;margin-right:.3em;text-align:center;opacity:.7;transition:transform calc(.15s * var(--eco-kr,1))}.eco-menu details[open]>summary::before{transform:rotate(90deg)}',
+
+      '.eco-corps :has(>span+.eco-segments){flex-wrap:wrap}',
+      '.eco-corps span:has(+.eco-segments){flex:1 1 auto!important}.eco-corps span+.eco-segments{margin-left:auto}',
       '.eco-hote>*{position:static!important;inset:auto!important;transform:none!important;width:auto!important;max-width:100%!important;min-width:0!important;',
       '  height:auto!important;max-height:none!important;margin:0!important;box-shadow:none!important;border:none!important;background:transparent!important;z-index:auto!important}',
       '.eco-hote>*+*{margin-top:10px!important;padding-top:10px!important;border-top:1px solid var(--dropdown-menu-border,rgba(127,127,127,.3))!important}',
@@ -92503,8 +95070,10 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       '.eco-police{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;padding:6px 8px;border-radius:7px;cursor:pointer;text-align:left;color:inherit;',
       '  background:none;border:1px solid var(--dropdown-menu-border,rgba(127,127,127,.4))}',
       '.eco-police:hover{background:var(--dropdown-item-hover,rgba(127,127,127,.15))}',
-      '.eco-police[aria-checked=true]{border-color:var(--line-color,#550e3d);background:color-mix(in srgb,var(--line-color,#550e3d) 16%,transparent)}',
-      '.eco-police-nom{font-size:15px;line-height:1.2;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+
+      '.eco-police{position:relative;--eco-ap-marque:color-mix(in srgb,var(--line-color,#550e3d) 50%,var(--text-color,#888))}',
+      '.eco-police[aria-checked=true]{outline:2px solid var(--eco-ap-marque);outline-offset:-1px;background:color-mix(in srgb,var(--eco-ap-marque) 20%,transparent)}',
+      '.eco-police-nom{font-size:15px;line-height:1.2;max-width:100%;overflow-wrap:anywhere}',
       '.eco-police small{font-size:10.5px;opacity:.75;line-height:1.25}',
       '.eco-police-apercu{margin:6px 4px 2px;padding:8px 10px;border-radius:7px;font-size:14px;line-height:1.45;border:1px dashed var(--dropdown-menu-border,rgba(127,127,127,.4))}',
       '.eco-form [data-eco-grise]{opacity:.4}',
@@ -92590,7 +95159,8 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     if (!document.getElementById('eco-style')) {
       const st = document.createElement('style');
       st.id = 'eco-style';
-      st.textContent = css;
+
+      st.textContent = css + '\n.post-container .post-content{min-width:0}';
       (document.head || document.documentElement).appendChild(st);
     }
 
@@ -92752,7 +95322,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         const p = n.parentElement;
         if (!p || p.closest('[data-eco-epingle-btn], select, option, .eco-segments, .eco-inter, button, textarea')) continue;
         const t = n.nodeValue.replace(/\s+/g, ' ').trim();
-        if (/[A-Za-zÀ-ÿ]{2}/.test(t)) return { noeud: n, nom: t.slice(0, 60) };
+        if (/[A-Za-zÀ-ÿ]{2}/.test(t) || (t && p.closest('.lp-mnom') && /^[A-Za-z]$/.test(t))) return { noeud: n, nom: t.slice(0, 60) };
       }
       return null;
     }
@@ -93336,7 +95906,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       },
       { note: 'Un seul bouton, deux onglets. Dans la page : au-dessus de la zone d\'écriture ; plein écran : par-dessus toute la page. Le bouton « Plein écran » du cadre change aussi l\'affichage. Re-clic sur le bouton de la barre : le cadre se replie, ton travail est gardé.' },
       { note: 'Éditeur : image, GIF ou vidéo (recadrer, tourner, taille, calques, textes, format, hébergeur). Il vient d\'Uploads+ : ses hébergeurs se règlent dans l\'onglet Uploads.' },
-      { note: 'Tegaki : crayon, stylo, aérographe, pot de peinture, trame, pipette, flou, gomme, calques, pression du stylet. Taille en pixels (400² = 400 × 400, comme sur 4chan /i/) ; menu « Nouveau » : autre taille pour un dessin. « Terminer » envoie le dessin comme l\'Oekaki du forum (PNG, 5 Mo au plus) et colle son lien dans le message.' },
+      { note: 'Tegaki : crayon, stylo, aérographe, pot de peinture, trame, pipette, flou, gomme, baguette magique, lasso, calques, pression du stylet. Taille en pixels (400² = 400 × 400, comme sur 4chan /i/) ; menu « Nouveau » : autre taille pour un dessin. « Terminer » envoie le dessin comme l\'Oekaki du forum (PNG, 5 Mo au plus) et colle son lien dans le message.' },
       { note: 'D\'un onglet à l\'autre : « Dessiner dessus » passe l\'image dans Tegaki, « Finir dans l\'Éditeur » passe le dessin dans l\'Éditeur. Un fichier glissé sur le bouton de la barre : choisis Éditeur ou Tegaki.' },
       { note: 'tegaki.js © 2015 Maxime Youdine, licence MIT (github.com/desuwa/tegaki), traduit en français.' },
     ] } };
@@ -93926,6 +96496,22 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         };
       }).catch(function () { suite(null); });
     }
+
+    function dessinerTouches(section) {
+      const s = section('⌨ Raccourcis', 'Change tes touches sur un clavier, comme dans un jeu : mise en forme (gras, italique, souligné, barré, code), Éditeur (début et fin de l\'extrait) et Tegaki (crayon, gomme, pipette…).');
+      const bas = document.createElement('div');
+      bas.className = 'eco-rangee';
+      const b = btn('Ouvrir le schéma de contrôle', null, function () { ecoSchemaOuvrir(); });
+      b.classList.add('eco-btn-pri');
+      bas.append(b, btn('Ctrl + Entrée pour poster ↗', 'Ce réglage est dans les Tweaks', function () { ecoPanneauAller({ onglet: 'tweaks', ligne: true }, 'Ctrl + Entrée pour poster'); }));
+      s.appendChild(bas);
+      const etat = document.createElement('div');
+      etat.className = 'eco-statut';
+      const dire = function () { const m = Object.keys(ecoReglages.touches || {}).length, P = ecoProfils(); etat.textContent = [P.liste.length > 1 ? 'Profil « ' + P.liste[P.i].nom + ' »' : '', m ? m + (m > 1 ? ' raccourcis changés' : ' raccourci changé') : ''].filter(Boolean).join(' · '); };
+      dire();
+      s.appendChild(etat);
+      ecoSch.suite = function () { if (s.isConnected) dire(); };
+    }
     function dessinerSettings() {
       function section(titre, texte, classe) {
         const sec = document.createElement('div');
@@ -93992,6 +96578,8 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       ic.addEventListener('click', function () { ecoReglages.modeConfirm = !conf; ecoEcrire(ecoReglages); dessiner(); });
       lc.append(lct, ic);
       sm.appendChild(lc);
+
+      dessinerTouches(section);
 
       const nbErr = ecoJournal.length;
       const s2 = section('🧾 Rapport de débogage', 'À envoyer quand quelque chose ne marche pas : reproduis le bug, puis copie. « Copier pour un post » : version courte pour le forum, sans tes réglages ni tes messages privés.' + (ecoActifsAuChargement.mpplus ? ' Pour un souci de MP, ouvre d\'abord une discussion (le contenu des messages n\'est pas dans le rapport).' : ''));
@@ -94184,6 +96772,8 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
             x.brut = brut;
             x.c = lignePartie(liste, x.p, { coche: !coupe && (x.c && !x.c.disabled ? x.c.checked : true), coupe: coupe, texte: coupe ? 'module désactivé' : x.texte }, maj);
           });
+
+          ECO_PARTIES.forEach(function (p) { if (!contenu.some(function (x) { return x.p === p; })) lignePartie(liste, p, { coche: false, coupe: true, texte: 'absent, rien ne change' }, maj); });
           seg.replaceChildren();
           [[false, 'Ajouter aux miens'], [true, 'Remplacer les miens']].forEach(function (m) {
             const b = document.createElement('button');
@@ -94543,12 +97133,14 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         ecoReglages.police[k] = v;
         ecoEcrire(ecoReglages);
         ecoAppliquerPolice();
+        dessinerPied();
       }
 
       const liste = document.createElement('div');
       liste.className = 'eco-polices';
       liste.setAttribute('role', 'radiogroup');
       liste.setAttribute('aria-label', 'Police');
+      if (!rech.lecture) ecoPoliceFaces();
       ECO_POLICES.forEach(function (x) {
         const b = document.createElement('button');
         b.type = 'button';
@@ -94561,6 +97153,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         nom.textContent = x[1];
 
         nom.style.fontFamily = x[0] === 'forum' ? 'Arial,sans-serif' : x[0] === 'perso' ? (ecoPoliceFamille({ nom: 'perso', perso: p.perso }) || 'inherit') : x[2];
+        if (x[0] === 'dyslexie') { nom.style.fontSize = '11.5px'; nom.style.letterSpacing = '-.07em'; }
         b.appendChild(nom);
         if (x[5]) {
           const n = document.createElement('small');
@@ -94641,12 +97234,12 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         'PC : agrandit le texte avec ce qui l\'entoure (images, boutons), comme le zoom du navigateur. Téléphone : le texte seulement (pas de page qui déborde).');
       const ap = document.createElement('div');
       ap.className = 'eco-police-apercu';
-      ap.textContent = 'Le forum Japon numéro 1… 0123456789 — « Ça marche ? » Oui !';
+      ap.textContent = 'Le forum Japon numéro 1… 0123456789 — «\u00a0Ça marche\u00a0?\u00a0» Oui\u00a0!';
       ap.style.fontFamily = ecoPoliceFamille(p) || 'Arial,sans-serif';
       boite.appendChild(ap);
       const note = document.createElement('div');
       note.className = 'eco-form-note';
-      note.textContent = 'Le code, les emojis, les stickers et l\'éditeur d\'images d\'Uploads+ gardent leur police. Polices Google : seule celle choisie est téléchargée.';
+      note.textContent = 'Le code, les emojis, les stickers et l\'éditeur d\'images d\'Uploads+ gardent leur police. Polices en ligne : seule celle choisie est téléchargée en entier.';
       boite.appendChild(note);
       sec.appendChild(boite);
       corps.appendChild(sec);
@@ -94800,6 +97393,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
 
     const GROUPES_TWEAKS = [
       ['general', '⚙ Général', 'Infobulles, halos et messages du navigateur.'],
+      ['clavier', '⌨ Clavier', 'Raccourcis du forum et d\'ECO+. Pour changer les touches : Paramètres, « Raccourcis ».'],
       ['accueil', '🏠 Page d\'accueil', 'Retouches de la page d\'accueil du forum.'],
       ['page', '📐 Mise en page', 'Placement des éléments du forum.'],
       ['pseudos', '👤 Pseudos', 'Photos, couleurs et suggestions.'],
@@ -94810,6 +97404,25 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         choix: [['non', 'Non', 'Une phrase au hasard, comme le forum'], ['lent', 'Lent', 'Une phrase toutes les 9 s'],
           ['normal', 'Normal', 'Une phrase toutes les 6 s'], ['rapide', 'Rapide', 'Une phrase toutes les 3,5 s']],
         appliquer: function () { ecoAppliquerEcritos(); } },
+
+      { id: 'fiche', groupe: 'clavier', nom: 'Cheat sheet des raccourcis', actif: function () { return ecoFicheActive(); },
+        desc: 'Un raccourci pour afficher tous les autres d\'un coup, même quand tu écris. Le même raccourci, ou Échap, pour fermer. Les raccourcis des modules coupés n\'y sont pas. S\'il ne répond pas, un autre logiciel le prend sans doute avant le navigateur : choisis-en un autre.',
+        bas: function (hote) {
+          const r = document.createElement('div'), k = document.createElement('b'), c = ecoTouche('f.fiche');
+          r.className = 'eco-rangee';
+          r.style.cssText = 'align-items:center;margin-top:6px';
+          k.textContent = c ? ecoSchMots(c) : 'Aucun raccourci';
+          r.append(k, btn('Afficher', 'Ouvrir le cheat sheet', function () { ecoFicheOuvrir(); }), btn('Changer', 'Choisir un autre raccourci dans le schéma de contrôle', function () {
+            ecoSchemaOuvrir('forum');
+            ecoSchChoisir(ECO_TOUCHES.find(function (t) { return t[0] === 'f.fiche'; }));
+            ecoSch.suite = function () { if (r.isConnected) { const n = ecoTouche('f.fiche'); k.textContent = n ? ecoSchMots(n) : 'Aucun raccourci'; } };
+          }));
+          hote.appendChild(r);
+        },
+        appliquer: function () { document.dispatchEvent(new Event('eco-touches')); } },
+      { id: 'ctrlEntree', groupe: 'clavier', nom: 'Ctrl + Entrée pour poster',
+        desc: 'Topics et blogs : Ctrl + Entrée poste ton message, Entrée ne change pas. MP : Entrée saute une ligne, Ctrl + Entrée envoie, et un bouton « Envoyer » apparaît sous le message (utile au téléphone). Le raccourci est rappelé à côté des boutons. Dans un MP, les lignes ne se voient que chez ceux qui ont ECO+ avec MP+ : le forum les affiche comme des espaces. Écrire sur plusieurs lignes en MP demande Messages+.',
+        appliquer: function () { ecoAppliquerCtrlEntree(); } },
 
       { id: 'infobulles', nom: 'Désactiver les infobulles', type: 'choix', defaut: 'non',
         desc: 'Messages au survol des boutons et des icônes.',
@@ -94923,7 +97536,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
     }
     function dessinerUnTweak(t) {
         if (t.type === 'choix') { dessinerTweakChoix(t); return; }
-        const actif = !!ecoReglages.tweaks[t.id];
+        const actif = t.actif ? t.actif() : !!ecoReglages.tweaks[t.id];
         const ligne = document.createElement('div');
         ligne.className = 'eco-ligne';
         if (!actif) ligne.setAttribute('data-eco-off', '');
@@ -94936,6 +97549,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
         desc.className = 'eco-desc eco-desc-long';
         desc.textContent = t.desc;
         txt.append(nom, desc);
+        if (t.bas && actif) t.bas(txt);
         const inter = document.createElement('button');
         inter.type = 'button';
         inter.className = 'eco-inter';
@@ -95907,12 +98521,14 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       dessinerPied();
     }
     function dessinerPied() {
-      const attente = changementsEnAttente();
+      const police = ecoPoliceChangee();
+      const attente = changementsEnAttente() || police;
       pied.toggleAttribute('data-eco-attente', attente);
       const nMod = MODULES.filter(function (m) { return ecoVoulu(m.id) !== !!ecoActifsAuChargement[m.id]; }).length;
       pied.querySelector('span').textContent = attente
-        ? (nMod ? nMod + ' module' + (nMod > 1 ? 's changés' : ' changé') + ' : recharge la page pour appliquer.' : 'Recharge la page pour appliquer les changements.')
-        : 'Un changement de module s\'applique au rechargement de la page.';
+        ? (nMod ? nMod + ' module' + (nMod > 1 ? 's changés' : ' changé') + (police ? ' et police changée' : '') + ' : recharge la page pour appliquer.'
+          : police ? 'Police changée : recharge la page pour l\'appliquer partout.' : 'Recharge la page pour appliquer les changements.')
+        : 'Un changement de module s\'applique au rechargement.';
       if (ouvert) placer();
     }
 
@@ -95985,6 +98601,7 @@ textarea[data-vp-depot]{outline:2px dashed var(--link-color,#4a9eff)!important;o
       if (bouton) { bouton.removeAttribute('data-eco-ouvert'); bouton.setAttribute('aria-expanded', 'false'); }
     }
 
+    document.addEventListener('eco-basculer', function () { if (ouvert) fermer(); else ouvrir(); });
     document.addEventListener('eco-fermer', function () { if (ouvert) fermer(); });
 
     document.addEventListener('pointerdown', function (e) {
