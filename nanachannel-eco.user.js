@@ -42591,7 +42591,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "reactions", nom: "Réactions+", version: "1.117", desc: "Deux onglets. Réactions : sous les posts et les blogs, réactions lisibles, Quick Réacts, glisser une image. Collection : tes stickers et smileys en dossiers, dans la barre de l'éditeur.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "reactions", nom: "Réactions+", version: "1.118", desc: "Deux onglets. Réactions : sous les posts et les blogs, réactions lisibles, Quick Réacts, glisser une image. Collection : tes stickers et smileys en dossiers, dans la barre de l'éditeur.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("reactions");
     const ecoDlg = function () { return typeof ecoDialogue === 'object' ? ecoDialogue : window.__ecoDialogue; };
 (function () {
@@ -45015,7 +45015,8 @@
   function surcoucheAuDessus(e) {
     const t = e.target;
     if (!t || !t.closest) return false;
-    return !!t.closest('[data-up-menu-hotes], [data-up-envoi], [data-up-config], [data-up-gif-reglage]');
+
+    return !!t.closest('[data-up-menu-hotes], [data-up-envoi], [data-up-config], [data-up-gif-reglage], [data-ot-depot], [data-ot-cadre]');
   }
   function zoneSousDepot(e) {
     if (surcoucheAuDessus(e)) return null;
@@ -47338,6 +47339,8 @@
       t.draggable = true;
       t.addEventListener('dragstart', function (ev) {
         ev.dataTransfer.setData(opts.zone ? 'text/plain' : 'text/rp-sticker', url);
+
+        if (opts.zone && /^https?:/i.test(url)) ev.dataTransfer.setData('text/uri-list', url);
         ev.dataTransfer.effectAllowed = 'copyMove';
         if (opts.zone) depotEnCours = { url: url, zone: opts.zone };
         else glisseDepuisMenu = true;
@@ -56885,7 +56888,7 @@
 })();
   } });
 
-  ECO_MODULES.push({ id: "outils", nom: "Outils+", version: "0.25", desc: "Barre d'outils de l'éditeur : Uploads, Éditeur / Tegaki (retouche d'images et de vidéos, dessin à calques), Vocaroo, Sondage, Oekaki ; ordre des boutons (Collection comprise), boutons cachés, raccourcis Smileys et RB.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
+  ECO_MODULES.push({ id: "outils", nom: "Outils+", version: "0.26", desc: "Barre d'outils de l'éditeur : Uploads, Éditeur / Tegaki (retouche d'images et de vidéos, dessin à calques), Vocaroo, Sondage, Oekaki ; ordre des boutons (Collection comprise), boutons cachés, raccourcis Smileys et RB.", debut: "idle", page: false, reglages: true, code: function (GM_getValue, GM_setValue, GM_info) {
     const { setTimeout, setInterval, requestAnimationFrame, requestIdleCallback, MutationObserver, IntersectionObserver, ResizeObserver } = (typeof ecoMesures === 'function' ? ecoMesures : (window.__ecoMesures || function () { return window; }))("outils");
 (function () {
   'use strict';
@@ -57246,6 +57249,7 @@
           if (n !== 'drop') { e.dataTransfer.dropEffect = x[4] ? 'copy' : 'none'; d.classList.toggle('ot-vise', !!x[4]); tenirMenuDepot(); return; }
           fermerMenuDepot();
           if (!x[4]) return;
+          quitterMessage();
           if (x[0] === 'tg') deposerDansTegaki(tb, e.dataTransfer); else { ouvrirCadre(tb, 'ed'); deposerDansEditeur(e.dataTransfer); }
         });
       });
@@ -57283,6 +57287,7 @@
         }
         fin();
         fermerMenuDepot();
+        quitterMessage();
         if (deux && (!g.image || dernierOnglet() === 'ed') && !(cadreVisible() && cadre.onglet === 'tg' && g.image)) { ouvrirCadre(tb, 'ed'); deposerDansEditeur(e.dataTransfer); }
         else deposerDansTegaki(tb, e.dataTransfer);
       });
@@ -57367,6 +57372,18 @@
     });
   }
   function tegakiVisible() { const T = tegaki && tegaki.Tegaki; return !!(T && T.bg && T.bg.isConnected && !T.bg.classList.contains('tegaki-hidden')); }
+
+  function quitterMessage() {
+    const a = document.activeElement;
+    if (a && a.blur && !(cadre && cadre.el.contains(a)) && (a.isContentEditable || /^(TEXTAREA|INPUT)$/.test(a.tagName))) a.blur();
+  }
+  document.addEventListener('pointerdown', function (e) {
+    if (!e.target || !e.target.closest || !e.target.closest('[data-ot-cadre], #tegaki')) return;
+    quitterMessage();
+
+    const b = e.target.closest('.ot-cd-place') && !e.target.closest('input, textarea, select, button, [contenteditable]') && e.target.closest('[tabindex]');
+    if (b) setTimeout(function () { if (b.isConnected && (!document.activeElement || document.activeElement === document.body)) b.focus({ preventScroll: true }); }, 0);
+  }, true);
 
   window.addEventListener('paste', function (e) {
     if (!tegakiVisible() || document.querySelector('[data-up-menu-hotes] [data-up-hote]:hover')) return;
